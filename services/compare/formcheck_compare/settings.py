@@ -1,0 +1,44 @@
+"""Runtime settings, read from environment variables."""
+
+from __future__ import annotations
+
+import os
+from dataclasses import dataclass, field
+from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parents[3]
+
+
+@dataclass(frozen=True)
+class Settings:
+    data_dir: Path = REPO_ROOT / ".local" / "compare-data"
+    model_path: Path | None = None
+    corpus_manifest: Path = REPO_ROOT / "corpus" / "manifests" / "sources.json"
+    max_upload_bytes: int = 100 * 1024 * 1024
+    ttl_seconds: int = 3600
+    cors_origins: tuple[str, ...] = ("http://localhost:5173", "http://127.0.0.1:5173")
+    allowed_extensions: tuple[str, ...] = (".mp4", ".mov")
+    allowed_content_types: tuple[str, ...] = (
+        "video/mp4",
+        "video/quicktime",
+        "application/octet-stream",
+    )
+    shot_types: tuple[str, ...] = ("smash", "clear")
+    environ: dict[str, str] = field(default_factory=dict)
+
+
+def settings_from_env() -> Settings:
+    env = dict(os.environ)
+    defaults = Settings()
+    model = env.get("MEDIAPIPE_POSE_MODEL_PATH", "").strip()
+    origins = env.get("FORMCHECK_COMPARE_CORS_ORIGINS", "").strip()
+    return Settings(
+        data_dir=Path(env.get("FORMCHECK_COMPARE_DATA_DIR", str(defaults.data_dir))),
+        model_path=Path(model) if model else None,
+        corpus_manifest=Path(env.get("FORMCHECK_CORPUS_MANIFEST", str(defaults.corpus_manifest))),
+        max_upload_bytes=int(env.get("FORMCHECK_COMPARE_MAX_UPLOAD_MB", "100")) * 1024 * 1024,
+        ttl_seconds=int(env.get("FORMCHECK_COMPARE_TTL_SECONDS", str(defaults.ttl_seconds))),
+        cors_origins=tuple(o.strip() for o in origins.split(",") if o.strip())
+        or defaults.cors_origins,
+        environ=env,
+    )
