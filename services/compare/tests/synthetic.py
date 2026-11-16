@@ -37,6 +37,7 @@ class Swing:
     scale: float = 1.0  # body size / distance from camera
     left_handed: bool = False
     dropout: tuple[int, int] | None = None  # frames with low hitting-arm visibility
+    off_arm_raise: float = 35.0  # non-racket arm elevation at racket-up (raised to sight)
 
 
 # Key poses: (phase t, elevation, elbow, knee, shoulder half-width)
@@ -74,6 +75,8 @@ def make_pose(video_id: str, swing: Swing | None = None) -> PoseData:
         t = min(max((f - s.idle_before) / max(swing_frames - 1, 1), 0.0), 1.0)
         elevation = _interp(t, keys, 1)
         elbow_angle = _interp(t, keys, 2)
+        off_keys = [(0.0, 35.0), (0.55, s.off_arm_raise), (0.8, 35.0), (1.0, 35.0)]
+        off_elevation = _interp(t, off_keys, 1)
         knee = _interp(t, keys, 3)
         half = _interp(t, keys, 4) * k
         hip_mid = (640.0, 500.0)
@@ -89,8 +92,11 @@ def make_pose(video_id: str, swing: Swing | None = None) -> PoseData:
         wrist = _limb(elbow, elevation + (180.0 - elbow_angle), 55 * k)
         pts["right_elbow"], pts["right_wrist"] = elbow, wrist
         # Non-hitting arm hangs low.
-        l_elbow = _limb(pts["left_shoulder"], 35.0, 60 * k)
-        pts["left_elbow"], pts["left_wrist"] = l_elbow, _limb(l_elbow, 20.0, 55 * k)
+        l_elbow = _limb(pts["left_shoulder"], -off_elevation, 60 * k)
+        pts["left_elbow"], pts["left_wrist"] = (
+            l_elbow,
+            _limb(l_elbow, -off_elevation + 15.0, 55 * k),
+        )
         bend = (180.0 - knee) / 2.0  # thigh forward, shin back: hip-knee-ankle = knee
         for side in ("left", "right"):
             hip = pts[f"{side}_hip"]

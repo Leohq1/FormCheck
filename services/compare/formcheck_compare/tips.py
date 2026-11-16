@@ -35,7 +35,7 @@ FAULT_KEYWORDS: dict[str, tuple[str, ...]] = {
     "arm_not_raised_at_contact": ("arm", "stretched", "highest", "extends", "front", "head"),
     "low_elbow_in_preparation": ("elbow", "raising", "raise", "height", "head", "high"),
     "limited_trunk_rotation": ("rotation", "rotate", "rotating", "turn", "sideways", "hip"),
-    "limited_leg_loading": ("knee", "knees", "leg", "legs", "jump", "bent", "preload", "weight"),
+    "limited_leg_loading": ("knee", "knees", "leg", "legs", "jump", "bent", "bend"),
     "abbreviated_follow_through": ("follow", "through", "swing", "down", "across"),
 }
 

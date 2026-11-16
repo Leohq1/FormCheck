@@ -149,3 +149,19 @@ def test_missing_body_raises_a_safe_error():
     )
     with pytest.raises(ComparisonError):
         compare_poses(blank, make_pose("r"))
+
+
+def test_raised_sighting_arm_and_contact_dropout_keep_the_racket_arm():
+    # Non-racket arm raised high during preparation; racket wrist lost around contact.
+    swing = Swing(off_arm_raise=170.0, dropout=(36, 41))
+    features = extract_features(make_pose("u", swing))
+    assert features.hitting_side == "right"
+
+
+def test_metrics_lost_at_the_key_moment_are_not_judged():
+    # A bent elbow that is never actually tracked at contact must not become a fault.
+    reference = make_pose("r")
+    contact = detect_moments(extract_features(reference)).contact_point
+    swing = Swing(contact_elbow=140, dropout=(contact - 3, contact + 4))
+    result = compare_poses(make_pose("u", swing), reference)
+    assert "late_elbow_extension" not in _ids(result)

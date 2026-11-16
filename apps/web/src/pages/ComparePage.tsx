@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState, type FormEvent } from 'react'
 import { CompareApiError, compareApi, pollUntilSettled } from '@/compare/api'
 import { KEY_MOMENT_LABELS } from '@/compare/overlay'
 import { PoseOverlayVideo } from '@/compare/PoseOverlayVideo'
-import type { ComparisonResponse, PoseData, ShotType } from '@/compare/types'
+import type { ComparisonResponse, PoseData, ReferenceVideo, ShotType } from '@/compare/types'
 import { VideoDropzone } from '@/components/VideoDropzone'
 import { validateVideoFile } from '@/lib/videoValidation'
 
@@ -12,6 +12,8 @@ const SHOT_LABELS: Record<ShotType, string> = { smash: 'Smash', clear: 'Clear' }
 interface Outcome {
   comparison: ComparisonResponse
   userPose: PoseData
+  userUrl: string
+  reference: ReferenceVideo
   referencePose: PoseData | null
 }
 
@@ -43,14 +45,10 @@ export function ComparePage() {
   const chosenReference =
     available.find((item) => item.video_id === referenceId) ?? available[0] ?? null
 
-  const userUrl = useMemo(() => (file ? URL.createObjectURL(file) : ''), [file])
-  useEffect(() => () => {
-    if (userUrl) URL.revokeObjectURL(userUrl)
-  }, [userUrl])
-
   const run = useMutation({
     mutationFn: async (): Promise<Outcome> => {
       if (!file || !chosenReference) throw new Error('Choose a video and a reference.')
+      const reference = chosenReference
       setStep('Uploading your video…')
       const uploaded = await compareApi.upload(file, shotType)
       setStep('Detecting your pose…')
@@ -59,15 +57,23 @@ export function ComparePage() {
         throw new Error(pose.error ?? 'Pose detection failed.')
       }
       setStep('Aligning with the reference and generating tips…')
-      const started = await compareApi.compare(uploaded.video_id, chosenReference.video_id)
+      const started = await compareApi.compare(uploaded.video_id, reference.video_id)
       const comparison = await pollUntilSettled(() =>
         compareApi.comparison(started.comparison_id),
       )
       if (comparison.status === 'failed') {
         throw new Error(comparison.error ?? 'Comparison failed.')
       }
-      const referencePose = await compareApi.pose(chosenReference.video_id)
-      return { comparison, userPose: pose.pose_data, referencePose: referencePose.pose_data }
+      const referencePose = await compareApi.pose(reference.video_id)
+      // Played from the user's own file; the server already deleted its copy.
+      const clipUrl = URL.createObjectURL(file)
+      return {
+        comparison,
+        userPose: pose.pose_data,
+        userUrl: clipUrl,
+        reference,
+        referencePose: referencePose.pose_data,
+      }
     },
     onSettled: () => setStep(''),
   })
@@ -81,6 +87,12 @@ export function ComparePage() {
   }
 
   const outcome = run.data
+  useEffect(() => {
+    const url = outcome?.userUrl
+    return () => {
+      if (url) URL.revokeObjectURL(url)
+    }
+  }, [outcome?.userUrl])
   const moments = outcome?.comparison.key_moments ?? []
 
   return (
@@ -192,13 +204,13 @@ export function ComparePage() {
             <div className="grid gap-4 sm:grid-cols-2">
               <PoseOverlayVideo
                 label="Your swing"
-                src={userUrl}
+                src={outcome.userUrl}
                 pose={outcome.userPose}
                 moments={moments.map((m) => ({ name: m.name, frame: m.user_frame }))}
               />
               <PoseOverlayVideo
-                label={chosenReference?.label ?? 'Reference'}
-                src={chosenReference ? compareApi.mediaUrl(chosenReference.video_url) : ''}
+                label={outcome.reference.label}
+                src={compareApi.mediaUrl(outcome.reference.video_url)}
                 pose={outcome.referencePose}
                 moments={moments.map((m) => ({ name: m.name, frame: m.reference_frame }))}
                 color="#5ad1ff"

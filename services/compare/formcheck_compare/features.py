@@ -24,6 +24,7 @@ Side = Literal["left", "right"]
 FloatArray = NDArray[np.float64]
 
 MIN_VISIBILITY = 0.5
+ELBOW_RANGE_MARGIN = 30.0  # degrees
 
 FEATURE_NAMES: tuple[str, ...] = (
     "elbow_angle",
@@ -48,6 +49,14 @@ class SwingFeatures:
     values: dict[str, FloatArray]
     # Fraction of frames where each feature was measured rather than interpolated.
     coverage: dict[str, float]
+    # Per-frame: was the feature measured (True) or filled by interpolation (False)?
+    measured: dict[str, NDArray[np.bool_]]
+
+    def measured_near(self, name: str, position: int, tolerance: int = 1) -> bool:
+        """True if the feature was really measured at, or right next to, ``position``."""
+        mask = self.measured[name]
+        lo, hi = max(0, position - tolerance), min(len(mask), position + tolerance + 1)
+        return bool(mask[lo:hi].any())
 
     def at(self, name: str, position: int) -> float:
         return float(self.values[name][position])
@@ -77,7 +86,12 @@ def extract_features(pose: PoseData) -> SwingFeatures:
     def p(name: str) -> FloatArray:
         return points[:, index[name], :]
 
-    side = _hitting_side(p("left_wrist"), p("right_wrist"))
+    side = _hitting_side(
+        p("left_wrist"),
+        p("right_wrist"),
+        _angle(p("left_shoulder"), p("left_elbow"), p("left_wrist")),
+        _angle(p("right_shoulder"), p("right_elbow"), p("right_wrist")),
+    )
     near = side  # landmarks of the hitting side
     shoulder, elbow, wrist = p(f"{near}_shoulder"), p(f"{near}_elbow"), p(f"{near}_wrist")
     hip = p(f"{near}_hip")
@@ -102,9 +116,11 @@ def extract_features(pose: PoseData) -> SwingFeatures:
     }
     values: dict[str, FloatArray] = {}
     coverage: dict[str, float] = {}
+    measured: dict[str, NDArray[np.bool_]] = {}
     for name in FEATURE_NAMES:
         series = raw[name]
         valid = np.isfinite(series)
+        measured[name] = valid
         coverage[name] = float(valid.mean())
         if not valid.any():
             if name in ("elbow_angle", "wrist_height", "arm_elevation"):
@@ -114,21 +130,64 @@ def extract_features(pose: PoseData) -> SwingFeatures:
         values[name] = _interpolate(series)
     return SwingFeatures(
         video_id=pose.video_id,
-        fps=pose.fps,
+        fps=_sampled_fps(pose),
         hitting_side=side,
         frame_indexes=np.array([frame.frame_index for frame in pose.frames], dtype=np.int64),
         values=values,
         coverage=coverage,
+        measured=measured,
     )
 
 
-def _hitting_side(left_wrist: FloatArray, right_wrist: FloatArray) -> Side:
-    """The hitting arm is the one whose wrist gets highest (smallest image y)."""
-    left = np.nanmin(left_wrist[:, 1]) if np.isfinite(left_wrist[:, 1]).any() else np.inf
-    right = np.nanmin(right_wrist[:, 1]) if np.isfinite(right_wrist[:, 1]).any() else np.inf
-    if not np.isfinite(left) and not np.isfinite(right):
+def _sampled_fps(pose: PoseData) -> float:
+    """Rate of the pose frames themselves (the extractor may skip source frames)."""
+    if len(pose.frames) < 2:
+        return pose.fps
+    span_ms = pose.frames[-1].timestamp_ms - pose.frames[0].timestamp_ms
+    if span_ms <= 0:
+        return pose.fps
+    return (len(pose.frames) - 1) * 1000.0 / span_ms
+
+
+def _hitting_side(
+    left_wrist: FloatArray,
+    right_wrist: FloatArray,
+    left_elbow_angle: FloatArray,
+    right_elbow_angle: FloatArray,
+) -> Side:
+    """Pick the racket arm.
+
+    The primary cue is elbow-flexion range: the racket elbow folds deeply into the
+    racket-up position and then extends, while the non-racket arm stays fairly
+    straight even when it is raised to sight the shuttle. If the ranges are
+    similar, fall back to wrist path length, then to peak wrist height. Those
+    cues are weaker because the racket wrist often drops out of tracking at its
+    fastest, highest point.
+    """
+    if not (np.isfinite(left_wrist).any() or np.isfinite(right_wrist).any()):
         raise FeatureError("Neither wrist was visible; film the whole body side-on.")
-    return "left" if left < right else "right"
+    left_range, right_range = _range(left_elbow_angle), _range(right_elbow_angle)
+    if abs(left_range - right_range) >= ELBOW_RANGE_MARGIN:
+        return "left" if left_range > right_range else "right"
+    left_path, right_path = _path_length(left_wrist), _path_length(right_wrist)
+    if left_path != right_path:
+        return "left" if left_path > right_path else "right"
+    return "left" if _peak_height(left_wrist) > _peak_height(right_wrist) else "right"
+
+
+def _path_length(points: FloatArray) -> float:
+    return float(np.nansum(_norm(np.diff(points, axis=0))))
+
+
+def _range(series: FloatArray) -> float:
+    valid = series[np.isfinite(series)]
+    return float(valid.max() - valid.min()) if valid.size else 0.0
+
+
+def _peak_height(points: FloatArray) -> float:
+    y = points[:, 1]
+    valid = y[np.isfinite(y)]
+    return float(-valid.min()) if valid.size else -np.inf
 
 
 def _norm(vector: FloatArray) -> FloatArray:

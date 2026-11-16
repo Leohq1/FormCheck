@@ -197,7 +197,8 @@ def compare_poses(user: PoseData, reference: PoseData) -> DiffResult:
             )
         )
 
-    differences = _differences(user_features, reference_features, matched)
+    unreliable = set(user_moments.unreliable) | set(reference_moments.unreliable)
+    differences = _differences(user_features, reference_features, matched, unreliable)
     return DiffResult(
         frame_mapping=frame_mapping,
         key_moments=key_moments,
@@ -233,16 +234,44 @@ def _coverage_ok(features: SwingFeatures, metric: str) -> bool:
     return features.coverage.get(source, 0.0) >= MIN_FEATURE_COVERAGE
 
 
+def _measured_ok(
+    features: SwingFeatures, metric: str, position: int, racket_up: int, contact: int
+) -> bool:
+    """Only judge values that were tracked at the moment, not filled by interpolation."""
+    if metric == "trunk_rotation":
+        needed = [("shoulder_width", position), ("shoulder_width", racket_up)]
+    elif metric == "wrist_drop":
+        needed = [("wrist_height", contact), ("wrist_height", position)]
+    else:
+        needed = [(metric, position)]
+    return all(features.measured_near(name, at) for name, at in needed)
+
+
 def _differences(
     user: SwingFeatures,
     reference: SwingFeatures,
     matched: dict[str, tuple[int, int]],
+    unreliable: set[str],
 ) -> list[Difference]:
     found: list[Difference] = []
     for rule in FAULT_RULES:
+        moments_used = {rule.key_moment}
+        if rule.metric == "trunk_rotation":
+            moments_used.add("racket_up")
+        if rule.metric == "wrist_drop":
+            moments_used.add("contact_point")
+        if moments_used & unreliable:
+            continue  # The moment itself could not be located with confidence.
         if not (_coverage_ok(user, rule.metric) and _coverage_ok(reference, rule.metric)):
             continue  # Too little reliable tracking to judge this metric.
         user_pos, ref_pos = matched[rule.key_moment]
+        user_up, ref_up = matched["racket_up"]
+        user_contact, ref_contact = matched["contact_point"]
+        if not (
+            _measured_ok(user, rule.metric, user_pos, user_up, user_contact)
+            and _measured_ok(reference, rule.metric, ref_pos, ref_up, ref_contact)
+        ):
+            continue  # Landmarks dropped out at this moment (e.g. motion blur at contact).
         user_value = _metric(
             user, rule.metric, user_pos, matched["racket_up"][0], matched["contact_point"][0]
         )

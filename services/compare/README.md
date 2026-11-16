@@ -53,7 +53,16 @@ Each fault fires when the difference from the reference passes a threshold. The 
 
 A tip quotes a sentence from a retrieved passage only when that sentence mentions the fault. Otherwise the tip gives the measurement alone and is marked `grounded: false`, with no citation.
 
-The corpus has only one smash passage. The smash source says smash preparation "matches the other overhead shots", so preparation faults on a smash may cite the overhead-clear preparation passage. Those citations are labelled as shared preparation material. Follow-through faults currently have no smash source.
+The corpus has only one smash passage. The smash source says smash preparation "matches the other overhead shots", so preparation faults on a smash may cite the overhead-clear preparation passage. Those citations are labelled as shared preparation material. No passage in the corpus covers knee bend or the smash follow-through, so those faults are reported as measurements only.
+
+### Tracking dropouts
+
+MediaPipe often loses the hitting arm during the blurred part of the smash. Short gaps are interpolated for alignment, but faults are never judged on interpolated values. A rule is skipped in two cases:
+
+- The metric was not actually tracked at its key moment.
+- The key moment itself sits next to a tracking gap, so the true peak may have been missed.
+
+The racket arm is chosen by elbow-flexion range rather than wrist height, so a raised non-racket arm doesn't confuse it.
 
 ## API (design doc 5.3)
 

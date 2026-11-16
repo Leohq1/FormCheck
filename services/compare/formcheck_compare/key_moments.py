@@ -37,6 +37,9 @@ class SwingMoments:
     follow_through: int
     window_start: int
     window_stop: int  # exclusive
+    # Moments whose defining extreme fell next to a tracking gap. The true peak may
+    # have been inside the gap, so measurements there are not trusted.
+    unreliable: frozenset[str] = frozenset()
 
     def position(self, name: str) -> int:
         return int(getattr(self, name))
@@ -63,10 +66,27 @@ def detect_moments(features: SwingFeatures) -> SwingMoments:
 
     start = max(0, racket_up - int(round(LEAD_IN_SECONDS * fps)))
     stop = max(follow + 1, min(count, follow_to))
+    unreliable = {
+        name
+        for name, feature, position in (
+            ("racket_up", "elbow_angle", racket_up),
+            ("contact_point", "wrist_height", contact),
+            ("follow_through", "wrist_height", follow),
+        )
+        if not _tracked_around(features, feature, position)
+    }
     return SwingMoments(
         racket_up=racket_up,
         contact_point=contact,
         follow_through=follow,
         window_start=start,
         window_stop=stop,
+        unreliable=frozenset(unreliable),
     )
+
+
+def _tracked_around(features: SwingFeatures, feature: str, position: int) -> bool:
+    """The feature was measured at the moment and on both neighbouring frames."""
+    mask = features.measured[feature]
+    lo, hi = max(0, position - 1), min(len(mask), position + 2)
+    return bool(mask[lo:hi].all())
