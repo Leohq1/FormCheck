@@ -1,6 +1,7 @@
 import { useId, useState, type DragEvent, type ChangeEvent } from 'react'
 import { HugeiconsIcon } from '@hugeicons/react'
 import { Upload01Icon, Video01Icon } from '@/icons'
+import SpecularButton, { specularGhostLightProps } from '@/components/SpecularButton'
 
 interface VideoDropzoneProps {
   file: File | null

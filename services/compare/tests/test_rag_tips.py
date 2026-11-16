@@ -103,3 +103,29 @@ def test_gemini_falls_back_to_template(retriever, payload):
     generator, _ = _gemini(payload)
     tip = generator.generate(difference, passages)
     assert tip == TemplateTipGenerator().generate(difference, passages)
+
+
+@pytest.mark.parametrize(
+    "swing",
+    [
+        Swing(contact_elbow=140),
+        Swing(prep_knee=165),
+        Swing(rotation=5),
+        Swing(prep_elevation=85),
+        Swing(contact_elevation=135),
+    ],
+)
+def test_tips_never_quote_the_attribution_header(retriever, swing):
+    result = compare_poses(make_pose("u", swing), make_pose("r"))
+    for difference in result.differences:
+        tip = TemplateTipGenerator().generate(difference, retriever.retrieve("smash", difference))
+        assert "http" not in tip.tip_text
+        assert "Licensed" not in tip.tip_text
+        assert "KNSU" not in tip.tip_text
+
+
+def test_fault_without_relevant_passage_is_ungrounded(retriever):
+    difference = _difference(Swing(follow_elevation=120), "abbreviated_follow_through")
+    tip = TemplateTipGenerator().generate(difference, retriever.retrieve("smash", difference))
+    assert not tip.grounded
+    assert tip.source_citations == []

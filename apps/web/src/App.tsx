@@ -2,6 +2,7 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
 import { AppShell } from '@/components/AppShell'
 import { AnalysisPage } from '@/pages/AnalysisPage'
+import { ComparePage } from '@/pages/ComparePage'
 import { GuidancePage } from '@/pages/GuidancePage'
 import { UploadPage } from '@/pages/UploadPage'
 
@@ -22,6 +23,7 @@ export default function App() {
           <Route element={<AppShell />}>
             <Route index element={<GuidancePage />} />
             <Route path="upload" element={<UploadPage />} />
+            <Route path="compare" element={<ComparePage />} />
             <Route path="analyses/:analysisId" element={<AnalysisPage />} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Route>

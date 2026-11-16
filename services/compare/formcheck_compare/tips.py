@@ -32,10 +32,10 @@ MOMENT_LABELS = {
 FAULT_KEYWORDS: dict[str, tuple[str, ...]] = {
     "late_elbow_extension": ("elbow", "extend", "extends", "extension", "stretched", "arm"),
     "low_contact_point": ("highest", "high", "point", "front", "head", "stretched", "contact"),
-    "arm_not_raised_at_contact": ("arm", "stretched", "highest", "overhead", "elbow"),
-    "low_elbow_in_preparation": ("elbow", "shoulder", "high", "backswing", "racket"),
-    "limited_trunk_rotation": ("rotation", "rotate", "turn", "sideways", "shoulder", "hip"),
-    "limited_leg_loading": ("knee", "knees", "leg", "legs", "jump", "bent", "step"),
+    "arm_not_raised_at_contact": ("arm", "stretched", "highest", "extends", "front", "head"),
+    "low_elbow_in_preparation": ("elbow", "raising", "raise", "height", "head", "high"),
+    "limited_trunk_rotation": ("rotation", "rotate", "rotating", "turn", "sideways", "hip"),
+    "limited_leg_loading": ("knee", "knees", "leg", "legs", "jump", "bent", "preload", "weight"),
     "abbreviated_follow_through": ("follow", "through", "swing", "down", "across"),
 }
 
@@ -72,25 +72,47 @@ def _joint(difference: Difference) -> str:
     return labels.get(rule.metric, rule.metric.replace("_", " "))
 
 
+def _coaching_sentences(text: str) -> list[str]:
+    """Sentences of a chunk, minus headings and the source attribution paragraph."""
+    sentences: list[str] = []
+    for paragraph in re.split(r"\n\s*\n", text):
+        flat = " ".join(paragraph.split())
+        if not flat or flat.startswith("#") or "http" in flat or "Licensed" in flat:
+            continue
+        sentences.extend(part for part in _SENTENCE.split(flat) if part)
+    return sentences
+
+
 def best_sentence(difference: Difference, passage: Passage) -> str:
+    """Most relevant sentence, or "" when no sentence mentions the fault's body part/cue."""
     keywords = set(FAULT_KEYWORDS.get(difference.fault_id, ()))
     described = set(_WORD.findall(difference.semantic_description.lower())) - _STOPWORDS
-    best, best_score = "", -1
-    for raw in _SENTENCE.split(passage.chunk.text):
-        sentence = " ".join(raw.split())
-        if not sentence or sentence.startswith("#") or "Licensed" in sentence:
-            continue
+    best, best_score = "", 0
+    for sentence in _coaching_sentences(passage.chunk.text):
         words = set(_WORD.findall(sentence.lower()))
+        if not keywords & words:
+            continue
         score = 2 * len(keywords & words) + len(described & words)
         if score > best_score:
             best, best_score = sentence, score
     return best
 
 
+def supporting(difference: Difference, passages: list[Passage]) -> list[tuple[Passage, str]]:
+    """Retrieved passages that actually say something about this fault."""
+    found: list[tuple[Passage, str]] = []
+    for passage in passages:
+        sentence = best_sentence(difference, passage)
+        if sentence and all(sentence != quote for _, quote in found):
+            found.append((passage, sentence))
+    return found
+
+
 class TemplateTipGenerator:
     def generate(self, difference: Difference, passages: list[Passage]) -> Tip:
         measured = measurement_sentence(difference)
-        if not passages:
+        support = supporting(difference, passages)[:2]
+        if not support:
             return Tip(
                 fault=difference.semantic_description,
                 tip_text=(
@@ -100,18 +122,11 @@ class TemplateTipGenerator:
                 source_citations=[],
                 grounded=False,
             )
-        quotes: list[str] = []
-        citations: list[str] = []
-        for passage in passages[:2]:
-            sentence = best_sentence(difference, passage)
-            if sentence and sentence not in quotes:
-                quotes.append(sentence)
-                citations.append(passage.citation)
-        cue = " ".join(f'"{quote}"' for quote in quotes)
+        cue = " ".join(f'"{quote}"' for _, quote in support)
         return Tip(
             fault=difference.semantic_description,
             tip_text=f"{measured} What the coaching source says: {cue}",
-            source_citations=citations,
+            source_citations=[passage.citation for passage, _ in support],
             grounded=True,
         )
 
@@ -127,6 +142,7 @@ class GeminiTipGenerator:
 
     def generate(self, difference: Difference, passages: list[Passage]) -> Tip:
         fallback = self._template.generate(difference, passages)
+        passages = [passage for passage, _ in supporting(difference, passages)]
         if not passages:
             return fallback
         try:

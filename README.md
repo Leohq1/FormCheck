@@ -21,6 +21,7 @@ Browser <- API <- PostgreSQL
 apps/web/                 React and TypeScript web client
 services/api/             FastAPI endpoints and orchestration
 services/worker/          Background analysis worker
+services/compare/         Design-doc pose comparison service (DTW vs reference swing)
 packages/contracts/       Shared JSON schemas and examples
 packages/video/           Video inspection and normalization
 packages/pose/            PoseEstimator interface and MediaPipe adapter

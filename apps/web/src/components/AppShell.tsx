@@ -5,7 +5,8 @@ import { LogoMark } from '@/components/LogoMark'
 export function AppShell() {
   const { pathname } = useLocation()
   const isLanding = pathname === '/'
-  const isToolPage = pathname === '/upload' || pathname.startsWith('/analyses')
+  const isToolPage =
+    pathname === '/upload' || pathname === '/compare' || pathname.startsWith('/analyses')
 
   return (
     <div
@@ -62,15 +63,27 @@ export function AppShell() {
           />
           <span>FormCheck</span>
         </Link>
-        <p
-          className={
-            isLanding || isToolPage
-              ? 'text-xs uppercase tracking-[0.18em] text-white/70 sm:text-sm'
-              : 'text-xs uppercase tracking-[0.16em] text-[var(--color-muted)] sm:text-sm'
-          }
-        >
-          Badminton coaching
-        </p>
+        <nav className="flex items-center gap-4" aria-label="Main">
+          <Link
+            to="/compare"
+            className={
+              isLanding || isToolPage
+                ? 'text-xs uppercase tracking-[0.18em] text-white/90 underline-offset-4 hover:underline sm:text-sm'
+                : 'text-xs uppercase tracking-[0.16em] text-[var(--color-ink)] underline-offset-4 hover:underline sm:text-sm'
+            }
+          >
+            Compare with reference
+          </Link>
+          <p
+            className={
+              isLanding || isToolPage
+                ? 'hidden text-xs uppercase tracking-[0.18em] text-white/70 sm:block sm:text-sm'
+                : 'hidden text-xs uppercase tracking-[0.16em] text-[var(--color-muted)] sm:block sm:text-sm'
+            }
+          >
+            Badminton coaching
+          </p>
+        </nav>
       </header>
 
       <main
