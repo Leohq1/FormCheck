@@ -1,0 +1,5 @@
+# Overhead smash contact and elbow height
+
+Alfonso Moral Abásolo, José Antonio Rodríguez García, "Análisis sistemático del remate en el bádminton, descomposición de la tarea motriz y progresión de ejercicios para su enseñanza" (2009), EFDeportes, Revista Digital Buenos Aires, año 13, nº 129. https://efdeportes.com/efd129/analisis-sistematico-del-remate-en-el-badminton.htm Licensed all rights reserved. English translation, shortened; the wording is adapted and is not a quotation.
+
+When you smash, contact the shuttle at the highest point you can reach. If you jump, time the hit for while you are in the air; you can first practise the stroke without the jump. Lift your racket elbow up and forward as the racket swings over your head, then straighten the arm so the racket meets the shuttle at full reach. Your shoulders and hips turn toward the shuttle to move your body weight forward. Your non-racket arm stays bent at your side and extends the shoulder to help your trunk twist into the stroke.

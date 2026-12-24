@@ -1,0 +1,5 @@
+# Rotating serve practice and match transfer
+
+Tim Buszard, Machar Reid, Lyndon Krause, Stephanie Kovalchik, Damian Farrow, "Quantifying Contextual Interference and Its Effect on Skill Transfer in Skilled Youth Tennis Players" (2017), Frontiers in Psychology. https://doi.org/10.3389/fpsyg.2017.01931 Licensed CC BY 4.0. Plain-language summary of a randomised tennis serve practice study comparing blocked and serial practice, with the note that it is tennis, not badminton; the wording is adapted and is not a quotation.
+
+Mixing several skills in a fixed rotation may help a serve hold up in match play. In a tennis study, 16 skilled youth players practised first serves down the T over 10 sessions. One group practised each skill in isolation, which is blocked practice, while the other rotated between skills in a predictable order. The rotation group improved in match-play serving but not in the closed test, and the blocked group improved only in the closed test. The study was small and used tennis, so check the idea in your own squad before relying on it.

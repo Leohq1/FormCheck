@@ -1,0 +1,5 @@
+# Introductory practices for a forehand clear
+
+Badminton World Federation, "BWF Badminton Coach Education Coaches' Manual Level 1, Module 7: Introductory practices for a forehand clear" (2017), Badminton World Federation. https://badminton.lv/faili/bwf_coach_education_coaches_manual_l1-2nd-edition-midres.pdf Licensed all rights reserved. Plain-language summary of the manual's introductory drill sequence for a forehand clear, from a hand-held shuttle to a hand-fed shuttle; the wording is adapted and is not a quotation.
+
+Start a forehand clear with the shuttle held in the hand, then move to a suspended shuttle. The player holds the racket at the T, holds the shuttle above and slightly in front of the racket shoulder, and strikes it out of the hand using forearm rotation. Next, the shuttle hangs at a relaxed hitting height, the player takes a sideways stance, pushes the rear hip forwards, and rotates the forearm to bring the bottom of the grip to the shuttle. The same drills can then be repeated with a hand-fed shuttle.

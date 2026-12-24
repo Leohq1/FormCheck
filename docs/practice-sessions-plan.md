@@ -24,7 +24,7 @@ Status: **approved and built on 2026-12-24**, with sessions saved in the browser
 | Part | Place |
 |---|---|
 | Choosing drills and splitting time | `services/compare/formcheck_compare/sessions.py` |
-| Drill cards | `data/private-corpus/drills.json` (git-ignored) |
+| Drill cards | `data/private-corpus/drills.json` |
 | Practice tab | `apps/web/src/pages/PracticePage.tsx`, `apps/web/src/practice/` |
 | Card under Ask answers | `apps/web/src/practice/SessionSuggestion.tsx` |
 | Saving | `apps/web/src/practice/sessionStore.ts` |

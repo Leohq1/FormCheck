@@ -1,0 +1,5 @@
+# Singles neutral play: using the corners and straight shots
+
+Badminton World Federation, "BWF Badminton Coach Education Coaches' Manual Level 1, 2nd edition (copy hosted by badminton.lv)" (2017), Badminton World Federation. https://badminton.lv/faili/bwf_coach_education_coaches_manual_l1-2nd-edition-midres.pdf Licensed all rights reserved. Own-word summary; the wording is adapted and is not a quotation.
+
+When neither player is clearly attacking, the Level 1 manual says both players should try to move their opponent around the court, and it recommends using the corners in neutral play. Straight shots keep you more in control, because the recovery base is closer to where you hit your last stroke. Making an opponent travel long diagonals can work against a player who does not recover well, but you must be able to cover the reply, and the manual warns it may not be good against an opponent with good straight-line speed. The manual also suggests playing slightly more into court to remove the opponent's tight, spinning net shots.

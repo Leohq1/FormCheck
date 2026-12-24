@@ -1,0 +1,5 @@
+# Running the backhand clear swing in order
+
+Kasper Sorensen, "A Biomechanical Analysis of Clear Strokes in Badminton Executed by Youth Players of Different Skill Levels" (2010), Aalborg University (master thesis, Sports Science). https://projekter.aau.dk/projekter/files/42678547/ArticleDone.pdf Licensed not stated. Plain-language summary of the energy-transfer and sequence results for the backhand clear; wording is ours; the wording is adapted and is not a quotation.
+
+In the backhand clear, aim for the swing to run in order: the upper arm first, then the forearm, then the wrist. In a Danish thesis, on average the skilled boys' forearms carried about 18.35 J of peak energy from the joint forces, against 6.49 J for the less skilled boys. The less skilled boys often did not follow this order in the backhand clear. The energy values come from a computer model driven by motion capture data, and the thesis says more research is needed before concluding that this pattern causes better clears.

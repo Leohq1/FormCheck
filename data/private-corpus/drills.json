@@ -1,0 +1,3549 @@
+[
+  {
+    "drill_id": "warm-pulse",
+    "kind": "warmup",
+    "stage": 1,
+    "name": "Get your pulse up",
+    "steps": [
+      "Run forwards and backwards on the court, facing the net.",
+      "Keep each movement rhythmical and skim across the ground."
+    ],
+    "watch": null,
+    "focus": [
+      "general"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "bwf-2017-warmup-pulse-raise-first"
+    ]
+  },
+  {
+    "drill_id": "warm-twists",
+    "kind": "warmup",
+    "stage": 2,
+    "name": "Trunk twists and leg swings",
+    "steps": [
+      "Stand wide, hold the racket out in front in both hands and keep your hips facing forwards.",
+      "Turn your upper body to the left, then to the right. Go faster only once it feels controlled.",
+      "Add lunges with one foot well in front, and side leg swings."
+    ],
+    "watch": null,
+    "focus": [
+      "clear",
+      "smash",
+      "drop",
+      "backhand"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "bwf-2017-mobility-trunk-twists-before-hitting"
+    ]
+  },
+  {
+    "drill_id": "warm-balance",
+    "kind": "warmup",
+    "stage": 2,
+    "name": "Leg swings and lunges",
+    "steps": [
+      "Stand on one foot with your hands on your hips. Swing the other leg straight forwards and backwards, starting low and slow.",
+      "Change legs, then add a few lunges."
+    ],
+    "watch": null,
+    "focus": [
+      "footwork",
+      "general"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "bwf-2013-level2-balance-in-warmup"
+    ]
+  },
+  {
+    "drill_id": "cool-down",
+    "kind": "cooldown",
+    "stage": 9,
+    "name": "Ease off and stretch",
+    "steps": [
+      "Keep moving steadily and slowly bring the effort down.",
+      "Then hold each stretch for 15 to 30 seconds."
+    ],
+    "watch": null,
+    "focus": [
+      "general"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "bwf-2017-cooldown-aerobic-then-stretch"
+    ]
+  },
+  {
+    "drill_id": "clear-out-of-hand",
+    "kind": "drill",
+    "stage": 1,
+    "name": "Clear it out of your own hand",
+    "steps": [
+      "Hold a shuttle above and slightly in front of your racket shoulder.",
+      "Put the handle at the side of the shuttle, then strike it out of your hand by turning your forearm.",
+      "Next, start side-on and push your rear hip forwards before you hit."
+    ],
+    "watch": "The power comes from turning the forearm.",
+    "focus": [
+      "clear"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "bwf-l1-clear-shuttle-out-of-hand-high-contact",
+      "bwf-2017-clear-preparation-hip-elbow"
+    ]
+  },
+  {
+    "drill_id": "clear-hanging",
+    "kind": "drill",
+    "stage": 1,
+    "name": "Hanging shuttle clears",
+    "steps": [
+      "Hang a shuttle at a relaxed hitting height.",
+      "Reach up and place the racket face on it to find your contact point.",
+      "Turn your forearm so the bottom of the grip points at the shuttle, then strike it.",
+      "Once that feels steady, stand sideways and push your rear hip forwards before you strike."
+    ],
+    "watch": "Meet it above or slightly in front of your racket shoulder.",
+    "focus": [
+      "clear"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [
+      "shuttle on a string"
+    ],
+    "sources": [
+      "bwf-2017-clear-contact-hanging-shuttle"
+    ]
+  },
+  {
+    "drill_id": "clear-balloon",
+    "kind": "drill",
+    "stage": 1,
+    "name": "Reach up to a balloon",
+    "steps": [
+      "Hang a balloon at a height that makes you reach up.",
+      "Strike it above your racket shoulder.",
+      "Then strike it by turning your forearm and nothing else."
+    ],
+    "watch": "Good if you hit your clears too low or only with the wrist.",
+    "focus": [
+      "clear",
+      "reach"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [
+      "balloon on a string"
+    ],
+    "sources": [
+      "be-smash-up-clear-faults"
+    ]
+  },
+  {
+    "drill_id": "clear-wall-shadow",
+    "kind": "drill",
+    "stage": 1,
+    "name": "Shadow clears beside a wall",
+    "steps": [
+      "Swing beside a wall, so the racket stays as close to a side-on path as you can.",
+      "Turn your waist and let the arm whip through.",
+      "Then throw a shuttle from a half-turned stance, turning your waist."
+    ],
+    "watch": "The elbow should come through late, after the waist turns.",
+    "focus": [
+      "clear",
+      "wall"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [
+      "wall"
+    ],
+    "sources": [
+      "ochi-2021-clear-drills"
+    ]
+  },
+  {
+    "drill_id": "clear-throw-pairs",
+    "kind": "drill",
+    "stage": 1,
+    "name": "Throw before you hit",
+    "steps": [
+      "Throw the shuttle overarm to your partner, seated or kneeling.",
+      "Then throw standing side-on with your feet apart.",
+      "Last, start with feet together, step back onto your rear leg and drive off it to throw."
+    ],
+    "watch": "Get side-on before every throw.",
+    "focus": [
+      "clear",
+      "smash",
+      "throwing"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "bwf-2017-overarm-throw-progression",
+      "bwf-l1-throw-side-on-game"
+    ]
+  },
+  {
+    "drill_id": "clear-rear-leg",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Load the rear leg",
+    "steps": [
+      "Have your partner feed you high shuttles.",
+      "Step back, load your rear leg, push off and throw the racket head at the shuttle.",
+      "Land the back foot, then the front foot, in quick succession. Swap roles."
+    ],
+    "watch": "Push up and forwards off the rear leg as you hit.",
+    "focus": [
+      "clear",
+      "power"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "bwf-l1-clear-load-rear-leg"
+    ]
+  },
+  {
+    "drill_id": "clear-pair-rally",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Clears-only rally",
+    "steps": [
+      "Start with a high lift to the back of the court.",
+      "Rally with forehand clears only, as high and long as you can.",
+      "Move back to the centre between shots.",
+      "To make it harder, touch the short service line with your racket between shots."
+    ],
+    "watch": "Tell each other how long the clears are.",
+    "focus": [
+      "clear",
+      "singles"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "shuttle-time-clear-pair-rally"
+    ]
+  },
+  {
+    "drill_id": "clear-beat-score",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Beat your clear score",
+    "steps": [
+      "Rally with overhead forehand clears and count the shots.",
+      "Try to send each clear a little higher and deeper than the last.",
+      "When the rally breaks down, start again and beat your score."
+    ],
+    "watch": "Start sideways with your weight on the rear foot, and finish on the front foot.",
+    "focus": [
+      "clear"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "downey-1969-overhead-clear-rally"
+    ]
+  },
+  {
+    "drill_id": "clear-marker-game",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Clear past the marker",
+    "steps": [
+      "Put a marker five big steps back from the net.",
+      "Take turns to clear past it. If your shuttle falls short, your partner wins the point.",
+      "Use a smaller target to make it harder."
+    ],
+    "watch": "Hit the shuttle at a high point.",
+    "focus": [
+      "clear",
+      "accuracy"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [
+      "marker"
+    ],
+    "sources": [
+      "shuttle-time-clear-marker-game"
+    ]
+  },
+  {
+    "drill_id": "clear-three-feed",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Clear drill for three",
+    "steps": [
+      "Player 1 throws the shuttle high.",
+      "Player 2 hits a forehand clear with a full turn.",
+      "Player 3, over the net, catches it and throws it back.",
+      "Change places after 10 hits."
+    ],
+    "watch": "Stay side-on, with your elbows at shoulder height.",
+    "focus": [
+      "clear",
+      "footwork"
+    ],
+    "players": 3,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "shuttle-time-clear-feeding-drill"
+    ]
+  },
+  {
+    "drill_id": "clear-call-now",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Take it early: \"now\"",
+    "steps": [
+      "Have your partner feed you clears.",
+      "Your partner calls \"now\" when you should be hitting the shuttle.",
+      "Get there sooner and hit it at the top of its arc. Swap roles."
+    ],
+    "watch": "Don't let the shuttle drop into a comfortable position.",
+    "focus": [
+      "clear",
+      "reach",
+      "timing"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "sl-short-players-take-early"
+    ]
+  },
+  {
+    "drill_id": "overhead-target-tens",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Ten to the target",
+    "steps": [
+      "Mark a target area.",
+      "Your partner hits high underarm feeds, and you clear or smash into the area.",
+      "Your partner judges where each one lands. Swap after 10 shots.",
+      "Make the area smaller as you improve."
+    ],
+    "watch": "Count how many land in the area.",
+    "focus": [
+      "clear",
+      "smash",
+      "accuracy"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [
+      "target area"
+    ],
+    "sources": [
+      "uvic-ephe452-2010-overhead-feed-drill"
+    ]
+  },
+  {
+    "drill_id": "smash-slow-stages",
+    "kind": "drill",
+    "stage": 1,
+    "name": "Smash in three slow stages",
+    "steps": [
+      "Practise the backswing on its own.",
+      "Then the throwing action, with the wrist whipping forwards and down.",
+      "Then the follow-through and getting back in balance.",
+      "Join all three into one continuous movement."
+    ],
+    "watch": "Move on only when each stage feels right.",
+    "focus": [
+      "smash"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "downey-1969-smash-in-slow-stages"
+    ]
+  },
+  {
+    "drill_id": "smash-balloon",
+    "kind": "drill",
+    "stage": 1,
+    "name": "High-contact smash on a balloon",
+    "steps": [
+      "Hang a balloon at a height that makes you reach up.",
+      "Start from a stable base and step through the shot.",
+      "Add the jump and the turn in the air little by little."
+    ],
+    "watch": "Meet it slightly in front of your racket shoulder, not far in front.",
+    "focus": [
+      "smash",
+      "reach"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [
+      "balloon on a string"
+    ],
+    "sources": [
+      "be-smash-up-smash-faults"
+    ]
+  },
+  {
+    "drill_id": "smash-steps",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Smash from an underarm feed",
+    "steps": [
+      "Your partner places the shuttle high with an underarm action.",
+      "Load your rear leg, push up and forwards, and smash it down in front of you.",
+      "Then use a racket feed, and add targets that need a steeper angle. Swap roles."
+    ],
+    "watch": "Keep the racket in front of your body after the hit.",
+    "focus": [
+      "smash"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "bwf-2017-smash-introductory-progression",
+      "bwf-2017-smash-contact-in-front"
+    ]
+  },
+  {
+    "drill_id": "smash-feet-first",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Beat the shuttle to the spot",
+    "steps": [
+      "From the front service line, have your partner lift a shuttle towards the back line.",
+      "Race it to the spot with your racket ready, but don't hit it. Let it land.",
+      "Check that it lands in front of you. If not, move sooner and repeat."
+    ],
+    "watch": "Move faster than you normally would.",
+    "focus": [
+      "smash",
+      "footwork",
+      "power"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "stewart-2010-smash-feet-behind-shuttle"
+    ]
+  },
+  {
+    "drill_id": "smash-stay-behind",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Stay behind the smash",
+    "steps": [
+      "Have your partner feed single shuttles that drop in front of you.",
+      "Stay behind each one until the hit is finished.",
+      "Only then start to recover. Swap roles."
+    ],
+    "watch": "Good if your smash goes flat instead of steeply down.",
+    "focus": [
+      "smash"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "downey-1993-smash-steps-forward-flat"
+    ]
+  },
+  {
+    "drill_id": "smash-feed-swap",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Serve, smash, return",
+    "steps": [
+      "Your partner serves high. Smash straight or to the centre, so it lands in front of them.",
+      "If they can return it with an underarm clear, keep the rally going. If not, start again.",
+      "Swap after five to ten smashes."
+    ],
+    "watch": "Pick your target before you hit.",
+    "focus": [
+      "smash",
+      "power"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "downey-1969-overhead-smash-feed-drill"
+    ]
+  },
+  {
+    "drill_id": "smash-recover",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Smash and recover",
+    "steps": [
+      "Start in the midcourt. Your partner serves high to the back.",
+      "Travel back, smash, and recover to the midcourt.",
+      "As you arrive, your partner serves high again, so you jump and go back. Swap roles."
+    ],
+    "watch": "Recover after every smash, not only the bad ones.",
+    "focus": [
+      "smash",
+      "footwork"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "downey-1993-smash-recover-to-midcourt"
+    ]
+  },
+  {
+    "drill_id": "smash-fast-feed",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Faster, lower feeds",
+    "steps": [
+      "Your partner serves faster, lower shuttles to the back of the court.",
+      "Travel back quickly and jump backwards to smash. Swap roles."
+    ],
+    "watch": "Keep the shuttle high and in front of you.",
+    "focus": [
+      "smash",
+      "speed"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "downey-1993-smash-faster-lower-feed-travel-back"
+    ]
+  },
+  {
+    "drill_id": "smash-zones",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Score the zones",
+    "steps": [
+      "Mark zones on the far side, worth more points if they are harder to hit.",
+      "Your partner serves to different lengths and you smash at the zones.",
+      "Work for one and a half to two minutes, then swap.",
+      "To vary it, alternate smashes and clears."
+    ],
+    "watch": "Divide your points by the smashes you tried, and beat it next time.",
+    "focus": [
+      "smash",
+      "accuracy"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [
+      "marked zones",
+      "several shuttles"
+    ],
+    "sources": [
+      "ffbad-livret-eps-2026-smash-multishuttle-drill"
+    ]
+  },
+  {
+    "drill_id": "smash-high-serve",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Smash the high serve",
+    "steps": [
+      "Stand well up to the service line to receive.",
+      "Push off your front foot, get behind the shuttle and smash down the line.",
+      "Recover to the receiving position. Change over after 20 smashes."
+    ],
+    "watch": "Balance matters most here.",
+    "focus": [
+      "smash",
+      "return_serve",
+      "high_serve",
+      "footwork",
+      "singles"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "downey-1969-receive-high-serve-smash"
+    ]
+  },
+  {
+    "drill_id": "smash-four-rally",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Smash and return for four",
+    "steps": [
+      "C serves high to B, and B smashes straight to D.",
+      "D returns high to A, and A smashes straight to C. Carry on in that order.",
+      "Aim for 60 strokes. If it breaks down, start again with a high serve."
+    ],
+    "watch": "Smash with control, so your partners can return it high.",
+    "focus": [
+      "smash",
+      "defence"
+    ],
+    "players": 4,
+    "level": "experienced",
+    "kit": [],
+    "sources": [
+      "downey-1969-smash-and-return-of-smash"
+    ]
+  },
+  {
+    "drill_id": "backhand-smash-thirty",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Backhand smash down the line",
+    "steps": [
+      "Your partner feeds to your backhand.",
+      "Step across, turn your back fully to the net and hit straight down the line.",
+      "Turn back to face your partner before the next shot. Change roles after thirty."
+    ],
+    "watch": "This is a hard shot, so don't expect a winner every time.",
+    "focus": [
+      "smash",
+      "backhand",
+      "power"
+    ],
+    "players": 2,
+    "level": "experienced",
+    "kit": [
+      "spare shuttles"
+    ],
+    "sources": [
+      "downey-1969-backhand-smash-drill"
+    ]
+  },
+  {
+    "drill_id": "backhand-hanging",
+    "kind": "drill",
+    "stage": 1,
+    "name": "Hanging shuttle backhands",
+    "steps": [
+      "Hang a shuttle at shoulder height or above your head.",
+      "Stand with your back to the net and hit it from slightly behind your body.",
+      "Keep the elbow down as you prepare, then flow quickly into the hit without a pause."
+    ],
+    "watch": "Punch it and let the racket rebound.",
+    "focus": [
+      "clear",
+      "drop",
+      "smash",
+      "backhand"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [
+      "shuttle on a string"
+    ],
+    "sources": [
+      "bwf-l1-hanging-shuttle-solo-overhead",
+      "be-smash-up-backhand-overhead-faults"
+    ]
+  },
+  {
+    "drill_id": "backhand-twist",
+    "kind": "drill",
+    "stage": 1,
+    "name": "Backhand clear, twist and flick",
+    "steps": [
+      "Without a racket, twist slowly until your back almost faces the net.",
+      "Flick upwards with an explosive movement. Repeat several times.",
+      "Add the racket and a step across, throwing the elbow up towards the shuttle."
+    ],
+    "watch": "The arm straightens as the racket travels through.",
+    "focus": [
+      "clear",
+      "backhand"
+    ],
+    "players": 1,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "downey-1969-backhand-clear-turn"
+    ]
+  },
+  {
+    "drill_id": "backhand-wall",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Backhand clears on a wall",
+    "steps": [
+      "Find a flat, smooth wall that is high enough for clears.",
+      "Hit backhand clears against it and keep the rally going.",
+      "Mix in forehands to practise changing your grip."
+    ],
+    "watch": "Change your grip before each shot.",
+    "focus": [
+      "clear",
+      "backhand",
+      "wall"
+    ],
+    "players": 1,
+    "level": "intermediate",
+    "kit": [
+      "high smooth wall"
+    ],
+    "sources": [
+      "downey-1993-wall-taps-pushes"
+    ]
+  },
+  {
+    "drill_id": "drop-balloon",
+    "kind": "drill",
+    "stage": 1,
+    "name": "Throw, then slow it down",
+    "steps": [
+      "Hang a balloon at a height that makes you reach.",
+      "Start a full throwing swing, then take the speed off afterwards.",
+      "Meet it above your racket shoulder every time."
+    ],
+    "watch": "Don't stop throwing and just poke at it.",
+    "focus": [
+      "drop",
+      "reach"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [
+      "balloon on a string"
+    ],
+    "sources": [
+      "be-smash-up-drop-faults"
+    ]
+  },
+  {
+    "drill_id": "drop-pulled",
+    "kind": "drill",
+    "stage": 1,
+    "name": "Pulled drop, step by step",
+    "steps": [
+      "Shadow the stroke, then repeat it with your eyes closed.",
+      "Stand sideways to a net or wall, and use it to keep the racket head above your hand on the forward pull.",
+      "Stand with the shuttle slightly behind you and to your side, step towards it and strike it."
+    ],
+    "watch": "Feel the movement before you add the shuttle.",
+    "focus": [
+      "drop"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "bwf-2017-pulled-dropshot-practice-progression"
+    ]
+  },
+  {
+    "drill_id": "drop-three-feed",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Drop drill for three",
+    "steps": [
+      "Player 1 throws the shuttle high.",
+      "Player 2 turns and hits a forehand drop, pushing at contact.",
+      "Player 3, over the net, throws it back and says how accurate it was.",
+      "Change places after 10 hits."
+    ],
+    "watch": "Hit it high, and slow the throwing action just before contact.",
+    "focus": [
+      "drop"
+    ],
+    "players": 3,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "shuttle-time-overhead-drop-drill"
+    ]
+  },
+  {
+    "drill_id": "drop-slow-target",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Slow drops to a target",
+    "steps": [
+      "Put a target between the net and the front service line.",
+      "Your partner feeds underarm clears.",
+      "Prepare exactly as for a clear, then slow the racket just before you hit.",
+      "Swap after five to ten drops."
+    ],
+    "watch": "Slow the racket, but never stop it dead.",
+    "focus": [
+      "drop",
+      "deception",
+      "accuracy",
+      "singles"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [
+      "target"
+    ],
+    "sources": [
+      "downey-1969-overhead-drop-slow-fast"
+    ]
+  },
+  {
+    "drill_id": "deception-steps",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Disguise it in two steps",
+    "steps": [
+      "Without a shuttle, slowly rehearse one full preparation that could become several shots.",
+      "Your partner feeds the same shuttle. Play ten disguised drops with a full smash preparation.",
+      "Then mix in real smashes. Swap roles."
+    ],
+    "watch": "Your preparation should look the same every time.",
+    "focus": [
+      "deception",
+      "drop",
+      "smash"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "sl-practise-deception"
+    ]
+  },
+  {
+    "drill_id": "net-tap-tape",
+    "kind": "drill",
+    "stage": 1,
+    "name": "Tap the top of the net",
+    "steps": [
+      "Stand on the front service line with your racket head up.",
+      "Reach out and tap the top of the net with a light, continuous action."
+    ],
+    "watch": "Use a quick, light movement and don't follow through.",
+    "focus": [
+      "net",
+      "return_serve"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "downey-1969-receive-short-serve"
+    ]
+  },
+  {
+    "drill_id": "net-short-serve",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Meet the short serve",
+    "steps": [
+      "Your partner serves short. Stand with your racket head up and your weight on your front foot.",
+      "Step in and tap the shuttle down.",
+      "Then play underarm net shots that almost creep over the net. Swap roles."
+    ],
+    "watch": "Step in to meet it. Don't wait for it.",
+    "focus": [
+      "net",
+      "return_serve",
+      "doubles"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "downey-1969-receive-short-serve"
+    ]
+  },
+  {
+    "drill_id": "net-height-mark",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Net shots above the mark",
+    "steps": [
+      "Fix a spare shuttle in the net, 30 cm below the tape.",
+      "Your partner feeds, and you play net shots with your racket above that mark.",
+      "Push the shuttle rather than hit it. Swap roles."
+    ],
+    "watch": "Relaxed grip, firm wrist, strings sloping towards the net.",
+    "focus": [
+      "net"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [
+      "spare shuttle"
+    ],
+    "sources": [
+      "be-smash-up-net-shot-faults"
+    ]
+  },
+  {
+    "drill_id": "net-thirty",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Thirty net replies",
+    "steps": [
+      "Your partner throws the shuttle over the net to start each rally.",
+      "Once that is steady, rally for 30 diagonal forehand net replies, keeping the shuttle low.",
+      "Repeat on the backhand side."
+    ],
+    "watch": "Play it early, near the top of the net.",
+    "focus": [
+      "net",
+      "accuracy"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "downey-1969-net-play-practice"
+    ]
+  },
+  {
+    "drill_id": "net-tumbler",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Tumbling net shots",
+    "steps": [
+      "Your partner throws the shuttle underarm over the net.",
+      "Push upwards with a glancing racket face, so the shuttle rotates.",
+      "Do both forehand and backhand, then swap."
+    ],
+    "watch": "Keep the shuttle in front of you at arm's reach.",
+    "focus": [
+      "net"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "downey-1993-tumbler-net-reply"
+    ]
+  },
+  {
+    "drill_id": "kill-three-shot",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Three-shot net kill",
+    "steps": [
+      "Rally two fast shots with your partner from the front of the court.",
+      "Kill the third shot to the floor, then recover.",
+      "Swap roles."
+    ],
+    "watch": "You will make many errors at first. Keep going for the kill.",
+    "focus": [
+      "kill",
+      "net",
+      "doubles",
+      "speed"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "downey-1993-kill-three-shot-practice",
+      "downey-1993-net-kill-faults"
+    ]
+  },
+  {
+    "drill_id": "lift-shadow",
+    "kind": "drill",
+    "stage": 1,
+    "name": "Shadow the lift along the line",
+    "steps": [
+      "Lunge and shadow the lift without a shuttle.",
+      "Keep the racket head travelling along the tramline for as long as possible."
+    ],
+    "watch": "Your knee should bend in the direction your foot points.",
+    "focus": [
+      "lift",
+      "lunge"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "be-smash-up-lift-faults"
+    ]
+  },
+  {
+    "drill_id": "lift-tramline",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Straight lifts along the tramline",
+    "steps": [
+      "Your partner throws shuttles along the tramline.",
+      "Lift them back along the same line.",
+      "Count how many you can play without the racket head going behind your body. Swap roles."
+    ],
+    "watch": "Hit along the line you want.",
+    "focus": [
+      "lift",
+      "accuracy"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [
+      "several shuttles"
+    ],
+    "sources": [
+      "be-smash-up-lift-faults"
+    ]
+  },
+  {
+    "drill_id": "lift-low-then-high",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Low returns, then high lifts",
+    "steps": [
+      "Rally with low underarm returns that skim the net and land about mid-court.",
+      "Aim for ten shots, then twenty.",
+      "Then use the same action with a quick forward whip, so the shuttle rises high to the back."
+    ],
+    "watch": "Keep your wrist cocked through the low hit.",
+    "focus": [
+      "lift"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "downey-1969-underarm-low-return-rally"
+    ]
+  },
+  {
+    "drill_id": "lift-smash-return",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Lift the smash back",
+    "steps": [
+      "Stand in the centre of the midcourt. Your partner smashes to your backhand, then your forehand, in sets of ten.",
+      "Lift deep to keep them at the back.",
+      "Then move from the midcourt to the side and back again. Swap roles."
+    ],
+    "watch": "If it is too hard, ask for medium-paced smashes first.",
+    "focus": [
+      "lift",
+      "defence",
+      "doubles"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "downey-1993-lift-smash-return-practice"
+    ]
+  },
+  {
+    "drill_id": "defence-catch",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Soak up the smash",
+    "steps": [
+      "Your partner smashes at you.",
+      "Sit back like a catcher, let the shuttle come closer and take it later.",
+      "Soak up its speed. Swap roles."
+    ],
+    "watch": "Don't let your weight move forwards as you hit.",
+    "focus": [
+      "defence",
+      "doubles"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "downey-1993-passive-defence"
+    ]
+  },
+  {
+    "drill_id": "defence-one-foot",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Awkward-position rally",
+    "steps": [
+      "Rally where each of you may move only one foot when needed.",
+      "Then one player stays still and hits anywhere, while the other returns every shot to them. Swap roles."
+    ],
+    "watch": "Balance first, then hit.",
+    "focus": [
+      "defence",
+      "balance",
+      "grip"
+    ],
+    "players": 2,
+    "level": "experienced",
+    "kit": [],
+    "sources": [
+      "downey-1969-improvise-unorthodox-strokes"
+    ]
+  },
+  {
+    "drill_id": "drive-back-to-net",
+    "kind": "drill",
+    "stage": 1,
+    "name": "Short-swing backhand drive",
+    "steps": [
+      "Stand with your back to the net, close enough to feel it on the back of your head.",
+      "Shadow the backhand drive without the racket head touching the net on the backswing.",
+      "Then repeat it with a shuttle."
+    ],
+    "watch": "Turn the arm instead of swinging from the shoulder.",
+    "focus": [
+      "drive",
+      "backhand"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "be-smash-up-drive-faults"
+    ]
+  },
+  {
+    "drill_id": "drive-wall",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Taps and pushes on a wall",
+    "steps": [
+      "Rally against a flat, smooth wall with taps and pushes.",
+      "Taps make the shuttle travel quickly. Pushes make it travel slowly.",
+      "Mix forehands and backhands, changing your grip each time."
+    ],
+    "watch": "Aim for control before speed.",
+    "focus": [
+      "drive",
+      "grip",
+      "general",
+      "wall"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [
+      "smooth wall"
+    ],
+    "sources": [
+      "downey-1993-wall-taps-pushes"
+    ]
+  },
+  {
+    "drill_id": "drive-two-stage",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Drives in sets of ten",
+    "steps": [
+      "Rally from the midcourt at medium pace: forehand, then backhand, then mixed.",
+      "Build up the speed slowly.",
+      "Then start in the centre, travel to the side to hit, and return to the centre before the next drive."
+    ],
+    "watch": "Follow through along the path you want, not across your body.",
+    "focus": [
+      "drive",
+      "doubles",
+      "speed"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "downey-1993-drive-faults"
+    ]
+  },
+  {
+    "drill_id": "drive-two-feeders",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Drives from two feeders",
+    "steps": [
+      "Two feeders have ten shuttles each.",
+      "Step quickly into each one and drive it straight down the line.",
+      "Move straight back to the centre after each shot. Change places."
+    ],
+    "watch": "Step in to the drive, and finish the swing before you move away.",
+    "focus": [
+      "drive"
+    ],
+    "players": 3,
+    "level": "intermediate",
+    "kit": [
+      "20 shuttles"
+    ],
+    "sources": [
+      "downey-1969-drive-practice"
+    ]
+  },
+  {
+    "drill_id": "serve-low-tens",
+    "kind": "drill",
+    "stage": 1,
+    "name": "Low serves in tens",
+    "steps": [
+      "Serve in sets of ten and keep score.",
+      "Keep your hand cocked and push instead of tapping.",
+      "If it goes off line, follow through along the shuttle's path."
+    ],
+    "watch": "Too high or in the net? Check your grip and racket face angle.",
+    "focus": [
+      "serve",
+      "low_serve",
+      "doubles",
+      "accuracy"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "downey-1993-low-serve-faults"
+    ]
+  },
+  {
+    "drill_id": "serve-low-attack",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Low serve under attack",
+    "steps": [
+      "Serve low while your partner tries to attack it.",
+      "Keep going until they can't hit it downwards.",
+      "Swap roles."
+    ],
+    "watch": "Push it. Don't tap it.",
+    "focus": [
+      "serve",
+      "low_serve",
+      "return_serve",
+      "doubles"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "downey-1993-low-serve-faults"
+    ]
+  },
+  {
+    "drill_id": "serve-flick-mix",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Mix low and flick serves",
+    "steps": [
+      "Mix low and flick serves while your partner tries to attack.",
+      "Swing gently, as if pushing a low serve, then speed up just before contact.",
+      "Swap roles."
+    ],
+    "watch": "If they can hit down on the flick, it isn't working yet.",
+    "focus": [
+      "serve",
+      "flick_serve",
+      "deception",
+      "doubles"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "downey-1993-flick-serve-faults"
+    ]
+  },
+  {
+    "drill_id": "serve-landing-check",
+    "kind": "drill",
+    "stage": 2,
+    "name": "See where your serve lands",
+    "steps": [
+      "Aim short serves to land on the front service line.",
+      "Your partner lets each one land, so you can see where it fell.",
+      "Then serve high to the back service line. Swap after five to ten serves."
+    ],
+    "watch": "Keep both feet on the floor.",
+    "focus": [
+      "serve",
+      "low_serve",
+      "high_serve",
+      "accuracy"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "downey-1969-serve-short-and-high-practice"
+    ]
+  },
+  {
+    "drill_id": "serve-high-targets",
+    "kind": "drill",
+    "stage": 1,
+    "name": "High serves to targets",
+    "steps": [
+      "Mark targets near the back of the court.",
+      "Hit ten serves at a time, from both service courts, and write down your score."
+    ],
+    "watch": "A good high serve falls slowly, almost straight down, near the back line.",
+    "focus": [
+      "serve",
+      "high_serve",
+      "singles",
+      "accuracy"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [
+      "chalk or markers"
+    ],
+    "sources": [
+      "hashman-1977-high-serve-height",
+      "downey-1993-high-serve-faults"
+    ]
+  },
+  {
+    "drill_id": "grip-changes",
+    "kind": "drill",
+    "stage": 1,
+    "name": "Keep it up and change grip",
+    "steps": [
+      "Keep a shuttle in the air by yourself.",
+      "Use a basic grip on the forehand and a thumb grip on the backhand.",
+      "Reduce the hits between changes until you change after every shot."
+    ],
+    "watch": "Your grip changes with where the shuttle is.",
+    "focus": [
+      "grip",
+      "general"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "bwf-2017-basic-grip-and-changes"
+    ]
+  },
+  {
+    "drill_id": "grip-loose-fingers",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Loose-finger rally",
+    "steps": [
+      "Hold the handle with your thumb and first two or three fingers only.",
+      "Rally with your partner, changing grip as the shuttle needs.",
+      "Then hold it gently with all your fingers."
+    ],
+    "watch": "The racket should feel loose, and your hand should cock fully.",
+    "focus": [
+      "grip"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "downey-1993-gripping-too-tight"
+    ]
+  },
+  {
+    "drill_id": "hit-in-front-wall",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Back to the wall",
+    "steps": [
+      "Press your back flat to a wall, with your feet about 15 cm away and your knees bent.",
+      "Exchange taps and pushes with your partner, about 8 metres away.",
+      "Swap places."
+    ],
+    "watch": "If your elbow knocks the wall, meet the shuttle further in front.",
+    "focus": [
+      "drive",
+      "timing",
+      "defence",
+      "wall"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [
+      "wall"
+    ],
+    "sources": [
+      "downey-1993-wall-hit-from-front"
+    ]
+  },
+  {
+    "drill_id": "foot-stop-balance",
+    "kind": "drill",
+    "stage": 1,
+    "name": "Travel, stop, balance",
+    "steps": [
+      "Run and skip forwards and backwards with quick, light steps.",
+      "Stop on each change of direction, balanced.",
+      "Then join it up: travel, balance, prepare, hit, recover."
+    ],
+    "watch": "Be balanced before the racket moves.",
+    "focus": [
+      "footwork",
+      "balance",
+      "general"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "downey-1969-footwork-travel-balance"
+    ]
+  },
+  {
+    "drill_id": "foot-shadow",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Shadow badminton",
+    "steps": [
+      "Move to the corners and play your strokes with no shuttle.",
+      "Go for 30 to 60 seconds at a medium pace, then rest before the next set.",
+      "Change what you focus on each set, such as balance, or the lunge and recovery."
+    ],
+    "watch": "Soft feet, and quality before speed.",
+    "focus": [
+      "footwork",
+      "stamina",
+      "lunge",
+      "general",
+      "singles"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "downey-1993-shadow-badminton-duration",
+      "downey-1993-rest-between-shadow-sets"
+    ]
+  },
+  {
+    "drill_id": "foot-ladder",
+    "kind": "drill",
+    "stage": 1,
+    "name": "Ladder with mixed strides",
+    "steps": [
+      "Set up a ladder along the tramlines, with boxes of different sizes if you can.",
+      "Go forwards and backwards, then left and right.",
+      "If you have a partner, change direction when they call."
+    ],
+    "watch": "Make up your own routine once these feel easy.",
+    "focus": [
+      "footwork",
+      "speed"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [
+      "ladder or tape"
+    ],
+    "sources": [
+      "bwf-2013-ladder-footwork-drills"
+    ]
+  },
+  {
+    "drill_id": "foot-checking-step",
+    "kind": "drill",
+    "stage": 1,
+    "name": "Checking step into the lunge",
+    "steps": [
+      "From the middle of the court, move fast towards the net.",
+      "Just before the lunge, turn your non-racket foot out by about 45 degrees and bend that knee.",
+      "Lunge, then recover to the middle."
+    ],
+    "watch": "The checking step should lower you and slow you down.",
+    "focus": [
+      "footwork",
+      "lunge",
+      "net"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "downey-1993-checking-step"
+    ]
+  },
+  {
+    "drill_id": "foot-hop-balance",
+    "kind": "drill",
+    "stage": 1,
+    "name": "Hop and hold",
+    "steps": [
+      "Hop along the tramlines.",
+      "Pause on each landing and check that you are balanced."
+    ],
+    "watch": "The lower you are, the more stable you are.",
+    "focus": [
+      "balance",
+      "footwork",
+      "landing"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "bwf-2013-centre-over-base-dynamic-balance"
+    ]
+  },
+  {
+    "drill_id": "foot-land-lightly",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Land lightly",
+    "steps": [
+      "Jump for height and distance, and try different kinds of landing.",
+      "Land lightly each time.",
+      "Then do rebound jumps on the spot, from two feet to two feet."
+    ],
+    "watch": "Stop in balance before you push off again.",
+    "focus": [
+      "landing",
+      "balance",
+      "footwork"
+    ],
+    "players": 1,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "downey-1993-land-lightly-practice"
+    ]
+  },
+  {
+    "drill_id": "foot-zones",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Zone practice",
+    "steps": [
+      "Divide the court into zones.",
+      "Work in one zone until you can reach and return any shuttle hit into it.",
+      "Then link several zones together. Swap roles."
+    ],
+    "watch": "Add a zone only when the first one holds up.",
+    "focus": [
+      "accuracy",
+      "footwork",
+      "singles",
+      "general"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "downey-1993-zone-practice-control"
+    ]
+  },
+  {
+    "drill_id": "foot-low-corner",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Late in the forehand corner",
+    "steps": [
+      "Your partner sends the shuttle low into your forehand back corner.",
+      "Point your racket foot at it and stay on that foot until the swing is finished.",
+      "Play drives, clears and drops from there in sets of ten. Swap roles."
+    ],
+    "watch": "Don't pull away before you finish the hit.",
+    "focus": [
+      "footwork",
+      "drive",
+      "clear",
+      "drop",
+      "recovery"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "downey-1993-low-rearcourt-faults"
+    ]
+  },
+  {
+    "drill_id": "foot-corner-sprints",
+    "kind": "drill",
+    "stage": 4,
+    "name": "Six-corner sprints",
+    "steps": [
+      "From the middle, sprint to a corner and back without playing a shot.",
+      "Go for 20 seconds, then rest for 10.",
+      "Work through all six corners."
+    ],
+    "watch": "Keep your footwork tidy as you tire.",
+    "focus": [
+      "stamina",
+      "speed",
+      "footwork",
+      "singles"
+    ],
+    "players": 1,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "sl-six-corner-sprints"
+    ]
+  },
+  {
+    "drill_id": "stamina-multifeed",
+    "kind": "drill",
+    "stage": 4,
+    "name": "Non-stop feeding",
+    "steps": [
+      "Your partner feeds shuttles non-stop, and you play them back at a pace you can keep up.",
+      "Work for about two minutes, then rest for two. Do it three times.",
+      "Swap roles."
+    ],
+    "watch": "If you get very tired, stop. Tired practice lowers the quality of your strokes.",
+    "focus": [
+      "stamina"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [
+      "plenty of shuttles"
+    ],
+    "sources": [
+      "downey-1993-multifeed-stamina"
+    ]
+  },
+  {
+    "drill_id": "stamina-skipping",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Skipping intervals",
+    "steps": [
+      "Skip for two minutes, then rest for one.",
+      "Repeat, up to six times.",
+      "If one minute of rest isn't enough, take two."
+    ],
+    "watch": "Stay light on your feet.",
+    "focus": [
+      "stamina",
+      "footwork"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [
+      "skipping rope"
+    ],
+    "sources": [
+      "downey-1969-skipping-intervals"
+    ]
+  },
+  {
+    "drill_id": "shot-test",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Test one shot",
+    "steps": [
+      "Pick one shot and have your partner feed you ten while you stand still.",
+      "Count the good ones.",
+      "In a game afterwards, count how many land where you aimed."
+    ],
+    "watch": "The gap between the two scores shows how it holds up under pressure.",
+    "focus": [
+      "accuracy",
+      "general"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "sl-test-shot-under-pressure"
+    ]
+  },
+  {
+    "drill_id": "pair-left-hander",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Cover for a left-handed partner",
+    "steps": [
+      "Without a shuttle, your partner shadows attacks from the back.",
+      "Watch which shoulder they hit from and cover the straight line from it.",
+      "Call out the line you're covering."
+    ],
+    "watch": "With a left-hander, everything is mirrored.",
+    "focus": [
+      "doubles",
+      "left_hander"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "sl-left-hander-behind-you"
+    ]
+  },
+  {
+    "drill_id": "game-net",
+    "kind": "game",
+    "stage": 5,
+    "name": "Front-to-front game",
+    "steps": [
+      "Play a normal game with one extra rule: any shot hit from the front must be returned to the front."
+    ],
+    "watch": "Get your racket up early at the net.",
+    "focus": [
+      "net",
+      "kill",
+      "return_serve"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "downey-1993-six-conditioned-games"
+    ]
+  },
+  {
+    "drill_id": "game-no-smash",
+    "kind": "game",
+    "stage": 5,
+    "name": "No-smash game",
+    "steps": [
+      "Play a normal game with one extra rule: no smashes unless you're at the net."
+    ],
+    "watch": "Use the longer rallies to move your opponent around.",
+    "focus": [
+      "stamina",
+      "lift",
+      "clear",
+      "drop",
+      "kill"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "downey-1993-six-conditioned-games"
+    ]
+  },
+  {
+    "drill_id": "game-corners",
+    "kind": "game",
+    "stage": 5,
+    "name": "Clears and drops only",
+    "steps": [
+      "Play a game with no shots to the midcourt, so only clears and drops."
+    ],
+    "watch": "Your accuracy decides the rally here.",
+    "focus": [
+      "clear",
+      "drop",
+      "accuracy",
+      "singles",
+      "deception"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "downey-1993-six-conditioned-games"
+    ]
+  },
+  {
+    "drill_id": "game-walk-back",
+    "kind": "game",
+    "stage": 5,
+    "name": "Walk-back game",
+    "steps": [
+      "Play a normal game with one extra rule: walk back into position after every clear or lift to the back."
+    ],
+    "watch": "Hit it high enough to give yourself the time.",
+    "focus": [
+      "footwork",
+      "clear",
+      "lift",
+      "recovery",
+      "balance"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "downey-1993-six-conditioned-games"
+    ]
+  },
+  {
+    "drill_id": "game-no-lift",
+    "kind": "game",
+    "stage": 5,
+    "name": "No lifting the smash",
+    "steps": [
+      "Play a normal game with one extra rule: no lifts in reply to a smash."
+    ],
+    "watch": "Look for a block or a flat reply.",
+    "focus": [
+      "defence",
+      "doubles",
+      "drive"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "downey-1993-six-conditioned-games"
+    ]
+  },
+  {
+    "drill_id": "game-smash-three",
+    "kind": "game",
+    "stage": 5,
+    "name": "Smash for three",
+    "steps": [
+      "Play a normal game with one extra rule: a rally won with a smash, or the shot after one, scores three points instead of one."
+    ],
+    "watch": "Wait for the right shuttle before you smash.",
+    "focus": [
+      "smash",
+      "power"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "bwf-2017-smash-introductory-progression"
+    ]
+  },
+  {
+    "drill_id": "game-disguise",
+    "kind": "game",
+    "stage": 5,
+    "name": "Disguised winners only",
+    "steps": [
+      "Play points where you can only score with a disguised shot."
+    ],
+    "watch": "Use the same preparation as you did in the drills.",
+    "focus": [
+      "deception"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "sl-practise-deception"
+    ]
+  },
+  {
+    "drill_id": "game-backhand",
+    "kind": "game",
+    "stage": 5,
+    "name": "Backhand corner game",
+    "steps": [
+      "Play a normal game with one extra rule: play a backhand clear whenever the shuttle goes to your backhand back corner, or lose the rally.",
+      "Ask your partner to send most of their clears and lifts there."
+    ],
+    "watch": "Count how often you try it and how often it works.",
+    "focus": [
+      "backhand",
+      "clear"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "downey-1993-conditioned-game-one-rule"
+    ]
+  },
+  {
+    "drill_id": "game-one-rule",
+    "kind": "game",
+    "stage": 5,
+    "name": "One-rule game",
+    "steps": [
+      "Play a normal game with one extra rule: when you get the chance to use today's skill, you must use it or lose the rally."
+    ],
+    "watch": "Count how often you try it and how often it works.",
+    "focus": [
+      "general"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "downey-1993-conditioned-game-one-rule"
+    ]
+  },
+  {
+    "drill_id": "game-mixed-low",
+    "kind": "game",
+    "stage": 5,
+    "name": "Low rally down the side",
+    "steps": [
+      "Play mixed with both pairs front and back, and rally down one side only.",
+      "Keep the shuttle low, so the other pair has to lift.",
+      "When they are out of position, win it with a cross-court shot."
+    ],
+    "watch": "If they reach the cross-court shot, carry on down the other side.",
+    "focus": [
+      "mixed",
+      "doubles"
+    ],
+    "players": 4,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "downey-coach-mixed-low-rally"
+    ]
+  },
+  {
+    "drill_id": "net-kills-from-a-throw",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Net kills from a throw",
+    "steps": [
+      "Shadow the kill without a shuttle, first with your eyes open, then closed.",
+      "Your partner throws shuttles by hand and you kill them, with no net. They stand somewhere safe, and you never hit at them.",
+      "Do the same over a net.",
+      "Then your partner varies the throw, so you choose between a kill and a net shot. Swap roles."
+    ],
+    "watch": "Close to the net, the action is very short.",
+    "focus": [
+      "kill",
+      "net"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "bwf-l1-drill-net-kills-from-a-throw"
+    ]
+  },
+  {
+    "drill_id": "tap-tap-kill",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Tap, tap, kill",
+    "steps": [
+      "Start behind the front service line. Your partner sends the shuttle about 30 cm above the net.",
+      "Jump forwards, tap it back and land. Push straight back behind the line.",
+      "Do the same with the second shuttle. Kill the third from the top of the net.",
+      "Recover behind the line, even after the kill. Swap roles."
+    ],
+    "watch": "Always assume the shuttle will come back.",
+    "focus": [
+      "kill",
+      "net",
+      "doubles"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "downey-doubles-drill-tap-tap-kill"
+    ]
+  },
+  {
+    "drill_id": "kill-against-two-feeders",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Kill against two feeders",
+    "steps": [
+      "Stand behind the T. Two feeders on the other side send the shuttle just above the net, to your left or right.",
+      "Jump forwards, tap it to waist height at or beside them, and recover quickly.",
+      "After the fourth hit, kill it whenever you like.",
+      "Play 5 to 10 rallies, then change places."
+    ],
+    "watch": null,
+    "focus": [
+      "kill",
+      "net",
+      "doubles"
+    ],
+    "players": 3,
+    "level": "experienced",
+    "kit": [],
+    "sources": [
+      "downey-doubles-drill-kill-against-two-feeders"
+    ]
+  },
+  {
+    "drill_id": "smash-then-kill",
+    "kind": "drill",
+    "stage": 4,
+    "name": "Smash, then kill",
+    "steps": [
+      "Your partner lifts a shuttle about three-quarters of the way to the back. Smash it.",
+      "They play the next one at the net. Move in and kill it, if you can.",
+      "Go back to the centre quickly and repeat.",
+      "Aim for around 5 sets of 12 shuttles. Swap roles."
+    ],
+    "watch": "Bring your racket up straight after the smash.",
+    "focus": [
+      "kill",
+      "smash",
+      "stamina",
+      "singles"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [
+      "plenty of shuttles"
+    ],
+    "sources": [
+      "insight-drill-smash-then-kill"
+    ]
+  },
+  {
+    "drill_id": "random-net-attack",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Random net attack",
+    "steps": [
+      "Stand at the net. Your partner stands in the middle or to one side.",
+      "They hit shuttles up to you at different heights and speeds.",
+      "Attack each one, choosing a different angle. Swap roles."
+    ],
+    "watch": "Keep your racket and elbow up. Placement matters more than power.",
+    "focus": [
+      "net",
+      "kill",
+      "doubles"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [
+      "plenty of shuttles"
+    ],
+    "sources": [
+      "insight-drill-random-net-attack"
+    ]
+  },
+  {
+    "drill_id": "hit-it-off-the-tape",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Hit it off the tape",
+    "steps": [
+      "Jam an old feather shuttle onto the top of the net by its feathers, with the base pointing up.",
+      "Stand as if to receive serve.",
+      "Spring forwards and hit the shuttle down off the net.",
+      "Hit 10 from the right court and 10 from the left, half forehand and half backhand. Do it three times."
+    ],
+    "watch": null,
+    "focus": [
+      "kill",
+      "net",
+      "return_serve"
+    ],
+    "players": 1,
+    "level": "intermediate",
+    "kit": [
+      "old feather shuttles"
+    ],
+    "sources": [
+      "downey-doubles-drill-hit-it-off-the-tape"
+    ]
+  },
+  {
+    "drill_id": "pull-them-to-the-net",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Pull them to the net",
+    "steps": [
+      "Your partner stands at the back and throws a shuttle over the net to you.",
+      "Play a net shot. Once you've hit it, your partner runs in to catch it.",
+      "Score one point if they have to step into the front of the court, and three if it lands there.",
+      "Have 10 tries, then swap."
+    ],
+    "watch": null,
+    "focus": [
+      "net",
+      "accuracy"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "bwf-l1-drill-pull-them-to-the-net"
+    ]
+  },
+  {
+    "drill_id": "five-lives-at-the-net",
+    "kind": "game",
+    "stage": 5,
+    "name": "Five lives at the net",
+    "steps": [
+      "Stand behind the front service line and rally with net shots only.",
+      "Let the shuttle fall below net height, step in, and play it just over the net.",
+      "Get back behind the line after each shot.",
+      "You each have five lives. Lose one each time you fail to return the shuttle to the front of the court."
+    ],
+    "watch": null,
+    "focus": [
+      "net"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "downey-coach-drill-five-lives-at-the-net"
+    ]
+  },
+  {
+    "drill_id": "thirty-second-net-shots",
+    "kind": "drill",
+    "stage": 4,
+    "name": "Thirty-second net shots",
+    "steps": [
+      "Two feeders stand at the net, one on each side of the court. A counter sits in the middle of the court.",
+      "The hitter plays a forehand net shot, goes back behind the counter, then plays a backhand net shot on the other side.",
+      "Keep going for 30 seconds. The counter counts every net shot that tumbles over.",
+      "Change places until everyone has done each job."
+    ],
+    "watch": "Keep the lunge and recovery tidy when you get tired.",
+    "focus": [
+      "net",
+      "footwork",
+      "stamina"
+    ],
+    "players": 4,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "uvic-drill-thirty-second-net-shots"
+    ]
+  },
+  {
+    "drill_id": "fast-rally-from-the-t",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Fast rally from the T",
+    "steps": [
+      "Both stand at the T, on opposite sides of the net.",
+      "Rally as fast as you can without hitting so hard that it breaks down.",
+      "Keep your feet light and your grip relaxed, so you can change grip quickly."
+    ],
+    "watch": "Keep your racket out in front of you.",
+    "focus": [
+      "net",
+      "grip",
+      "doubles",
+      "speed"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "insight-drill-fast-rally-from-the-t"
+    ]
+  },
+  {
+    "drill_id": "lifts-against-a-wall",
+    "kind": "drill",
+    "stage": 1,
+    "name": "Lifts against a wall",
+    "steps": [
+      "Hit a soft ball against a wall with a lifting action, and let it bounce each time.",
+      "Use your thumb behind the handle for backhands and a basic grip for forehands. Turn your forearm and flick.",
+      "Next, hit the ball without a bounce.",
+      "Then do the same with a shuttle."
+    ],
+    "watch": null,
+    "focus": [
+      "lift",
+      "backhand",
+      "wall"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [
+      "soft ball",
+      "flat wall"
+    ],
+    "sources": [
+      "bwf-l1-drill-lifts-against-a-wall"
+    ]
+  },
+  {
+    "drill_id": "lift-to-the-back-lines",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Lift to the back lines",
+    "steps": [
+      "Your partner stands near the net and throws a shuttle over to you.",
+      "Lift it to the back. Your partner can only move back once you've hit it, and can't turn their back on the net.",
+      "Score one point if they have to step into the back tramlines, and three if it lands there.",
+      "Have 10 tries, then swap. Do both forehand and backhand."
+    ],
+    "watch": "Make your lift look like a net shot.",
+    "focus": [
+      "lift",
+      "accuracy"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "bwf-l1-drill-lift-to-the-back-lines"
+    ]
+  },
+  {
+    "drill_id": "drop-and-lift-rally",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Drop and lift rally",
+    "steps": [
+      "Both start in the middle of your own side. One of you serves high.",
+      "The other goes back, plays a drop shot and returns to the middle.",
+      "The server moves in, lifts to the back and returns to the middle. Keep it going.",
+      "Stop when each of you has done your shot properly five times, then swap."
+    ],
+    "watch": null,
+    "focus": [
+      "lift",
+      "drop",
+      "footwork",
+      "singles"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "downey-coach-drill-drop-and-lift-rally"
+    ]
+  },
+  {
+    "drill_id": "net-net-surprise-lift",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Net, net, surprise lift",
+    "steps": [
+      "Rally with net shots.",
+      "When you're ready, one of you lifts instead.",
+      "Play the rally out from there."
+    ],
+    "watch": "Make the lift look like another net shot.",
+    "focus": [
+      "lift",
+      "net",
+      "deception"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "bwf-l1-drill-net-net-surprise-lift"
+    ]
+  },
+  {
+    "drill_id": "clear-drop-net-lift",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Clear, drop, net, lift",
+    "steps": [
+      "Take turns to hit, always in the same order.",
+      "The order is clear, drop shot, net shot, lift.",
+      "After the lift, start again with a clear and keep the rally going."
+    ],
+    "watch": null,
+    "focus": [
+      "lift",
+      "net",
+      "clear",
+      "drop",
+      "singles"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "bwf-l1-drill-clear-drop-net-lift"
+    ]
+  },
+  {
+    "drill_id": "flat-lift-then-defend",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Flat lift, then defend",
+    "steps": [
+      "Your partner plays a soft shot, like a drop or a block.",
+      "Step in and play a flat lift, then stay high up the court.",
+      "Your partner smashes it back at you. Reply with an aggressive shot.",
+      "Practise from both sides, and with cross-court feeds. Swap roles."
+    ],
+    "watch": null,
+    "focus": [
+      "lift",
+      "defence"
+    ],
+    "players": 2,
+    "level": "experienced",
+    "kit": [],
+    "sources": [
+      "insight-drill-flat-lift-then-defend"
+    ]
+  },
+  {
+    "drill_id": "lift-against-drops",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Lift against drops",
+    "steps": [
+      "Your partner stands at the back on one side.",
+      "Keep lifting to them, mixing flat lifts and high lifts.",
+      "They play drops to both sides at different speeds. Later, they add some smashes or clears.",
+      "Swap roles."
+    ],
+    "watch": null,
+    "focus": [
+      "lift",
+      "footwork"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "insight-drill-lift-against-drops"
+    ]
+  },
+  {
+    "drill_id": "throw-downs",
+    "kind": "drill",
+    "stage": 4,
+    "name": "Throw-downs",
+    "steps": [
+      "Your partner stands near the front service line with a row of shuttles.",
+      "They throw them down one by one.",
+      "Cover the front and middle of the court, and lift each one. Swap roles."
+    ],
+    "watch": "Keep your legs bent and stay low.",
+    "focus": [
+      "lift",
+      "footwork",
+      "stamina",
+      "singles"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [
+      "plenty of shuttles"
+    ],
+    "sources": [
+      "insight-drill-throw-downs"
+    ]
+  },
+  {
+    "drill_id": "backhand-lift-in-a-circle",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Backhand lift in a circle",
+    "steps": [
+      "One of you throws the shuttles. The others start in the centre of the court.",
+      "Take turns: split step, lunge and play a backhand lift.",
+      "Aim for the back line. Add targets if you want to keep score.",
+      "Change the thrower so everyone hits."
+    ],
+    "watch": null,
+    "focus": [
+      "lift",
+      "backhand",
+      "lunge"
+    ],
+    "players": 4,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "shuttle-time-drill-backhand-lift-in-a-circle"
+    ]
+  },
+  {
+    "drill_id": "hanging-shuttle-drops",
+    "kind": "drill",
+    "stage": 1,
+    "name": "Hanging shuttle drops",
+    "steps": [
+      "Hang a shuttle at a relaxed hitting height.",
+      "Step back to load your rear leg, then push up and forwards off it.",
+      "Swing as if throwing, then slow the racket head just before you hit."
+    ],
+    "watch": null,
+    "focus": [
+      "drop"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [
+      "shuttle on a string"
+    ],
+    "sources": [
+      "bwf-l1-drill-hanging-shuttle-drops"
+    ]
+  },
+  {
+    "drill_id": "three-points-for-a-drop",
+    "kind": "game",
+    "stage": 5,
+    "name": "Three points for a drop",
+    "steps": [
+      "Play a normal game with one extra rule: a rally won with a drop shot, or the shot after one, scores three points instead of one."
+    ],
+    "watch": null,
+    "focus": [
+      "drop",
+      "singles"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "bwf-l1-drill-three-points-for-a-drop"
+    ]
+  },
+  {
+    "drill_id": "hanging-shuttle-drives",
+    "kind": "drill",
+    "stage": 1,
+    "name": "Hanging shuttle drives",
+    "steps": [
+      "Shadow the drive without a shuttle, then repeat it with your eyes closed.",
+      "Hang a shuttle and hit it with a forehand drive action.",
+      "Do the same with a backhand drive."
+    ],
+    "watch": null,
+    "focus": [
+      "drive",
+      "backhand"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [
+      "shuttle on a string"
+    ],
+    "sources": [
+      "bwf-l1-drill-hanging-shuttle-drives"
+    ]
+  },
+  {
+    "drill_id": "drives-against-a-wall",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Drives against a wall",
+    "steps": [
+      "Rally against a wall with forehand drives.",
+      "Aim slightly higher up the wall, so the shuttle comes back at drive height."
+    ],
+    "watch": null,
+    "focus": [
+      "drive",
+      "wall"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [
+      "flat wall"
+    ],
+    "sources": [
+      "insight-drill-drives-against-a-wall"
+    ]
+  },
+  {
+    "drill_id": "drives-with-two-shuttles",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Drives with two shuttles",
+    "steps": [
+      "Drive back and forth with your partner, with two shuttles in play at once.",
+      "Keep your swing short, so you're ready for the next one."
+    ],
+    "watch": null,
+    "focus": [
+      "drive",
+      "speed",
+      "accuracy"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "insight-drill-drives-with-two-shuttles"
+    ]
+  },
+  {
+    "drill_id": "beat-the-clock-drives",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Beat the clock drives",
+    "steps": [
+      "Stand about 2.5 metres from the net, one on each side.",
+      "Hit as many shots as you can in 30 seconds.",
+      "If you make a mistake, your count goes back to zero.",
+      "Make the time longer as you improve."
+    ],
+    "watch": null,
+    "focus": [
+      "drive",
+      "speed"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [
+      "timer"
+    ],
+    "sources": [
+      "shuttle-time-drill-beat-the-clock-drives"
+    ]
+  },
+  {
+    "drill_id": "drives-thrown-from-the-net",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Drives thrown from the net",
+    "steps": [
+      "Your partner stands at the net and throws the shuttle down to you overarm.",
+      "They drop down behind the net straight away, out of the way of your shot.",
+      "Drive it back, straight or cross-court. Swap roles."
+    ],
+    "watch": null,
+    "focus": [
+      "drive"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "bwf-l1-drill-drives-thrown-from-the-net"
+    ]
+  },
+  {
+    "drill_id": "drive-duel",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Drive duel",
+    "steps": [
+      "Face each other in the middle of the court. One of you drives the shuttle so it skims the net.",
+      "Rally at speed with fast taps. Hit from in front of your body and aim to catch your partner unready.",
+      "When the rally breaks down, start again with a fast serve. Play 10 rallies."
+    ],
+    "watch": "There is little time to follow through, so stop the racket head at contact.",
+    "focus": [
+      "drive",
+      "doubles",
+      "speed"
+    ],
+    "players": 2,
+    "level": "experienced",
+    "kit": [],
+    "sources": [
+      "downey-doubles-drill-drive-duel"
+    ]
+  },
+  {
+    "drill_id": "side-to-side-drives",
+    "kind": "drill",
+    "stage": 4,
+    "name": "Side-to-side drives",
+    "steps": [
+      "Drive at each other from the middle of the court.",
+      "Now aim to your partner's left or right as well, so they have to jump or stretch.",
+      "Move back into position as soon as you've hit it.",
+      "Play 10 rallies."
+    ],
+    "watch": null,
+    "focus": [
+      "drive",
+      "doubles",
+      "footwork",
+      "stamina"
+    ],
+    "players": 2,
+    "level": "experienced",
+    "kit": [],
+    "sources": [
+      "downey-doubles-drill-side-to-side-drives"
+    ]
+  },
+  {
+    "drill_id": "two-against-two-drive-battle",
+    "kind": "game",
+    "stage": 5,
+    "name": "Two-against-two drive battle",
+    "steps": [
+      "Play two against two from the middle of the court. Start each rally with a fast drive.",
+      "Rally at speed until someone hits a winner or forces a mistake.",
+      "If the shuttle drops below the net, push it back before you speed up again.",
+      "Play 10 rallies."
+    ],
+    "watch": null,
+    "focus": [
+      "drive",
+      "doubles"
+    ],
+    "players": 4,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "downey-doubles-drill-two-against-two-drive-battle"
+    ]
+  },
+  {
+    "drill_id": "body-drives-game",
+    "kind": "game",
+    "stage": 5,
+    "name": "Body drives game",
+    "steps": [
+      "Stand 5 to 6 metres apart. Start each rally with a backhand serve.",
+      "Rally with fast, flat drives, slowly at first.",
+      "Score a point when the shuttle touches your partner's body. Only aim below head height."
+    ],
+    "watch": null,
+    "focus": [
+      "drive",
+      "backhand"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "shuttle-time-drill-body-drives-game"
+    ]
+  },
+  {
+    "drill_id": "tap-rally-at-the-net",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Tap rally at the net",
+    "steps": [
+      "Stand in the front of the court. Your partner sends drives that skim the net.",
+      "Tap each one back at speed as it crosses the net. Don't step back.",
+      "Play 5 rallies with a forehand grip and 5 with a backhand grip. Swap roles."
+    ],
+    "watch": null,
+    "focus": [
+      "drive",
+      "net",
+      "grip",
+      "speed"
+    ],
+    "players": 2,
+    "level": "experienced",
+    "kit": [],
+    "sources": [
+      "downey-doubles-drill-tap-rally-at-the-net"
+    ]
+  },
+  {
+    "drill_id": "backhand-low-serves-to-a-target",
+    "kind": "drill",
+    "stage": 1,
+    "name": "Backhand low serves to a target",
+    "steps": [
+      "Put down a hoop or bucket as a target. You don't need a net.",
+      "Use a backhand low serve to land the shuttle in it.",
+      "Use targets of different sizes, and give the smallest the most points. Add up your score after a set time."
+    ],
+    "watch": null,
+    "focus": [
+      "serve",
+      "low_serve",
+      "backhand",
+      "accuracy"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [
+      "hoop or bucket"
+    ],
+    "sources": [
+      "bwf-l1-drill-backhand-low-serves-to-a-target"
+    ]
+  },
+  {
+    "drill_id": "flick-serves-to-a-target",
+    "kind": "drill",
+    "stage": 1,
+    "name": "Flick serves to a target",
+    "steps": [
+      "Put down a hoop or bucket, far enough away that you have to flick the shuttle.",
+      "Use a backhand flick serve to land the shuttle in it. You don't need a net.",
+      "Use targets of different sizes, and give the smallest the most points. Add up your score after a set time."
+    ],
+    "watch": null,
+    "focus": [
+      "serve",
+      "flick_serve",
+      "backhand",
+      "accuracy"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [
+      "hoop or bucket"
+    ],
+    "sources": [
+      "bwf-l1-drill-flick-serves-to-a-target"
+    ]
+  },
+  {
+    "drill_id": "serve-off-the-strings",
+    "kind": "drill",
+    "stage": 1,
+    "name": "Serve off the strings",
+    "steps": [
+      "Use a basic forehand grip and rest the shuttle on your strings. You'll need to bend forwards a little.",
+      "Cock your wrist for a short backswing, then flick the shuttle out of your hand.",
+      "Once that works, drop the shuttle from a little higher and use a longer swing."
+    ],
+    "watch": null,
+    "focus": [
+      "serve",
+      "flick_serve",
+      "high_serve"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "bwf-l1-drill-serve-off-the-strings"
+    ]
+  },
+  {
+    "drill_id": "flick-serve-duel",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Flick serve duel",
+    "steps": [
+      "Stand on opposite sides of the net. Each put a target near the back service line of your own service box.",
+      "Take turns to flick serve at each other's target.",
+      "Count your hits. The highest score after a set time wins."
+    ],
+    "watch": null,
+    "focus": [
+      "serve",
+      "flick_serve",
+      "accuracy"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [
+      "two targets"
+    ],
+    "sources": [
+      "bwf-l1-drill-flick-serve-duel"
+    ]
+  },
+  {
+    "drill_id": "flick-serves-only",
+    "kind": "game",
+    "stage": 5,
+    "name": "Flick serves only",
+    "steps": [
+      "Play a normal game with one extra rule: every serve must be a flick serve.",
+      "Take turns to serve, and allow a second try if the first one misses.",
+      "The receiver stands in different places, so the server has to choose where to aim."
+    ],
+    "watch": null,
+    "focus": [
+      "serve",
+      "flick_serve",
+      "return_serve"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "bwf-l1-drill-flick-serves-only"
+    ]
+  },
+  {
+    "drill_id": "low-or-flick-contest",
+    "kind": "game",
+    "stage": 5,
+    "name": "Low or flick contest",
+    "steps": [
+      "One of you serves, choosing a low serve or a flick serve each time.",
+      "The receiver tries to hit every serve down.",
+      "If the receiver has to lift or clear, the server wins the point. Swap roles."
+    ],
+    "watch": null,
+    "focus": [
+      "serve",
+      "low_serve",
+      "flick_serve",
+      "return_serve",
+      "deception",
+      "doubles"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "downey-coach-drill-low-or-flick-contest"
+    ]
+  },
+  {
+    "drill_id": "four-replies-to-a-low-serve",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Four replies to a low serve",
+    "steps": [
+      "Your partner serves low, at you or to either side.",
+      "Practise four replies: to the side of the front court, to the side of the midcourt, to the centre of the midcourt, and a lift to the back.",
+      "Always play it away from the server. Swap roles."
+    ],
+    "watch": null,
+    "focus": [
+      "return_serve",
+      "low_serve",
+      "serve",
+      "doubles"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "downey-coach-drill-four-replies-to-a-low-serve"
+    ]
+  },
+  {
+    "drill_id": "kill-the-low-smash-the-flick",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Kill the low, smash the flick",
+    "steps": [
+      "Stand ready to receive serve. Your partner mixes low and flick serves, to the side or the centre.",
+      "Try to kill the low ones and smash the flicks.",
+      "Take 10 serves from each service court, then swap."
+    ],
+    "watch": null,
+    "focus": [
+      "return_serve",
+      "kill",
+      "smash",
+      "doubles"
+    ],
+    "players": 2,
+    "level": "experienced",
+    "kit": [],
+    "sources": [
+      "downey-doubles-drill-kill-the-low-smash-the-flick"
+    ]
+  },
+  {
+    "drill_id": "shadow-the-flick-return",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Shadow the flick return",
+    "steps": [
+      "Stand as if to receive serve, without a shuttle.",
+      "Imagine a flick serve, leap backwards and shadow your return.",
+      "Do 10 from the right court and 10 from the left."
+    ],
+    "watch": null,
+    "focus": [
+      "return_serve",
+      "footwork"
+    ],
+    "players": 1,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "downey-doubles-drill-shadow-the-flick-return"
+    ]
+  },
+  {
+    "drill_id": "returns-to-four-corners",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Returns to four corners",
+    "steps": [
+      "Your partner serves high four times. Return one to each corner.",
+      "After each return, they stand a shuttle where it landed.",
+      "Look at how far each one is from the lines, then try to get closer. Swap roles."
+    ],
+    "watch": null,
+    "focus": [
+      "return_serve",
+      "accuracy",
+      "singles"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [
+      "4 shuttles"
+    ],
+    "sources": [
+      "aitken-drill-returns-to-four-corners"
+    ]
+  },
+  {
+    "drill_id": "take-the-serve-early",
+    "kind": "game",
+    "stage": 5,
+    "name": "Take the serve early",
+    "steps": [
+      "Fix a marker halfway down the net. One of you is the umpire.",
+      "The other two play singles with low serves only.",
+      "The umpire calls a fault if a return of serve is hit below the marker. Change places."
+    ],
+    "watch": null,
+    "focus": [
+      "return_serve",
+      "low_serve",
+      "singles"
+    ],
+    "players": 3,
+    "level": "intermediate",
+    "kit": [
+      "marker for the net"
+    ],
+    "sources": [
+      "bwf-l1-drill-take-the-serve-early"
+    ]
+  },
+  {
+    "drill_id": "two-returns-only",
+    "kind": "game",
+    "stage": 5,
+    "name": "Two returns only",
+    "steps": [
+      "Play singles, but each of you may use only two kinds of return, such as a straight clear and a cross-court drop.",
+      "Play the rest of each rally as normal.",
+      "Afterwards, talk about how well your returns worked."
+    ],
+    "watch": null,
+    "focus": [
+      "return_serve",
+      "singles"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "bwf-l1-drill-two-returns-only"
+    ]
+  },
+  {
+    "drill_id": "defence-against-a-wall",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Defence against a wall",
+    "steps": [
+      "Rally against a wall from your defensive stance.",
+      "Bend your knees, stay low and keep your elbow in front of your body.",
+      "Use mainly your backhand."
+    ],
+    "watch": null,
+    "focus": [
+      "defence",
+      "backhand",
+      "wall"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [
+      "flat wall"
+    ],
+    "sources": [
+      "shuttle-time-drill-defence-against-a-wall"
+    ]
+  },
+  {
+    "drill_id": "blocks-from-a-throw",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Blocks from a throw",
+    "steps": [
+      "Your partner throws the shuttle at waist height or below.",
+      "Start with your racket and elbow in front of you. Block it back with a short push and no big backswing.",
+      "Practise backhand blocks, then forehand blocks, then alternate them.",
+      "Swap after 10 shots."
+    ],
+    "watch": null,
+    "focus": [
+      "defence",
+      "backhand"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "shuttle-time-drill-blocks-from-a-throw"
+    ]
+  },
+  {
+    "drill_id": "smash-block-net-lift",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Smash, block, net, lift",
+    "steps": [
+      "One of you serves high and the other smashes.",
+      "The server blocks to the net. The smasher plays a net shot back.",
+      "The server lifts, and the pattern starts again.",
+      "Swap after a set number of smashes."
+    ],
+    "watch": null,
+    "focus": [
+      "defence",
+      "smash",
+      "lift",
+      "net"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "shuttle-time-drill-smash-block-net-lift"
+    ]
+  },
+  {
+    "drill_id": "body-blocks",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Body blocks",
+    "steps": [
+      "First, block the shuttle to each other with no net.",
+      "Then your partner stands at the front and hits down towards your body.",
+      "Block each one back from the middle of the court. Swap roles."
+    ],
+    "watch": null,
+    "focus": [
+      "defence",
+      "backhand"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "bwf-l1-drill-body-blocks"
+    ]
+  },
+  {
+    "drill_id": "pressure-defence",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Pressure defence",
+    "steps": [
+      "Your partner stands near the net, but not too close, and hits down at you with a short action.",
+      "Defend each one and keep the rally going. It should feel hard, but not break down too often.",
+      "To practise changing grip, ask them to switch sides. Swap roles."
+    ],
+    "watch": null,
+    "focus": [
+      "defence",
+      "grip",
+      "doubles"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "insight-drill-pressure-defence"
+    ]
+  },
+  {
+    "drill_id": "low-side-to-side-defence",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Low side-to-side defence",
+    "steps": [
+      "Use half a court. Your partner stands near the front service line and takes every shot above the net, so it comes down at you.",
+      "Move from side to side and play controlled defensive shots.",
+      "If you creep forwards, they lift over your head. Swap roles."
+    ],
+    "watch": "Keep your legs bent the whole time.",
+    "focus": [
+      "defence",
+      "footwork"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "insight-drill-low-side-to-side-defence"
+    ]
+  },
+  {
+    "drill_id": "drive-the-smash-back",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Drive the smash back",
+    "steps": [
+      "Serve high, and your partner smashes at you.",
+      "Step in, meet it early and drive it flat back at them. They drive it back.",
+      "Lift it to the back, so they can smash again.",
+      "Do 5 on your forehand, 5 on your backhand, 10 alternating and 10 to either side."
+    ],
+    "watch": null,
+    "focus": [
+      "defence",
+      "drive",
+      "doubles"
+    ],
+    "players": 2,
+    "level": "experienced",
+    "kit": [],
+    "sources": [
+      "downey-doubles-drill-drive-the-smash-back"
+    ]
+  },
+  {
+    "drill_id": "block-and-recover",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Block and recover",
+    "steps": [
+      "You defend against two: one at the back, one at the front. Serve high to the back.",
+      "The back player smashes. Block it so it skims the net, and recover.",
+      "The front player taps it at you. Lift it to the back and get ready again.",
+      "Do 5 forehand blocks, 5 backhand blocks, then 10 alternating. Change places."
+    ],
+    "watch": null,
+    "focus": [
+      "defence",
+      "net",
+      "lift",
+      "doubles"
+    ],
+    "players": 3,
+    "level": "experienced",
+    "kit": [],
+    "sources": [
+      "downey-doubles-drill-block-and-recover"
+    ]
+  },
+  {
+    "drill_id": "two-defend-two-attack",
+    "kind": "game",
+    "stage": 5,
+    "name": "Two defend, two attack",
+    "steps": [
+      "One pair defends side by side and serves high to the back.",
+      "The other pair attacks with smashes, drops and attacking clears, trying to win the rally.",
+      "The defenders must lift every reply to the back.",
+      "Play 10 rallies, then swap."
+    ],
+    "watch": null,
+    "focus": [
+      "defence",
+      "lift",
+      "doubles",
+      "stamina"
+    ],
+    "players": 4,
+    "level": "experienced",
+    "kit": [],
+    "sources": [
+      "downey-doubles-drill-two-defend-two-attack"
+    ]
+  },
+  {
+    "drill_id": "backhands-with-your-back-to-a-wall",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Backhands with your back to a wall",
+    "steps": [
+      "Stand with your back to a wall and start your backhand backswing.",
+      "Your partner throws a shuttle by hand. Hit it into the wall behind you.",
+      "Turn round to face the wall. Swap roles."
+    ],
+    "watch": null,
+    "focus": [
+      "backhand",
+      "clear",
+      "wall"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [
+      "flat wall"
+    ],
+    "sources": [
+      "bwf-l1-drill-backhands-with-your-back-to-a-wall"
+    ]
+  },
+  {
+    "drill_id": "backhand-drops-from-a-feed",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Backhand drops from a feed",
+    "steps": [
+      "Your partner hits one shuttle at a time over the net to your backhand.",
+      "Turn your back to the net and play a backhand drop.",
+      "Turn round to face the net before the next feed. Swap roles."
+    ],
+    "watch": "Plant your leading foot with the hit, or just before it.",
+    "focus": [
+      "backhand",
+      "drop"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "bwf-l1-drill-backhand-drops-from-a-feed"
+    ]
+  },
+  {
+    "drill_id": "spin-and-stop",
+    "kind": "drill",
+    "stage": 1,
+    "name": "Spin and stop",
+    "steps": [
+      "Spin the racket in your hand.",
+      "Stop it in a forehand grip, then spin again and stop in a backhand grip.",
+      "Do it by feel, without looking. Keep going until you get it right every time."
+    ],
+    "watch": null,
+    "focus": [
+      "grip"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "downey-bbfa-drill-spin-and-stop"
+    ]
+  },
+  {
+    "drill_id": "forehand-backhand-change",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Forehand, backhand, change",
+    "steps": [
+      "Your partner throws shuttles underarm, first to your forehand, then to your backhand.",
+      "Change grip and hit each one. You don't need a net.",
+      "Keep your fingers relaxed. Swap after 12 shots."
+    ],
+    "watch": null,
+    "focus": [
+      "grip",
+      "backhand"
+    ],
+    "players": 2,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "shuttle-time-drill-forehand-backhand-change"
+    ]
+  },
+  {
+    "drill_id": "guess-the-side",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Guess the side",
+    "steps": [
+      "Line up in front of a thrower, who hides which side they'll throw to.",
+      "Move across with chassé steps and hit the target with the right grip.",
+      "Score a point for each hit with the correct grip. Then the next player goes."
+    ],
+    "watch": null,
+    "focus": [
+      "grip",
+      "backhand",
+      "footwork",
+      "accuracy"
+    ],
+    "players": 3,
+    "level": "beginner",
+    "kit": [
+      "target"
+    ],
+    "sources": [
+      "shuttle-time-drill-guess-the-side"
+    ]
+  },
+  {
+    "drill_id": "overhead-then-backhand-at-the-front",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Overhead, then backhand at the front",
+    "steps": [
+      "Hang a shuttle at overhead height. Your partner stands in front with shuttles.",
+      "Hit the hanging shuttle with a forehand overhead action and a basic grip.",
+      "Run forwards, change to a thumb grip and hit the shuttle your partner throws. Swap roles."
+    ],
+    "watch": null,
+    "focus": [
+      "grip",
+      "footwork"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [
+      "shuttle on a string"
+    ],
+    "sources": [
+      "bwf-l1-drill-overhead-then-backhand-at-the-front"
+    ]
+  },
+  {
+    "drill_id": "two-kills-two-grips",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Two kills, two grips",
+    "steps": [
+      "Your partner throws a shuttle to your forehand at the net. Kill it with a panhandle grip.",
+      "Change to a thumb grip and kill the next one on your backhand.",
+      "Keep alternating. Your partner stands clear of where you hit. Swap roles."
+    ],
+    "watch": null,
+    "focus": [
+      "grip",
+      "kill",
+      "net"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "bwf-l1-drill-two-kills-two-grips"
+    ]
+  },
+  {
+    "drill_id": "first-step-in-six-directions",
+    "kind": "drill",
+    "stage": 1,
+    "name": "First step in six directions",
+    "steps": [
+      "Stand in the middle with your knees bent and your weight on the balls of your feet.",
+      "Step towards one corner at the front, then push straight back. Do it 5 times as fast as you can.",
+      "Repeat to both sides, both back corners and the other front corner."
+    ],
+    "watch": "If you're left-handed, mirror the steps and lead with your left foot.",
+    "focus": [
+      "footwork",
+      "speed"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "downey-doubles-drill-first-step-in-six-directions"
+    ]
+  },
+  {
+    "drill_id": "quiet-shadow-play",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Quiet shadow play",
+    "steps": [
+      "Play an imaginary game on half a court, without a shuttle.",
+      "First, move without making a sound.",
+      "Then stop in balance before every stroke, and speed off quickly after it.",
+      "Last, keep your body upright and your head up throughout."
+    ],
+    "watch": null,
+    "focus": [
+      "footwork",
+      "balance",
+      "singles"
+    ],
+    "players": 1,
+    "level": "beginner",
+    "kit": [],
+    "sources": [
+      "downey-coach-drill-quiet-shadow-play"
+    ]
+  },
+  {
+    "drill_id": "steady-interval-feeding",
+    "kind": "drill",
+    "stage": 4,
+    "name": "Steady-interval feeding",
+    "steps": [
+      "Your partner stands in the centre of their side and feeds shuttles non-stop, in any order.",
+      "Reach and return each one, keeping your shots fast and accurate.",
+      "Work for 10 seconds, then rest for 10. Do 20 rounds, then rest for 5 minutes.",
+      "Do three sets."
+    ],
+    "watch": null,
+    "focus": [
+      "stamina",
+      "footwork"
+    ],
+    "players": 2,
+    "level": "experienced",
+    "kit": [
+      "plenty of shuttles",
+      "timer"
+    ],
+    "sources": [
+      "edel-2023-drill-steady-interval-feeding"
+    ]
+  },
+  {
+    "drill_id": "hit-and-move-against-two",
+    "kind": "drill",
+    "stage": 4,
+    "name": "Hit and move against two",
+    "steps": [
+      "You stand in the middle of the court against two feeders.",
+      "They drive or push the shuttle to your sides or centre and try to get it past you.",
+      "Hit, move back and counter-attack to force a mistake.",
+      "Play 10 rallies. If you're out of position, they hit a slower one. Change places."
+    ],
+    "watch": null,
+    "focus": [
+      "stamina",
+      "drive",
+      "defence",
+      "doubles"
+    ],
+    "players": 3,
+    "level": "experienced",
+    "kit": [],
+    "sources": [
+      "downey-doubles-drill-hit-and-move-against-two"
+    ]
+  },
+  {
+    "drill_id": "front-player-finishes-it",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Front player finishes it",
+    "steps": [
+      "Play two against two, with fast rallies from the middle. One pair lifts to the other's back left corner.",
+      "The back player goes back and smashes straight. The front player shifts to the left of the midcourt.",
+      "The defenders block to the centre. The front player moves in and hits a winner.",
+      "Play 5 rallies, then change jobs."
+    ],
+    "watch": null,
+    "focus": [
+      "doubles",
+      "smash",
+      "net"
+    ],
+    "players": 4,
+    "level": "experienced",
+    "kit": [],
+    "sources": [
+      "downey-doubles-drill-front-player-finishes-it"
+    ]
+  },
+  {
+    "drill_id": "two-attack-one-defends",
+    "kind": "game",
+    "stage": 5,
+    "name": "Two attack, one defends",
+    "steps": [
+      "Use half a court. Two attack, one in front of the other, and one defends.",
+      "The defender serves high. The back player smashes or plays a drop.",
+      "The defender lifts drops, and lifts, blocks or drives smashes.",
+      "The attackers try to hit the floor and the defender tries to stop them. Change places."
+    ],
+    "watch": null,
+    "focus": [
+      "doubles",
+      "defence",
+      "smash",
+      "drop"
+    ],
+    "players": 3,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "downey-coach-drill-two-attack-one-defends"
+    ]
+  },
+  {
+    "drill_id": "sides-then-front-and-back",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Sides, then front and back",
+    "steps": [
+      "Both pairs stand side by side and rally flat across the net.",
+      "After several hits, one player lifts to the back. The pair receiving it moves to front and back, and the other pair defends.",
+      "The back player smashes every lift at medium pace.",
+      "When the defenders push or drive to the sides, everyone goes back to side by side. Swap after five to ten minutes."
+    ],
+    "watch": null,
+    "focus": [
+      "doubles",
+      "smash",
+      "defence",
+      "footwork"
+    ],
+    "players": 4,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "downey-coach-drill-sides-then-front-and-back"
+    ]
+  },
+  {
+    "drill_id": "follow-it-to-the-net",
+    "kind": "drill",
+    "stage": 3,
+    "name": "Follow it to the net",
+    "steps": [
+      "Both pairs rally flat from side by side.",
+      "After several hits, one player plays softly to the front of the court and follows it in as the front player.",
+      "One player from the other pair comes in to play it back, as their front player."
+    ],
+    "watch": null,
+    "focus": [
+      "doubles",
+      "net",
+      "footwork"
+    ],
+    "players": 4,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "downey-coach-drill-follow-it-to-the-net"
+    ]
+  },
+  {
+    "drill_id": "mixed-defend-the-cross-court-smash",
+    "kind": "drill",
+    "stage": 2,
+    "name": "Mixed: defend the cross-court smash",
+    "steps": [
+      "One of you is the front player in mixed doubles. Serve high, then stand at the edge of the front court with your racket ready.",
+      "Your partner smashes straight at you from the back.",
+      "Hit it straight down to the front or middle of the court. Take another shuttle and repeat.",
+      "Switch sides of the court, then swap roles."
+    ],
+    "watch": null,
+    "focus": [
+      "mixed",
+      "defence",
+      "doubles"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "downey-coach-drill-mixed-defend-the-cross-court-smash"
+    ]
+  },
+  {
+    "drill_id": "smash-and-lay-off",
+    "kind": "drill",
+    "stage": 4,
+    "name": "Smash and lay-off",
+    "steps": [
+      "Use half a court. Your partner lifts high and you smash.",
+      "They play a half drive or push to the middle. Move in and play it softly to the front service line.",
+      "They lift again, and the pattern repeats. Swap roles."
+    ],
+    "watch": null,
+    "focus": [
+      "smash",
+      "lift",
+      "footwork",
+      "stamina"
+    ],
+    "players": 2,
+    "level": "intermediate",
+    "kit": [],
+    "sources": [
+      "insight-drill-smash-and-lay-off"
+    ]
+  }
+]

@@ -1,0 +1,5 @@
+# Overarm throwing as the base of the overhead stroke
+
+Badminton World Federation, "BWF Badminton Coach Education Coaches' Manual Level 1 (second edition, 2017)" (2017), Badminton World Federation. https://badminton.lv/faili/bwf_coach_education_coaches_manual_l1-2nd-edition-midres.pdf Licensed all rights reserved. Plain-language summary of the manual text, in own words; the wording is adapted and is not a quotation.
+
+Practise an overarm throw with a partner before you attempt an overhead racket stroke. Start with the throw seated or kneeling, then move to standing side-on with your feet apart. When that feels smooth, stand with your feet together, step back onto the rear leg, and use that drive to throw. Overarm throwing is the basis of the forehand overhead hit, so it teaches the body to generate force when throwing. The manual also suggests a throwing game in which a player who does not rotate in the air as they throw overhead loses the point. The advice is manual guidance, not a measured result.

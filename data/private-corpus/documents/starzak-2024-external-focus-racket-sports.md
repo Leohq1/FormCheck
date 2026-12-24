@@ -1,0 +1,5 @@
+# Cue the effect of the stroke, with limits
+
+Marcin Starzak, Anna Starzak, Michał Biegajło, Andrzej Mastalerz, Marta Nogal, Tomasz Łuba, "Attentional focus strategies in racket sports: A systematic review" (2024), PLOS ONE. https://doi.org/10.1371/journal.pone.0285239 Licensed CC BY (version not stated). Plain-language summary of a systematic review of external and internal attentional focus cues in racket sports, including its limits; the wording is adapted and is not a quotation.
+
+Choose cues carefully when you teach a stroke. In a systematic review of racket sport studies, nine studies were included, and most found that directing attention to the external effect of the stroke helped learning and performance. An example is a target marked on a table tennis table. For precise technique adjustments, however, the review says internal instructions may be worth considering, and an umbrella review found too little evidence that external instructions help technique training in sport. The review also notes a newer analysis that questions the usual view, because earlier results may have been affected by reporting bias.

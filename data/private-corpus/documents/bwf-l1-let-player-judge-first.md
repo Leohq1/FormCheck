@@ -1,0 +1,5 @@
+# Let the player judge the stroke first
+
+Badminton World Federation, "BWF Badminton Coach Education Coaches' Manual Level 1, Module 3: Coaching Process" (2017), Badminton World Federation. https://badminton.lv/faili/bwf_coach_education_coaches_manual_l1-2nd-edition-midres.pdf Licensed all rights reserved. Own-words summary of the manual's guidance on feedback timing: let the player assess the stroke first, use questions, help self-correction, and open with a positive point before one constructive cue; the wording is adapted and is not a quotation.
+
+Let the player judge their own stroke before you speak. Ask a question that helps them compare what they did with the picture they hold of the stroke. When they can see the error, help them correct it themselves, so they learn to self-correct rather than wait for you. When you do speak, start with something the player did well, then add one constructive point, such as using more forearm rotation to hit harder. The BWF Level 1 manual calls the player's own comparison internal feedback, and it says coaches should help players use it as soon as possible.

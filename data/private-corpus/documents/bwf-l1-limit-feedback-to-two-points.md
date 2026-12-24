@@ -1,0 +1,5 @@
+# Give one or two corrections at a time
+
+Badminton World Federation, "BWF Badminton Coach Education Coaches' Manual Level 1, Module 3: Coaching Process; Level 2 Coaches' Manual, Module 2: How to Coach" (2017), Badminton World Federation. https://badminton.lv/faili/bwf_coach_education_coaches_manual_l1-2nd-edition-midres.pdf Licensed all rights reserved. Own-words summary of two federation manual rules: limit external corrections to one or two points, and avoid overloading the player with too much feedback; the wording is adapted and is not a quotation.
+
+Limit your correction to one or two simple, specific points each time you speak. Choose the point that matters most for the stroke you are working on, and say it in a few words. The BWF Level 1 manual sets this limit for external feedback, which is the coach's correction and not the player's own sense of the stroke. The Level 2 manual adds that too much feedback can overload a player and pull attention away from the most crucial part of the skill. Both manuals give these points as coaching practice, not as the result of a trial.

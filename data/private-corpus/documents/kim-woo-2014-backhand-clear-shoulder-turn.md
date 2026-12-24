@@ -1,0 +1,5 @@
+# Bigger shoulder turn for the overhead backhand clear
+
+Ho-Mook Kim, Sang-Yeon Woo, "Kinematic and Electromyographic Analysis of Backhand Clear Motion according to the Type of Hitting in Badminton" (2014), Korean Journal of Sport Biomechanics. https://doi.org/10.5103/KJSB.2014.24.1.011 Licensed not stated. English translation and shortening of the Korean conclusion, plus the English abstract results; wording is ours; the wording is adapted and is not a quotation.
+
+For an overhead backhand clear, turn the shoulders further in the backswing than you would for an underhand or sideways backhand clear. In a Korean study of seven elite university men, the overhead backhand clear had the largest shoulder and pelvis turn in the backswing. The authors conclude that this stroke needs the bigger shoulder turn, followed by the forearm speeding up to a fast, short hit. The study compared stroke types within the same players, not player levels, and the sample was seven players, so treat the advice as a starting point rather than proof.

@@ -1,0 +1,7 @@
+# Match corrective feedback to the difficulty of the stroke
+
+George Tzetzis, Evandros Votsis, Thomas Kourtessis, "The Effect of Different Corrective Feedback Methods on the Outcome and Self Confidence of Young Athletes" (2008), Journal of Sports Science and Medicine, 7(3):371-378. https://pmc.ncbi.nlm.nih.gov/articles/PMC3761887/ Licensed not stated. Own-words summary of a 2008 experiment with 48 boys aged 10 to 14 comparing positive and correction cues, error cues alone, a combination, and a control group on forehand and backhand clears; the wording is adapted and is not a quotation.
+
+Match how much corrective feedback you give to how hard the stroke is. For a difficult stroke, such as the backhand clear, give positive comments, correction cues and error cues together. For an easier stroke, such as the forehand clear, one kind of cue did as well as the combined message or better. In a trial of 48 boys aged 10 to 14, the combined group scored best on the retention test for the difficult backhand clear, while the groups with positive and correction cues, or error cues alone, scored higher than the combined group on the easy clear.
+
+Error cues alone did not improve the difficult clear over time, so a hard skill needed correction information as well. The coach in this trial gave corrective feedback about ten times per skill in each session, with summary feedback every five trials, so the schedule is a detail of that study rather than a recommended frequency. The authors say their results should not be generalised beyond their study.

@@ -1,0 +1,5 @@
+# Where to look before the singles serve
+
+Chia JS, Burns SF, Barrett LA, Chow JY, "Increased Complexities in Visual Search Behavior in Skilled Players for a Self-Paced Aiming Task" (2017), Frontiers in Psychology. https://doi.org/10.3389/fpsyg.2017.00987 Licensed CC BY (version not stated). Plain-language summary of an eye-tracking study of singles serves in 24 players, skilled versus less skilled; the wording is adapted and is not a quotation.
+
+Before a singles serve, look at the court and the net as well as at the shuttle. In one study, 12 skilled and 12 less skilled singles players each hit 30 serves to a live opponent while an eye tracker recorded where they looked. The skilled players took longer to prepare before serving and spent more time fixating on the court and the net, while the less skilled players found the shuttle more informative. Quiet eye duration, a measure linked to better performance, did not differ between the two groups. The result is an association between gaze and skill, not proof that the gaze pattern makes serves better.

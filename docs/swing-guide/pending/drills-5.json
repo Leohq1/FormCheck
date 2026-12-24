@@ -1,0 +1,2079 @@
+[
+ {
+  "name": "Net kills from a throw",
+  "kind": "drill",
+  "focus": [
+   "kill",
+   "net"
+  ],
+  "players": 2,
+  "stage": 2,
+  "level": "beginner",
+  "kit": [],
+  "src": "L1",
+  "place": "Module 7, Backhand net kill and Forehand net kill",
+  "quotes": [
+   "Hand feed a shuttle for player to practice net kill (no net).",
+   "Vary feed so players make choices between net kill and net shot."
+  ],
+  "steps": [
+   "Shadow the kill without a shuttle, first with your eyes open, then closed.",
+   "Your partner throws shuttles by hand and you kill them, with no net. They stand somewhere safe, and you never hit at them.",
+   "Do the same over a net.",
+   "Then your partner varies the throw, so you choose between a kill and a net shot. Swap roles."
+  ],
+  "watch": "Close to the net, the action is very short.",
+  "source": [
+   "BWF Coaches' Manual Level 1, 2nd edition",
+   "https://badminton.lv/faili/bwf_coach_education_coaches_manual_l1-2nd-edition-midres.pdf",
+   "coaching manual"
+  ]
+ },
+ {
+  "name": "Tap, tap, kill",
+  "kind": "drill",
+  "focus": [
+   "kill",
+   "net",
+   "doubles"
+  ],
+  "players": 2,
+  "stage": 3,
+  "level": "intermediate",
+  "kit": [],
+  "src": "WBD",
+  "place": "Practice 38",
+  "quotes": [
+   "P jump-lunges forwards and upwards to tap the shuttle back to F, lands and rebounds back behind the service line.",
+   "P jumps forwards and hits the shuttle down for a winner from the top of the net"
+  ],
+  "steps": [
+   "Start behind the front service line. Your partner sends the shuttle about 30 cm above the net.",
+   "Jump forwards, tap it back and land. Push straight back behind the line.",
+   "Do the same with the second shuttle. Kill the third from the top of the net.",
+   "Recover behind the line, even after the kill. Swap roles."
+  ],
+  "watch": "Always assume the shuttle will come back.",
+  "source": [
+   "Jake Downey, Winning Badminton Doubles",
+   "https://worldbadminton.com/books/documents/WinningBadmintonDoubles.pdf",
+   "book"
+  ]
+ },
+ {
+  "name": "Kill against two feeders",
+  "kind": "drill",
+  "focus": [
+   "kill",
+   "net",
+   "doubles"
+  ],
+  "players": 3,
+  "stage": 3,
+  "level": "experienced",
+  "kit": [],
+  "src": "WBD",
+  "place": "Practice 39",
+  "quotes": [
+   "After the fourth hit of the rally P can attempt to `kill' the shuttle whenever he decides."
+  ],
+  "steps": [
+   "Stand behind the T. Two feeders on the other side send the shuttle just above the net, to your left or right.",
+   "Jump forwards, tap it to waist height at or beside them, and recover quickly.",
+   "After the fourth hit, kill it whenever you like.",
+   "Play 5 to 10 rallies, then change places."
+  ],
+  "watch": null,
+  "source": [
+   "Jake Downey, Winning Badminton Doubles",
+   "https://worldbadminton.com/books/documents/WinningBadmintonDoubles.pdf",
+   "book"
+  ]
+ },
+ {
+  "name": "Smash, then kill",
+  "kind": "drill",
+  "focus": [
+   "kill",
+   "smash",
+   "stamina",
+   "singles"
+  ],
+  "players": 2,
+  "stage": 4,
+  "level": "intermediate",
+  "kit": [
+   "plenty of shuttles"
+  ],
+  "src": "IN_MULTI",
+  "place": "Smash-Kill (For Singles)",
+  "quotes": [
+   "The worker will hit a smash on the first feed, followed by a kill on the second feed (if they can).",
+   "We recommend around 5 sets of 12 shuttles for this exercise."
+  ],
+  "steps": [
+   "Your partner lifts a shuttle about three-quarters of the way to the back. Smash it.",
+   "They play the next one at the net. Move in and kill it, if you can.",
+   "Go back to the centre quickly and repeat.",
+   "Aim for around 5 sets of 12 shuttles. Swap roles."
+  ],
+  "watch": "Bring your racket up straight after the smash.",
+  "source": [
+   "Badminton Insight, multi-feed training",
+   "https://badminton-insight.com/multi-feed-training-for-badminton/",
+   "coach website"
+  ]
+ },
+ {
+  "name": "Random net attack",
+  "kind": "drill",
+  "focus": [
+   "net",
+   "kill",
+   "doubles"
+  ],
+  "players": 2,
+  "stage": 2,
+  "level": "intermediate",
+  "kit": [
+   "plenty of shuttles"
+  ],
+  "src": "IN_MULTI",
+  "place": "Random Net Attack (For Doubles)",
+  "quotes": [
+   "will hit shuttles upwards at differing heights and speeds to encourage the net player to play shots at different angles"
+  ],
+  "steps": [
+   "Stand at the net. Your partner stands in the middle or to one side.",
+   "They hit shuttles up to you at different heights and speeds.",
+   "Attack each one, choosing a different angle. Swap roles."
+  ],
+  "watch": "Keep your racket and elbow up. Placement matters more than power.",
+  "source": [
+   "Badminton Insight, multi-feed training",
+   "https://badminton-insight.com/multi-feed-training-for-badminton/",
+   "coach website"
+  ]
+ },
+ {
+  "name": "Hit it off the tape",
+  "kind": "drill",
+  "focus": [
+   "kill",
+   "net",
+   "return_serve"
+  ],
+  "players": 1,
+  "stage": 2,
+  "level": "intermediate",
+  "kit": [
+   "old feather shuttles"
+  ],
+  "src": "WBD",
+  "place": "Practice 58",
+  "quotes": [
+   "Use an old feathered shuttle and jam it on top of the net by the feathers.",
+   "P concentrates and explodes forwards and upwards to hit the shuttle down off the top of the net."
+  ],
+  "steps": [
+   "Jam an old feather shuttle onto the top of the net by its feathers, with the base pointing up.",
+   "Stand as if to receive serve.",
+   "Spring forwards and hit the shuttle down off the net.",
+   "Hit 10 from the right court and 10 from the left, half forehand and half backhand. Do it three times."
+  ],
+  "watch": null,
+  "source": [
+   "Jake Downey, Winning Badminton Doubles",
+   "https://worldbadminton.com/books/documents/WinningBadmintonDoubles.pdf",
+   "book"
+  ]
+ },
+ {
+  "name": "Pull them to the net",
+  "kind": "drill",
+  "focus": [
+   "net",
+   "accuracy"
+  ],
+  "players": 2,
+  "stage": 2,
+  "level": "beginner",
+  "kit": [],
+  "src": "L1",
+  "place": "Module 7, Backhand net shot and Forehand net shot",
+  "quotes": [
+   "aiming to land the shuttle into the forecourt.",
+   "has 10 attempts and scores one point if they force Player A to step into the forecourt, three points if they land the shuttle in the forecourt"
+  ],
+  "steps": [
+   "Your partner stands at the back and throws a shuttle over the net to you.",
+   "Play a net shot. Once you've hit it, your partner runs in to catch it.",
+   "Score one point if they have to step into the front of the court, and three if it lands there.",
+   "Have 10 tries, then swap."
+  ],
+  "watch": null,
+  "source": [
+   "BWF Coaches' Manual Level 1, 2nd edition",
+   "https://badminton.lv/faili/bwf_coach_education_coaches_manual_l1-2nd-edition-midres.pdf",
+   "coaching manual"
+  ]
+ },
+ {
+  "name": "Five lives at the net",
+  "kind": "game",
+  "focus": [
+   "net"
+  ],
+  "players": 2,
+  "stage": 5,
+  "level": "beginner",
+  "kit": [],
+  "src": "HTC",
+  "place": "Chapter 6, Sixth Practice",
+  "quotes": [
+   "Each starts with five lives and loses a life each time one fails to return the shuttle over the net into the FC."
+  ],
+  "steps": [
+   "Stand behind the front service line and rally with net shots only.",
+   "Let the shuttle fall below net height, step in, and play it just over the net.",
+   "Get back behind the line after each shot.",
+   "You each have five lives. Lose one each time you fail to return the shuttle to the front of the court."
+  ],
+  "watch": null,
+  "source": [
+   "Jake Downey, How to Coach Badminton (1990)",
+   "https://worldbadminton.com/books/documents/HowToCoachBadminton.pdf",
+   "book"
+  ]
+ },
+ {
+  "name": "Thirty-second net shots",
+  "kind": "drill",
+  "focus": [
+   "net",
+   "footwork",
+   "stamina"
+  ],
+  "players": 4,
+  "stage": 4,
+  "level": "intermediate",
+  "kit": [],
+  "src": "UVIC",
+  "place": "Drill #2: Net Shot Challenge",
+  "quotes": [
+   "The hitter performs a forehand net shot, recovers behind the counter and then moves to the other side and performs a backhand net shot, and then repeat."
+  ],
+  "steps": [
+   "Two feeders stand at the net, one on each side of the court. A counter sits in the middle of the court.",
+   "The hitter plays a forehand net shot, goes back behind the counter, then plays a backhand net shot on the other side.",
+   "Keep going for 30 seconds. The counter counts every net shot that tumbles over.",
+   "Change places until everyone has done each job."
+  ],
+  "watch": "Keep the lunge and recovery tidy when you get tired.",
+  "source": [
+   "University of Victoria, student teachers' unit (2000)",
+   "https://web.uvic.ca/~thopper/Unitplan452/netwall2000/bri,Dave,Trudy01/TEMPLATE/Links/drill2.html",
+   "teaching unit"
+  ]
+ },
+ {
+  "name": "Fast rally from the T",
+  "kind": "drill",
+  "focus": [
+   "net",
+   "grip",
+   "doubles",
+   "speed"
+  ],
+  "players": 2,
+  "stage": 3,
+  "level": "intermediate",
+  "kit": [],
+  "src": "IN_1V1",
+  "place": "6. Net T's",
+  "quotes": [
+   "create as fast a rally as possible from the T of the service line"
+  ],
+  "steps": [
+   "Both stand at the T, on opposite sides of the net.",
+   "Rally as fast as you can without hitting so hard that it breaks down.",
+   "Keep your feet light and your grip relaxed, so you can change grip quickly."
+  ],
+  "watch": "Keep your racket out in front of you.",
+  "source": [
+   "Badminton Insight, The Best 1v1 Exercises",
+   "https://badminton-insight.com/?p=828",
+   "coach website"
+  ]
+ },
+ {
+  "name": "Lifts against a wall",
+  "kind": "drill",
+  "focus": [
+   "lift",
+   "backhand",
+   "wall"
+  ],
+  "players": 1,
+  "stage": 1,
+  "level": "beginner",
+  "kit": [
+   "soft ball",
+   "flat wall"
+  ],
+  "src": "L1",
+  "place": "Module 7, Backhand net lift and Forehand net lift",
+  "quotes": [
+   "Using a soft ball, hit against wall with control. Allow the ball to bounce each time",
+   "volleying a shuttle against the wall"
+  ],
+  "steps": [
+   "Hit a soft ball against a wall with a lifting action, and let it bounce each time.",
+   "Use your thumb behind the handle for backhands and a basic grip for forehands. Turn your forearm and flick.",
+   "Next, hit the ball without a bounce.",
+   "Then do the same with a shuttle."
+  ],
+  "watch": null,
+  "source": [
+   "BWF Coaches' Manual Level 1, 2nd edition",
+   "https://badminton.lv/faili/bwf_coach_education_coaches_manual_l1-2nd-edition-midres.pdf",
+   "coaching manual"
+  ]
+ },
+ {
+  "name": "Lift to the back lines",
+  "kind": "drill",
+  "focus": [
+   "lift",
+   "accuracy"
+  ],
+  "players": 2,
+  "stage": 2,
+  "level": "beginner",
+  "kit": [],
+  "src": "L1",
+  "place": "Module 7, Backhand net lift and Forehand net lift",
+  "quotes": [
+   "three points if they land the shuttle in the rear tramlines"
+  ],
+  "steps": [
+   "Your partner stands near the net and throws a shuttle over to you.",
+   "Lift it to the back. Your partner can only move back once you've hit it, and can't turn their back on the net.",
+   "Score one point if they have to step into the back tramlines, and three if it lands there.",
+   "Have 10 tries, then swap. Do both forehand and backhand."
+  ],
+  "watch": "Make your lift look like a net shot.",
+  "source": [
+   "BWF Coaches' Manual Level 1, 2nd edition",
+   "https://badminton.lv/faili/bwf_coach_education_coaches_manual_l1-2nd-edition-midres.pdf",
+   "coaching manual"
+  ]
+ },
+ {
+  "name": "Drop and lift rally",
+  "kind": "drill",
+  "focus": [
+   "lift",
+   "drop",
+   "footwork",
+   "singles"
+  ],
+  "players": 2,
+  "stage": 3,
+  "level": "beginner",
+  "kit": [],
+  "src": "HTC",
+  "place": "Chapter 6, Second Practice",
+  "quotes": [
+   "Player A travels to the RC and hits a dropshot into Player B's FC and returns towards the MC.",
+   "Player B travels forward and performs a lob to Player A's RC and recovers to the centre MC and so on."
+  ],
+  "steps": [
+   "Both start in the middle of your own side. One of you serves high.",
+   "The other goes back, plays a drop shot and returns to the middle.",
+   "The server moves in, lifts to the back and returns to the middle. Keep it going.",
+   "Stop when each of you has done your shot properly five times, then swap."
+  ],
+  "watch": null,
+  "source": [
+   "Jake Downey, How to Coach Badminton (1990)",
+   "https://worldbadminton.com/books/documents/HowToCoachBadminton.pdf",
+   "book"
+  ]
+ },
+ {
+  "name": "Net, net, surprise lift",
+  "kind": "drill",
+  "focus": [
+   "lift",
+   "net",
+   "deception"
+  ],
+  "players": 2,
+  "stage": 3,
+  "level": "intermediate",
+  "kit": [],
+  "src": "L1",
+  "place": "Module 7, Backhand net lift and Forehand net lift",
+  "quotes": [
+   "Two players play net shots against each other.",
+   "The rally is then played to a conclusion.",
+   "Make your lifts look like net shots wherever possible"
+  ],
+  "steps": [
+   "Rally with net shots.",
+   "When you're ready, one of you lifts instead.",
+   "Play the rally out from there."
+  ],
+  "watch": "Make the lift look like another net shot.",
+  "source": [
+   "BWF Coaches' Manual Level 1, 2nd edition",
+   "https://badminton.lv/faili/bwf_coach_education_coaches_manual_l1-2nd-edition-midres.pdf",
+   "coaching manual"
+  ]
+ },
+ {
+  "name": "Clear, drop, net, lift",
+  "kind": "drill",
+  "focus": [
+   "lift",
+   "net",
+   "clear",
+   "drop",
+   "singles"
+  ],
+  "players": 2,
+  "stage": 3,
+  "level": "intermediate",
+  "kit": [],
+  "src": "L1",
+  "place": "Module 7, Backhand net lift and Forehand net lift",
+  "quotes": [
+   "clear, dropshot, net shot, lift, then repeat"
+  ],
+  "steps": [
+   "Take turns to hit, always in the same order.",
+   "The order is clear, drop shot, net shot, lift.",
+   "After the lift, start again with a clear and keep the rally going."
+  ],
+  "watch": null,
+  "source": [
+   "BWF Coaches' Manual Level 1, 2nd edition",
+   "https://badminton.lv/faili/bwf_coach_education_coaches_manual_l1-2nd-edition-midres.pdf",
+   "coaching manual"
+  ]
+ },
+ {
+  "name": "Flat lift, then defend",
+  "kind": "drill",
+  "focus": [
+   "lift",
+   "defence"
+  ],
+  "players": 2,
+  "stage": 3,
+  "level": "experienced",
+  "kit": [],
+  "src": "IN_LIFT",
+  "place": "Flat Lift Practice",
+  "quotes": [
+   "The feeder hits in a soft shot (replicating a drop or block), the worker steps in and practices their flat lift."
+  ],
+  "steps": [
+   "Your partner plays a soft shot, like a drop or a block.",
+   "Step in and play a flat lift, then stay high up the court.",
+   "Your partner smashes it back at you. Reply with an aggressive shot.",
+   "Practise from both sides, and with cross-court feeds. Swap roles."
+  ],
+  "watch": null,
+  "source": [
+   "Badminton Insight, advanced lifting",
+   "https://badminton-insight.com/advanced-lifting/",
+   "coach website"
+  ]
+ },
+ {
+  "name": "Lift against drops",
+  "kind": "drill",
+  "focus": [
+   "lift",
+   "footwork"
+  ],
+  "players": 2,
+  "stage": 2,
+  "level": "intermediate",
+  "kit": [],
+  "src": "IN_LIFT",
+  "place": "High Lift Practice",
+  "quotes": [
+   "They should play drops to both sides and can mix up the pace of these drops."
+  ],
+  "steps": [
+   "Your partner stands at the back on one side.",
+   "Keep lifting to them, mixing flat lifts and high lifts.",
+   "They play drops to both sides at different speeds. Later, they add some smashes or clears.",
+   "Swap roles."
+  ],
+  "watch": null,
+  "source": [
+   "Badminton Insight, advanced lifting",
+   "https://badminton-insight.com/advanced-lifting/",
+   "coach website"
+  ]
+ },
+ {
+  "name": "Throw-downs",
+  "kind": "drill",
+  "focus": [
+   "lift",
+   "footwork",
+   "stamina",
+   "singles"
+  ],
+  "players": 2,
+  "stage": 4,
+  "level": "intermediate",
+  "kit": [
+   "plenty of shuttles"
+  ],
+  "src": "IN_MULTI",
+  "place": "Throw Downs (For Singles)",
+  "quotes": [
+   "they will simply throw the shuttles down one-by-one to the worker who is covering the mid-front court"
+  ],
+  "steps": [
+   "Your partner stands near the front service line with a row of shuttles.",
+   "They throw them down one by one.",
+   "Cover the front and middle of the court, and lift each one. Swap roles."
+  ],
+  "watch": "Keep your legs bent and stay low.",
+  "source": [
+   "Badminton Insight, multi-feed training",
+   "https://badminton-insight.com/multi-feed-training-for-badminton/",
+   "coach website"
+  ]
+ },
+ {
+  "name": "Backhand lift in a circle",
+  "kind": "drill",
+  "focus": [
+   "lift",
+   "backhand",
+   "lunge"
+  ],
+  "players": 4,
+  "stage": 2,
+  "level": "beginner",
+  "kit": [],
+  "src": "ST",
+  "place": "Lesson 8: Backhand Lift",
+  "quotes": [
+   "one by one the pupils execute backhand lift by using start, split step and lunge."
+  ],
+  "steps": [
+   "One of you throws the shuttles. The others start in the centre of the court.",
+   "Take turns: split step, lunge and play a backhand lift.",
+   "Aim for the back line. Add targets if you want to keep score.",
+   "Change the thrower so everyone hits."
+  ],
+  "watch": null,
+  "source": [
+   "BWF Shuttle Time lesson plans",
+   "https://media.specialolympics.org/resources/sports-essentials/developmental-sports/Developmental-Sports-Shuttle-Time-Lesson-Plans-English.pdf",
+   "coaching manual"
+  ]
+ },
+ {
+  "name": "Hanging shuttle drops",
+  "kind": "drill",
+  "focus": [
+   "drop"
+  ],
+  "players": 1,
+  "stage": 1,
+  "level": "beginner",
+  "kit": [
+   "shuttle on a string"
+  ],
+  "src": "L1",
+  "place": "Module 7, Forehand dropshot",
+  "quotes": [
+   "Jump and throw, then slow the racket head just before striking the shuttle."
+  ],
+  "steps": [
+   "Hang a shuttle at a relaxed hitting height.",
+   "Step back to load your rear leg, then push up and forwards off it.",
+   "Swing as if throwing, then slow the racket head just before you hit."
+  ],
+  "watch": null,
+  "source": [
+   "BWF Coaches' Manual Level 1, 2nd edition",
+   "https://badminton.lv/faili/bwf_coach_education_coaches_manual_l1-2nd-edition-midres.pdf",
+   "coaching manual"
+  ]
+ },
+ {
+  "name": "Three points for a drop",
+  "kind": "game",
+  "focus": [
+   "drop",
+   "singles"
+  ],
+  "players": 2,
+  "stage": 5,
+  "level": "intermediate",
+  "kit": [],
+  "src": "L1",
+  "place": "Module 7, Forehand dropshot",
+  "quotes": [
+   "If the rally is won with a dropshot, or the shot after a dropshot, then three points are scored rather than one."
+  ],
+  "steps": [
+   "Play a normal game with one extra rule: a rally won with a drop shot, or the shot after one, scores three points instead of one."
+  ],
+  "watch": null,
+  "source": [
+   "BWF Coaches' Manual Level 1, 2nd edition",
+   "https://badminton.lv/faili/bwf_coach_education_coaches_manual_l1-2nd-edition-midres.pdf",
+   "coaching manual"
+  ]
+ },
+ {
+  "name": "Hanging shuttle drives",
+  "kind": "drill",
+  "focus": [
+   "drive",
+   "backhand"
+  ],
+  "players": 1,
+  "stage": 1,
+  "level": "beginner",
+  "kit": [
+   "shuttle on a string"
+  ],
+  "src": "L1",
+  "place": "Module 7, Backhand drive and Forehand drive",
+  "quotes": [
+   "Strike a suspended shuttle with a backhand drive action.",
+   "Strike a suspended shuttle using a forehand drive action."
+  ],
+  "steps": [
+   "Shadow the drive without a shuttle, then repeat it with your eyes closed.",
+   "Hang a shuttle and hit it with a forehand drive action.",
+   "Do the same with a backhand drive."
+  ],
+  "watch": null,
+  "source": [
+   "BWF Coaches' Manual Level 1, 2nd edition",
+   "https://badminton.lv/faili/bwf_coach_education_coaches_manual_l1-2nd-edition-midres.pdf",
+   "coaching manual"
+  ]
+ },
+ {
+  "name": "Drives against a wall",
+  "kind": "drill",
+  "focus": [
+   "drive",
+   "wall"
+  ],
+  "players": 1,
+  "stage": 2,
+  "level": "beginner",
+  "kit": [
+   "flat wall"
+  ],
+  "src": "IN_DRIVE",
+  "place": "Step 5 - Practices, item 3",
+  "quotes": [
+   "wall hitting is great, making sure you aim slightly higher up the wall to get into the drive position"
+  ],
+  "steps": [
+   "Rally against a wall with forehand drives.",
+   "Aim slightly higher up the wall, so the shuttle comes back at drive height."
+  ],
+  "watch": null,
+  "source": [
+   "Badminton Insight, forehand drive",
+   "https://badminton-insight.com/how-to-hit-the-forehand-drive-in-badminton/",
+   "coach website"
+  ]
+ },
+ {
+  "name": "Drives with two shuttles",
+  "kind": "drill",
+  "focus": [
+   "drive",
+   "speed",
+   "accuracy"
+  ],
+  "players": 2,
+  "stage": 3,
+  "level": "intermediate",
+  "kit": [],
+  "src": "IN_DRIVE",
+  "place": "Step 5 - Practices, item 4",
+  "quotes": [
+   "Hit drives back and forth with 2 shuttles in play at the same time!"
+  ],
+  "steps": [
+   "Drive back and forth with your partner, with two shuttles in play at once.",
+   "Keep your swing short, so you're ready for the next one."
+  ],
+  "watch": null,
+  "source": [
+   "Badminton Insight, forehand drive",
+   "https://badminton-insight.com/how-to-hit-the-forehand-drive-in-badminton/",
+   "coach website"
+  ]
+ },
+ {
+  "name": "Beat the clock drives",
+  "kind": "drill",
+  "focus": [
+   "drive",
+   "speed"
+  ],
+  "players": 2,
+  "stage": 3,
+  "level": "beginner",
+  "kit": [
+   "timer"
+  ],
+  "src": "ST",
+  "place": "Lesson 12, How many shots per minute?",
+  "quotes": [
+   "The objective is to hit the maximum number of shots in the time allowed. If they make a mistake, the score goes back to zero."
+  ],
+  "steps": [
+   "Stand about 2.5 metres from the net, one on each side.",
+   "Hit as many shots as you can in 30 seconds.",
+   "If you make a mistake, your count goes back to zero.",
+   "Make the time longer as you improve."
+  ],
+  "watch": null,
+  "source": [
+   "BWF Shuttle Time lesson plans",
+   "https://media.specialolympics.org/resources/sports-essentials/developmental-sports/Developmental-Sports-Shuttle-Time-Lesson-Plans-English.pdf",
+   "coaching manual"
+  ]
+ },
+ {
+  "name": "Drives thrown from the net",
+  "kind": "drill",
+  "focus": [
+   "drive"
+  ],
+  "players": 2,
+  "stage": 2,
+  "level": "beginner",
+  "kit": [],
+  "src": "L1",
+  "place": "Module 7, Backhand drive and Forehand drive",
+  "quotes": [
+   "From the net, feeder throws downward with an overhead action, immediately dropping down behind the net."
+  ],
+  "steps": [
+   "Your partner stands at the net and throws the shuttle down to you overarm.",
+   "They drop down behind the net straight away, out of the way of your shot.",
+   "Drive it back, straight or cross-court. Swap roles."
+  ],
+  "watch": null,
+  "source": [
+   "BWF Coaches' Manual Level 1, 2nd edition",
+   "https://badminton.lv/faili/bwf_coach_education_coaches_manual_l1-2nd-edition-midres.pdf",
+   "coaching manual"
+  ]
+ },
+ {
+  "name": "Drive duel",
+  "kind": "drill",
+  "focus": [
+   "drive",
+   "doubles",
+   "speed"
+  ],
+  "players": 2,
+  "stage": 3,
+  "level": "experienced",
+  "kit": [],
+  "src": "WBD",
+  "place": "Practice 31",
+  "quotes": [
+   "The hitting action is a fast tapping action.",
+   "The players rally at speed, hitting the shuttle from in front of the body."
+  ],
+  "steps": [
+   "Face each other in the middle of the court. One of you drives the shuttle so it skims the net.",
+   "Rally at speed with fast taps. Hit from in front of your body and aim to catch your partner unready.",
+   "When the rally breaks down, start again with a fast serve. Play 10 rallies."
+  ],
+  "watch": "There is little time to follow through, so stop the racket head at contact.",
+  "source": [
+   "Jake Downey, Winning Badminton Doubles",
+   "https://worldbadminton.com/books/documents/WinningBadmintonDoubles.pdf",
+   "book"
+  ]
+ },
+ {
+  "name": "Side-to-side drives",
+  "kind": "drill",
+  "focus": [
+   "drive",
+   "doubles",
+   "footwork",
+   "stamina"
+  ],
+  "players": 2,
+  "stage": 4,
+  "level": "experienced",
+  "kit": [],
+  "src": "WBD",
+  "place": "Practice 32",
+  "quotes": [
+   "As soon as the shuttle is hit the player moves back into position to cover the reply."
+  ],
+  "steps": [
+   "Drive at each other from the middle of the court.",
+   "Now aim to your partner's left or right as well, so they have to jump or stretch.",
+   "Move back into position as soon as you've hit it.",
+   "Play 10 rallies."
+  ],
+  "watch": null,
+  "source": [
+   "Jake Downey, Winning Badminton Doubles",
+   "https://worldbadminton.com/books/documents/WinningBadmintonDoubles.pdf",
+   "book"
+  ]
+ },
+ {
+  "name": "Two-against-two drive battle",
+  "kind": "game",
+  "focus": [
+   "drive",
+   "doubles"
+  ],
+  "players": 4,
+  "stage": 5,
+  "level": "intermediate",
+  "kit": [],
+  "src": "WBD",
+  "place": "Practice 34",
+  "quotes": [
+   "The four players rally at speed until one player hits a winner or forces an error."
+  ],
+  "steps": [
+   "Play two against two from the middle of the court. Start each rally with a fast drive.",
+   "Rally at speed until someone hits a winner or forces a mistake.",
+   "If the shuttle drops below the net, push it back before you speed up again.",
+   "Play 10 rallies."
+  ],
+  "watch": null,
+  "source": [
+   "Jake Downey, Winning Badminton Doubles",
+   "https://worldbadminton.com/books/documents/WinningBadmintonDoubles.pdf",
+   "book"
+  ]
+ },
+ {
+  "name": "Body drives game",
+  "kind": "game",
+  "focus": [
+   "drive",
+   "backhand"
+  ],
+  "players": 2,
+  "stage": 5,
+  "level": "beginner",
+  "kit": [],
+  "src": "ST",
+  "place": "Lesson 12, Midcourt game with body hits",
+  "quotes": [
+   "The challenge is to hit the opponent's body below head height to score a point."
+  ],
+  "steps": [
+   "Stand 5 to 6 metres apart. Start each rally with a backhand serve.",
+   "Rally with fast, flat drives, slowly at first.",
+   "Score a point when the shuttle touches your partner's body. Only aim below head height."
+  ],
+  "watch": null,
+  "source": [
+   "BWF Shuttle Time lesson plans",
+   "https://media.specialolympics.org/resources/sports-essentials/developmental-sports/Developmental-Sports-Shuttle-Time-Lesson-Plans-English.pdf",
+   "coaching manual"
+  ]
+ },
+ {
+  "name": "Tap rally at the net",
+  "kind": "drill",
+  "focus": [
+   "drive",
+   "net",
+   "grip",
+   "speed"
+  ],
+  "players": 2,
+  "stage": 3,
+  "level": "experienced",
+  "kit": [],
+  "src": "WBD",
+  "place": "Practice 37",
+  "quotes": [
+   "P must tap the shuttle as it crosses the net and is not allowed to step back outside the forecourt."
+  ],
+  "steps": [
+   "Stand in the front of the court. Your partner sends drives that skim the net.",
+   "Tap each one back at speed as it crosses the net. Don't step back.",
+   "Play 5 rallies with a forehand grip and 5 with a backhand grip. Swap roles."
+  ],
+  "watch": null,
+  "source": [
+   "Jake Downey, Winning Badminton Doubles",
+   "https://worldbadminton.com/books/documents/WinningBadmintonDoubles.pdf",
+   "book"
+  ]
+ },
+ {
+  "name": "Backhand low serves to a target",
+  "kind": "drill",
+  "focus": [
+   "serve",
+   "low_serve",
+   "backhand",
+   "accuracy"
+  ],
+  "players": 1,
+  "stage": 1,
+  "level": "beginner",
+  "kit": [
+   "hoop or bucket"
+  ],
+  "src": "L1",
+  "place": "Module 7, Backhand low serve",
+  "quotes": [
+   "Strike the shuttle from the hand into a target area (hoop, bucket etc.) without a net."
+  ],
+  "steps": [
+   "Put down a hoop or bucket as a target. You don't need a net.",
+   "Use a backhand low serve to land the shuttle in it.",
+   "Use targets of different sizes, and give the smallest the most points. Add up your score after a set time."
+  ],
+  "watch": null,
+  "source": [
+   "BWF Coaches' Manual Level 1, 2nd edition",
+   "https://badminton.lv/faili/bwf_coach_education_coaches_manual_l1-2nd-edition-midres.pdf",
+   "coaching manual"
+  ]
+ },
+ {
+  "name": "Flick serves to a target",
+  "kind": "drill",
+  "focus": [
+   "serve",
+   "flick_serve",
+   "backhand",
+   "accuracy"
+  ],
+  "players": 1,
+  "stage": 1,
+  "level": "beginner",
+  "kit": [
+   "hoop or bucket"
+  ],
+  "src": "L1",
+  "place": "Module 7, Backhand flick serve",
+  "quotes": [
+   "Make sure the distance is sufficient to encourage a flicking action."
+  ],
+  "steps": [
+   "Put down a hoop or bucket, far enough away that you have to flick the shuttle.",
+   "Use a backhand flick serve to land the shuttle in it. You don't need a net.",
+   "Use targets of different sizes, and give the smallest the most points. Add up your score after a set time."
+  ],
+  "watch": null,
+  "source": [
+   "BWF Coaches' Manual Level 1, 2nd edition",
+   "https://badminton.lv/faili/bwf_coach_education_coaches_manual_l1-2nd-edition-midres.pdf",
+   "coaching manual"
+  ]
+ },
+ {
+  "name": "Serve off the strings",
+  "kind": "drill",
+  "focus": [
+   "serve",
+   "flick_serve",
+   "high_serve"
+  ],
+  "players": 1,
+  "stage": 1,
+  "level": "beginner",
+  "kit": [],
+  "src": "L1",
+  "place": "Module 7, Forehand flick serve and Forehand high serve",
+  "quotes": [
+   "place the shuttle onto the strings of the racket",
+   "create a short backswing by cocking the wrist"
+  ],
+  "steps": [
+   "Use a basic forehand grip and rest the shuttle on your strings. You'll need to bend forwards a little.",
+   "Cock your wrist for a short backswing, then flick the shuttle out of your hand.",
+   "Once that works, drop the shuttle from a little higher and use a longer swing."
+  ],
+  "watch": null,
+  "source": [
+   "BWF Coaches' Manual Level 1, 2nd edition",
+   "https://badminton.lv/faili/bwf_coach_education_coaches_manual_l1-2nd-edition-midres.pdf",
+   "coaching manual"
+  ]
+ },
+ {
+  "name": "Flick serve duel",
+  "kind": "drill",
+  "focus": [
+   "serve",
+   "flick_serve",
+   "accuracy"
+  ],
+  "players": 2,
+  "stage": 2,
+  "level": "beginner",
+  "kit": [
+   "two targets"
+  ],
+  "src": "L1",
+  "place": "Module 7, Backhand flick serve and Forehand flick serve",
+  "quotes": [
+   "They place a target close to the rear service line of their service box."
+  ],
+  "steps": [
+   "Stand on opposite sides of the net. Each put a target near the back service line of your own service box.",
+   "Take turns to flick serve at each other's target.",
+   "Count your hits. The highest score after a set time wins."
+  ],
+  "watch": null,
+  "source": [
+   "BWF Coaches' Manual Level 1, 2nd edition",
+   "https://badminton.lv/faili/bwf_coach_education_coaches_manual_l1-2nd-edition-midres.pdf",
+   "coaching manual"
+  ]
+ },
+ {
+  "name": "Flick serves only",
+  "kind": "game",
+  "focus": [
+   "serve",
+   "flick_serve",
+   "return_serve"
+  ],
+  "players": 2,
+  "stage": 5,
+  "level": "beginner",
+  "kit": [],
+  "src": "L1",
+  "place": "Module 7, Backhand flick serve and Forehand flick serve",
+  "quotes": [
+   "Play a game where only backhand flick serves are allowed."
+  ],
+  "steps": [
+   "Play a normal game with one extra rule: every serve must be a flick serve.",
+   "Take turns to serve, and allow a second try if the first one misses.",
+   "The receiver stands in different places, so the server has to choose where to aim."
+  ],
+  "watch": null,
+  "source": [
+   "BWF Coaches' Manual Level 1, 2nd edition",
+   "https://badminton.lv/faili/bwf_coach_education_coaches_manual_l1-2nd-edition-midres.pdf",
+   "coaching manual"
+  ]
+ },
+ {
+  "name": "Low or flick contest",
+  "kind": "game",
+  "focus": [
+   "serve",
+   "low_serve",
+   "flick_serve",
+   "return_serve",
+   "deception",
+   "doubles"
+  ],
+  "players": 2,
+  "stage": 5,
+  "level": "intermediate",
+  "kit": [],
+  "src": "HTC",
+  "place": "Chapter 7, Practice 3",
+  "quotes": [
+   "If Player B has to lob or clear the shuttle then Player A has won the 'contest'."
+  ],
+  "steps": [
+   "One of you serves, choosing a low serve or a flick serve each time.",
+   "The receiver tries to hit every serve down.",
+   "If the receiver has to lift or clear, the server wins the point. Swap roles."
+  ],
+  "watch": null,
+  "source": [
+   "Jake Downey, How to Coach Badminton (1990)",
+   "https://worldbadminton.com/books/documents/HowToCoachBadminton.pdf",
+   "book"
+  ]
+ },
+ {
+  "name": "Four replies to a low serve",
+  "kind": "drill",
+  "focus": [
+   "return_serve",
+   "low_serve",
+   "serve",
+   "doubles"
+  ],
+  "players": 2,
+  "stage": 2,
+  "level": "beginner",
+  "kit": [],
+  "src": "HTC",
+  "place": "Chapter 7, Practice 1",
+  "quotes": [
+   "Player B practises the following replies away from the server"
+  ],
+  "steps": [
+   "Your partner serves low, at you or to either side.",
+   "Practise four replies: to the side of the front court, to the side of the midcourt, to the centre of the midcourt, and a lift to the back.",
+   "Always play it away from the server. Swap roles."
+  ],
+  "watch": null,
+  "source": [
+   "Jake Downey, How to Coach Badminton (1990)",
+   "https://worldbadminton.com/books/documents/HowToCoachBadminton.pdf",
+   "book"
+  ]
+ },
+ {
+  "name": "Kill the low, smash the flick",
+  "kind": "drill",
+  "focus": [
+   "return_serve",
+   "kill",
+   "smash",
+   "doubles"
+  ],
+  "players": 2,
+  "stage": 3,
+  "level": "experienced",
+  "kit": [],
+  "src": "WBD",
+  "place": "Practice 62",
+  "quotes": [
+   "P attempts to `kill' the low serve and smash the flick serve."
+  ],
+  "steps": [
+   "Stand ready to receive serve. Your partner mixes low and flick serves, to the side or the centre.",
+   "Try to kill the low ones and smash the flicks.",
+   "Take 10 serves from each service court, then swap."
+  ],
+  "watch": null,
+  "source": [
+   "Jake Downey, Winning Badminton Doubles",
+   "https://worldbadminton.com/books/documents/WinningBadmintonDoubles.pdf",
+   "book"
+  ]
+ },
+ {
+  "name": "Shadow the flick return",
+  "kind": "drill",
+  "focus": [
+   "return_serve",
+   "footwork"
+  ],
+  "players": 1,
+  "stage": 2,
+  "level": "intermediate",
+  "kit": [],
+  "src": "WBD",
+  "place": "Practice 59",
+  "quotes": [
+   "Mimes receiving the flick serve.",
+   "Right court, 10 repetitions; left court, 10 repetitions."
+  ],
+  "steps": [
+   "Stand as if to receive serve, without a shuttle.",
+   "Imagine a flick serve, leap backwards and shadow your return.",
+   "Do 10 from the right court and 10 from the left."
+  ],
+  "watch": null,
+  "source": [
+   "Jake Downey, Winning Badminton Doubles",
+   "https://worldbadminton.com/books/documents/WinningBadmintonDoubles.pdf",
+   "book"
+  ]
+ },
+ {
+  "name": "Returns to four corners",
+  "kind": "drill",
+  "focus": [
+   "return_serve",
+   "accuracy",
+   "singles"
+  ],
+  "players": 2,
+  "stage": 2,
+  "level": "beginner",
+  "kit": [
+   "4 shuttles"
+  ],
+  "src": "PEU",
+  "place": "Return Area Drill",
+  "quotes": [
+   "The server makes four high serves to the receiver, who attempts to return them to the four corners of the server's court."
+  ],
+  "steps": [
+   "Your partner serves high four times. Return one to each corner.",
+   "After each return, they stand a shuttle where it landed.",
+   "Look at how far each one is from the lines, then try to get closer. Swap roles."
+  ],
+  "watch": null,
+  "source": [
+   "Pat Aitken, Physical Education Update",
+   "https://www.physicaleducationupdate.com/public/physical%20education_Badminton_Return_Area_Drill.cfm",
+   "coach website"
+  ]
+ },
+ {
+  "name": "Take the serve early",
+  "kind": "game",
+  "focus": [
+   "return_serve",
+   "low_serve",
+   "singles"
+  ],
+  "players": 3,
+  "stage": 5,
+  "level": "intermediate",
+  "kit": [
+   "marker for the net"
+  ],
+  "src": "L1",
+  "place": "Module 8, Return of low singles serve",
+  "quotes": [
+   "An umpire watching the match calls \"fault\" if any return of serve is struck below the marker on the net."
+  ],
+  "steps": [
+   "Fix a marker halfway down the net. One of you is the umpire.",
+   "The other two play singles with low serves only.",
+   "The umpire calls a fault if a return of serve is hit below the marker. Change places."
+  ],
+  "watch": null,
+  "source": [
+   "BWF Coaches' Manual Level 1, 2nd edition",
+   "https://badminton.lv/faili/bwf_coach_education_coaches_manual_l1-2nd-edition-midres.pdf",
+   "coaching manual"
+  ]
+ },
+ {
+  "name": "Two returns only",
+  "kind": "game",
+  "focus": [
+   "return_serve",
+   "singles"
+  ],
+  "players": 2,
+  "stage": 5,
+  "level": "intermediate",
+  "kit": [],
+  "src": "L1",
+  "place": "Module 8, Return of high serve",
+  "quotes": [
+   "Players are restricted to using only two possible returns of serve"
+  ],
+  "steps": [
+   "Play singles, but each of you may use only two kinds of return, such as a straight clear and a cross-court drop.",
+   "Play the rest of each rally as normal.",
+   "Afterwards, talk about how well your returns worked."
+  ],
+  "watch": null,
+  "source": [
+   "BWF Coaches' Manual Level 1, 2nd edition",
+   "https://badminton.lv/faili/bwf_coach_education_coaches_manual_l1-2nd-edition-midres.pdf",
+   "coaching manual"
+  ]
+ },
+ {
+  "name": "Defence against a wall",
+  "kind": "drill",
+  "focus": [
+   "defence",
+   "backhand",
+   "wall"
+  ],
+  "players": 1,
+  "stage": 2,
+  "level": "beginner",
+  "kit": [
+   "flat wall"
+  ],
+  "src": "ST",
+  "place": "Lesson 21: Doubles Tactics",
+  "quotes": [
+   "can practise defence against the wall (good practice for doubles defence)",
+   "bend knees and lower centre of gravity, and ensure elbow in front of body"
+  ],
+  "steps": [
+   "Rally against a wall from your defensive stance.",
+   "Bend your knees, stay low and keep your elbow in front of your body.",
+   "Use mainly your backhand."
+  ],
+  "watch": null,
+  "source": [
+   "BWF Shuttle Time lesson plans",
+   "https://media.specialolympics.org/resources/sports-essentials/developmental-sports/Developmental-Sports-Shuttle-Time-Lesson-Plans-English.pdf",
+   "coaching manual"
+  ]
+ },
+ {
+  "name": "Blocks from a throw",
+  "kind": "drill",
+  "focus": [
+   "defence",
+   "backhand"
+  ],
+  "players": 2,
+  "stage": 2,
+  "level": "beginner",
+  "kit": [],
+  "src": "ST",
+  "place": "Lesson 17: Smash and Block",
+  "quotes": [
+   "Start by practising backhand and forehand block individually."
+  ],
+  "steps": [
+   "Your partner throws the shuttle at waist height or below.",
+   "Start with your racket and elbow in front of you. Block it back with a short push and no big backswing.",
+   "Practise backhand blocks, then forehand blocks, then alternate them.",
+   "Swap after 10 shots."
+  ],
+  "watch": null,
+  "source": [
+   "BWF Shuttle Time lesson plans",
+   "https://media.specialolympics.org/resources/sports-essentials/developmental-sports/Developmental-Sports-Shuttle-Time-Lesson-Plans-English.pdf",
+   "coaching manual"
+  ]
+ },
+ {
+  "name": "Smash, block, net, lift",
+  "kind": "drill",
+  "focus": [
+   "defence",
+   "smash",
+   "lift",
+   "net"
+  ],
+  "players": 2,
+  "stage": 3,
+  "level": "beginner",
+  "kit": [],
+  "src": "ST",
+  "place": "Lesson 17: Smash and Block",
+  "quotes": [
+   "Player 1 starts with high serve, player 2 smashes, 1 plays defensive shot to the net, 2 plays back to the net and 1 lifts again."
+  ],
+  "steps": [
+   "One of you serves high and the other smashes.",
+   "The server blocks to the net. The smasher plays a net shot back.",
+   "The server lifts, and the pattern starts again.",
+   "Swap after a set number of smashes."
+  ],
+  "watch": null,
+  "source": [
+   "BWF Shuttle Time lesson plans",
+   "https://media.specialolympics.org/resources/sports-essentials/developmental-sports/Developmental-Sports-Shuttle-Time-Lesson-Plans-English.pdf",
+   "coaching manual"
+  ]
+ },
+ {
+  "name": "Body blocks",
+  "kind": "drill",
+  "focus": [
+   "defence",
+   "backhand"
+  ],
+  "players": 2,
+  "stage": 3,
+  "level": "beginner",
+  "kit": [],
+  "src": "L1",
+  "place": "Module 7, Backhand block",
+  "quotes": [
+   "Player in forecourt hits down to body of player in midcourt who blocks this back."
+  ],
+  "steps": [
+   "First, block the shuttle to each other with no net.",
+   "Then your partner stands at the front and hits down towards your body.",
+   "Block each one back from the middle of the court. Swap roles."
+  ],
+  "watch": null,
+  "source": [
+   "BWF Coaches' Manual Level 1, 2nd edition",
+   "https://badminton.lv/faili/bwf_coach_education_coaches_manual_l1-2nd-edition-midres.pdf",
+   "coaching manual"
+  ]
+ },
+ {
+  "name": "Pressure defence",
+  "kind": "drill",
+  "focus": [
+   "defence",
+   "grip",
+   "doubles"
+  ],
+  "players": 2,
+  "stage": 3,
+  "level": "intermediate",
+  "kit": [],
+  "src": "IN_HALF",
+  "place": "4. Pressure Defence",
+  "quotes": [
+   "hitting down cooperatively at the worker/defender"
+  ],
+  "steps": [
+   "Your partner stands near the net, but not too close, and hits down at you with a short action.",
+   "Defend each one and keep the rally going. It should feel hard, but not break down too often.",
+   "To practise changing grip, ask them to switch sides. Swap roles."
+  ],
+  "watch": null,
+  "source": [
+   "Badminton Insight, half-court routines",
+   "https://badminton-insight.com/?p=3408",
+   "coach website"
+  ]
+ },
+ {
+  "name": "Low side-to-side defence",
+  "kind": "drill",
+  "focus": [
+   "defence",
+   "footwork"
+  ],
+  "players": 2,
+  "stage": 3,
+  "level": "intermediate",
+  "kit": [],
+  "src": "IN_1V1",
+  "place": "3. Push Downs",
+  "quotes": [
+   "The worker should move laterally, playing controlled defensive shots."
+  ],
+  "steps": [
+   "Use half a court. Your partner stands near the front service line and takes every shot above the net, so it comes down at you.",
+   "Move from side to side and play controlled defensive shots.",
+   "If you creep forwards, they lift over your head. Swap roles."
+  ],
+  "watch": "Keep your legs bent the whole time.",
+  "source": [
+   "Badminton Insight, The Best 1v1 Exercises",
+   "https://badminton-insight.com/?p=828",
+   "coach website"
+  ]
+ },
+ {
+  "name": "Drive the smash back",
+  "kind": "drill",
+  "focus": [
+   "defence",
+   "drive",
+   "doubles"
+  ],
+  "players": 2,
+  "stage": 3,
+  "level": "experienced",
+  "kit": [],
+  "src": "WBD",
+  "place": "Practice 53",
+  "quotes": [
+   "P steps forward and meeting the shuttle early drives it horizontally across the net, back at F."
+  ],
+  "steps": [
+   "Serve high, and your partner smashes at you.",
+   "Step in, meet it early and drive it flat back at them. They drive it back.",
+   "Lift it to the back, so they can smash again.",
+   "Do 5 on your forehand, 5 on your backhand, 10 alternating and 10 to either side."
+  ],
+  "watch": null,
+  "source": [
+   "Jake Downey, Winning Badminton Doubles",
+   "https://worldbadminton.com/books/documents/WinningBadmintonDoubles.pdf",
+   "book"
+  ]
+ },
+ {
+  "name": "Block and recover",
+  "kind": "drill",
+  "focus": [
+   "defence",
+   "net",
+   "lift",
+   "doubles"
+  ],
+  "players": 3,
+  "stage": 3,
+  "level": "experienced",
+  "kit": [],
+  "src": "WBD",
+  "place": "Practice 51",
+  "quotes": [
+   "P blocks the shuttle to skim the net and recovers quickly ready to attack."
+  ],
+  "steps": [
+   "You defend against two: one at the back, one at the front. Serve high to the back.",
+   "The back player smashes. Block it so it skims the net, and recover.",
+   "The front player taps it at you. Lift it to the back and get ready again.",
+   "Do 5 forehand blocks, 5 backhand blocks, then 10 alternating. Change places."
+  ],
+  "watch": null,
+  "source": [
+   "Jake Downey, Winning Badminton Doubles",
+   "https://worldbadminton.com/books/documents/WinningBadmintonDoubles.pdf",
+   "book"
+  ]
+ },
+ {
+  "name": "Two defend, two attack",
+  "kind": "game",
+  "focus": [
+   "defence",
+   "lift",
+   "doubles",
+   "stamina"
+  ],
+  "players": 4,
+  "stage": 5,
+  "level": "experienced",
+  "kit": [],
+  "src": "WBD",
+  "place": "Practice 57",
+  "quotes": [
+   "Ps must lift all replies to the RC."
+  ],
+  "steps": [
+   "One pair defends side by side and serves high to the back.",
+   "The other pair attacks with smashes, drops and attacking clears, trying to win the rally.",
+   "The defenders must lift every reply to the back.",
+   "Play 10 rallies, then swap."
+  ],
+  "watch": null,
+  "source": [
+   "Jake Downey, Winning Badminton Doubles",
+   "https://worldbadminton.com/books/documents/WinningBadmintonDoubles.pdf",
+   "book"
+  ]
+ },
+ {
+  "name": "Backhands with your back to a wall",
+  "kind": "drill",
+  "focus": [
+   "backhand",
+   "clear",
+   "wall"
+  ],
+  "players": 2,
+  "stage": 2,
+  "level": "beginner",
+  "kit": [
+   "flat wall"
+  ],
+  "src": "L1",
+  "place": "Module 7, Backhand clear",
+  "quotes": [
+   "Strike a hand-fed shuttle into the wall."
+  ],
+  "steps": [
+   "Stand with your back to a wall and start your backhand backswing.",
+   "Your partner throws a shuttle by hand. Hit it into the wall behind you.",
+   "Turn round to face the wall. Swap roles."
+  ],
+  "watch": null,
+  "source": [
+   "BWF Coaches' Manual Level 1, 2nd edition",
+   "https://badminton.lv/faili/bwf_coach_education_coaches_manual_l1-2nd-edition-midres.pdf",
+   "coaching manual"
+  ]
+ },
+ {
+  "name": "Backhand drops from a feed",
+  "kind": "drill",
+  "focus": [
+   "backhand",
+   "drop"
+  ],
+  "players": 2,
+  "stage": 2,
+  "level": "intermediate",
+  "kit": [],
+  "src": "L1",
+  "place": "Module 7, Backhand pulled dropshot",
+  "quotes": [
+   "Turn back to face net."
+  ],
+  "steps": [
+   "Your partner hits one shuttle at a time over the net to your backhand.",
+   "Turn your back to the net and play a backhand drop.",
+   "Turn round to face the net before the next feed. Swap roles."
+  ],
+  "watch": "Plant your leading foot with the hit, or just before it.",
+  "source": [
+   "BWF Coaches' Manual Level 1, 2nd edition",
+   "https://badminton.lv/faili/bwf_coach_education_coaches_manual_l1-2nd-edition-midres.pdf",
+   "coaching manual"
+  ]
+ },
+ {
+  "name": "Spin and stop",
+  "kind": "drill",
+  "focus": [
+   "grip"
+  ],
+  "players": 1,
+  "stage": 1,
+  "level": "beginner",
+  "kit": [],
+  "src": "BBFA",
+  "place": "Practice for the grip, p. 19",
+  "quotes": [
+   "Practise spinning the racket in the hand and stop the racket in the correct grip i.e. forehand or backhand grip."
+  ],
+  "steps": [
+   "Spin the racket in your hand.",
+   "Stop it in a forehand grip, then spin again and stop in a backhand grip.",
+   "Do it by feel, without looking. Keep going until you get it right every time."
+  ],
+  "watch": null,
+  "source": [
+   "Jake Downey, Better Badminton for All (1969)",
+   "https://worldbadminton.com/books/documents/BetterBadmintonForAll.pdf",
+   "book"
+  ]
+ },
+ {
+  "name": "Forehand, backhand, change",
+  "kind": "drill",
+  "focus": [
+   "grip",
+   "backhand"
+  ],
+  "players": 2,
+  "stage": 2,
+  "level": "beginner",
+  "kit": [],
+  "src": "ST",
+  "place": "Lesson 2: Grip Changes and Footwork",
+  "quotes": [
+   "hitting a shuttle thrown by their partner alternately to forehand and backhand sides."
+  ],
+  "steps": [
+   "Your partner throws shuttles underarm, first to your forehand, then to your backhand.",
+   "Change grip and hit each one. You don't need a net.",
+   "Keep your fingers relaxed. Swap after 12 shots."
+  ],
+  "watch": null,
+  "source": [
+   "BWF Shuttle Time lesson plans",
+   "https://media.specialolympics.org/resources/sports-essentials/developmental-sports/Developmental-Sports-Shuttle-Time-Lesson-Plans-English.pdf",
+   "coaching manual"
+  ]
+ },
+ {
+  "name": "Guess the side",
+  "kind": "drill",
+  "focus": [
+   "grip",
+   "backhand",
+   "footwork",
+   "accuracy"
+  ],
+  "players": 3,
+  "stage": 2,
+  "level": "beginner",
+  "kit": [
+   "target"
+  ],
+  "src": "ST",
+  "place": "Lesson 5: Group feed with choice",
+  "quotes": [
+   "Feeder has the choice to throw to the left or right."
+  ],
+  "steps": [
+   "Line up in front of a thrower, who hides which side they'll throw to.",
+   "Move across with chassé steps and hit the target with the right grip.",
+   "Score a point for each hit with the correct grip. Then the next player goes."
+  ],
+  "watch": null,
+  "source": [
+   "BWF Shuttle Time lesson plans",
+   "https://media.specialolympics.org/resources/sports-essentials/developmental-sports/Developmental-Sports-Shuttle-Time-Lesson-Plans-English.pdf",
+   "coaching manual"
+  ]
+ },
+ {
+  "name": "Overhead, then backhand at the front",
+  "kind": "drill",
+  "focus": [
+   "grip",
+   "footwork"
+  ],
+  "players": 2,
+  "stage": 2,
+  "level": "intermediate",
+  "kit": [
+   "shuttle on a string"
+  ],
+  "src": "L1",
+  "place": "Module 7, Introductory practices for grip changes",
+  "quotes": [
+   "strike a suspended shuttle, then run forwards and strike a hand-fed shuttle using a thumb grip"
+  ],
+  "steps": [
+   "Hang a shuttle at overhead height. Your partner stands in front with shuttles.",
+   "Hit the hanging shuttle with a forehand overhead action and a basic grip.",
+   "Run forwards, change to a thumb grip and hit the shuttle your partner throws. Swap roles."
+  ],
+  "watch": null,
+  "source": [
+   "BWF Coaches' Manual Level 1, 2nd edition",
+   "https://badminton.lv/faili/bwf_coach_education_coaches_manual_l1-2nd-edition-midres.pdf",
+   "coaching manual"
+  ]
+ },
+ {
+  "name": "Two kills, two grips",
+  "kind": "drill",
+  "focus": [
+   "grip",
+   "kill",
+   "net"
+  ],
+  "players": 2,
+  "stage": 2,
+  "level": "intermediate",
+  "kit": [],
+  "src": "L1",
+  "place": "Module 7, Introductory practices for grip changes",
+  "quotes": [
+   "Change to a thumb grip and strike a hand-fed shuttle down at the net (backhand net kill)."
+  ],
+  "steps": [
+   "Your partner throws a shuttle to your forehand at the net. Kill it with a panhandle grip.",
+   "Change to a thumb grip and kill the next one on your backhand.",
+   "Keep alternating. Your partner stands clear of where you hit. Swap roles."
+  ],
+  "watch": null,
+  "source": [
+   "BWF Coaches' Manual Level 1, 2nd edition",
+   "https://badminton.lv/faili/bwf_coach_education_coaches_manual_l1-2nd-edition-midres.pdf",
+   "coaching manual"
+  ]
+ },
+ {
+  "name": "First step in six directions",
+  "kind": "drill",
+  "focus": [
+   "footwork",
+   "speed",
+   "left_hander"
+  ],
+  "players": 1,
+  "stage": 1,
+  "level": "beginner",
+  "kit": [],
+  "src": "WBD",
+  "place": "Chapter 9, One-step exercises",
+  "quotes": [
+   "Step towards the right forecourt, place your foot down and then push back into the front defence stance.",
+   "left-handed players should reverse the exercise to suit their movements"
+  ],
+  "steps": [
+   "Stand in the middle with your knees bent and your weight on the balls of your feet.",
+   "Step towards one corner at the front, then push straight back. Do it 5 times as fast as you can.",
+   "Repeat to both sides, both back corners and the other front corner."
+  ],
+  "watch": "If you're left-handed, mirror the steps and lead with your left foot.",
+  "source": [
+   "Jake Downey, Winning Badminton Doubles",
+   "https://worldbadminton.com/books/documents/WinningBadmintonDoubles.pdf",
+   "book"
+  ]
+ },
+ {
+  "name": "Quiet shadow play",
+  "kind": "drill",
+  "focus": [
+   "footwork",
+   "balance",
+   "singles"
+  ],
+  "players": 1,
+  "stage": 2,
+  "level": "beginner",
+  "kit": [],
+  "src": "HTC",
+  "place": "Chapter 9, Shadow badminton practices",
+  "quotes": [
+   "Play at a comfortable pace without making a sound on the floor.",
+   "pauses each time to show a controlled stop before performing each stroke and rapidly accelerating afterwards"
+  ],
+  "steps": [
+   "Play an imaginary game on half a court, without a shuttle.",
+   "First, move without making a sound.",
+   "Then stop in balance before every stroke, and speed off quickly after it.",
+   "Last, keep your body upright and your head up throughout."
+  ],
+  "watch": null,
+  "source": [
+   "Jake Downey, How to Coach Badminton (1990)",
+   "https://worldbadminton.com/books/documents/HowToCoachBadminton.pdf",
+   "book"
+  ]
+ },
+ {
+  "name": "Steady-interval feeding",
+  "kind": "drill",
+  "focus": [
+   "stamina",
+   "footwork"
+  ],
+  "players": 2,
+  "stage": 4,
+  "level": "experienced",
+  "kit": [
+   "plenty of shuttles",
+   "timer"
+  ],
+  "src": "EDEL",
+  "place": "2.2 Design and procedures",
+  "quotes": [
+   "the coach feeds shuttlecocks with no breaks and in random order from the centre of one side of the net"
+  ],
+  "steps": [
+   "Your partner stands in the centre of their side and feeds shuttles non-stop, in any order.",
+   "Reach and return each one, keeping your shots fast and accurate.",
+   "Work for 10 seconds, then rest for 10. Do 20 rounds, then rest for 5 minutes.",
+   "Do three sets."
+  ],
+  "watch": null,
+  "source": [
+   "Edel and others (2023), Frontiers in Physiology",
+   "https://www.frontiersin.org/articles/10.3389/fphys.2023.1189688/full",
+   "study"
+  ]
+ },
+ {
+  "name": "Hit and move against two",
+  "kind": "drill",
+  "focus": [
+   "stamina",
+   "drive",
+   "defence",
+   "doubles"
+  ],
+  "players": 3,
+  "stage": 4,
+  "level": "experienced",
+  "kit": [],
+  "src": "WBD",
+  "place": "Practice 33",
+  "quotes": [
+   "If P is hopelessly out of position and slow to recover, the Fs should hit a slower shuttle to give P time to recover"
+  ],
+  "steps": [
+   "You stand in the middle of the court against two feeders.",
+   "They drive or push the shuttle to your sides or centre and try to get it past you.",
+   "Hit, move back and counter-attack to force a mistake.",
+   "Play 10 rallies. If you're out of position, they hit a slower one. Change places."
+  ],
+  "watch": null,
+  "source": [
+   "Jake Downey, Winning Badminton Doubles",
+   "https://worldbadminton.com/books/documents/WinningBadmintonDoubles.pdf",
+   "book"
+  ]
+ },
+ {
+  "name": "Front player finishes it",
+  "kind": "drill",
+  "focus": [
+   "doubles",
+   "smash",
+   "net"
+  ],
+  "players": 4,
+  "stage": 3,
+  "level": "experienced",
+  "kit": [],
+  "src": "WBD",
+  "place": "Practice 64",
+  "quotes": [
+   "P smashes straight. F blocks to the centre."
+  ],
+  "steps": [
+   "Play two against two, with fast rallies from the middle. One pair lifts to the other's back left corner.",
+   "The back player goes back and smashes straight. The front player shifts to the left of the midcourt.",
+   "The defenders block to the centre. The front player moves in and hits a winner.",
+   "Play 5 rallies, then change jobs."
+  ],
+  "watch": null,
+  "source": [
+   "Jake Downey, Winning Badminton Doubles",
+   "https://worldbadminton.com/books/documents/WinningBadmintonDoubles.pdf",
+   "book"
+  ]
+ },
+ {
+  "name": "Two attack, one defends",
+  "kind": "game",
+  "focus": [
+   "doubles",
+   "defence",
+   "smash",
+   "drop"
+  ],
+  "players": 3,
+  "stage": 5,
+  "level": "intermediate",
+  "kit": [],
+  "src": "HTC",
+  "place": "Chapter 7, Practice 5",
+  "quotes": [
+   "The attacking side must try to hit the shuttle to the ground; the defender must try to prevent them."
+  ],
+  "steps": [
+   "Use half a court. Two attack, one in front of the other, and one defends.",
+   "The defender serves high. The back player smashes or plays a drop.",
+   "The defender lifts drops, and lifts, blocks or drives smashes.",
+   "The attackers try to hit the floor and the defender tries to stop them. Change places."
+  ],
+  "watch": null,
+  "source": [
+   "Jake Downey, How to Coach Badminton (1990)",
+   "https://worldbadminton.com/books/documents/HowToCoachBadminton.pdf",
+   "book"
+  ]
+ },
+ {
+  "name": "Sides, then front and back",
+  "kind": "drill",
+  "focus": [
+   "doubles",
+   "smash",
+   "defence",
+   "footwork"
+  ],
+  "players": 4,
+  "stage": 3,
+  "level": "intermediate",
+  "kit": [],
+  "src": "HTC",
+  "place": "Chapter 7, sides to front and back practice",
+  "quotes": [
+   "After several hits, one player from Team A lobs the shuttle to Team B's RC."
+  ],
+  "steps": [
+   "Both pairs stand side by side and rally flat across the net.",
+   "After several hits, one player lifts to the back. The pair receiving it moves to front and back, and the other pair defends.",
+   "The back player smashes every lift at medium pace.",
+   "When the defenders push or drive to the sides, everyone goes back to side by side. Swap after five to ten minutes."
+  ],
+  "watch": null,
+  "source": [
+   "Jake Downey, How to Coach Badminton (1990)",
+   "https://worldbadminton.com/books/documents/HowToCoachBadminton.pdf",
+   "book"
+  ]
+ },
+ {
+  "name": "Follow it to the net",
+  "kind": "drill",
+  "focus": [
+   "doubles",
+   "net",
+   "footwork"
+  ],
+  "players": 4,
+  "stage": 3,
+  "level": "intermediate",
+  "kit": [],
+  "src": "HTC",
+  "place": "Chapter 7, sides to forecourt practice",
+  "quotes": [
+   "one player from Team A hits the shuttle softly over the net into the FC and travels forward to act as the front player."
+  ],
+  "steps": [
+   "Both pairs rally flat from side by side.",
+   "After several hits, one player plays softly to the front of the court and follows it in as the front player.",
+   "One player from the other pair comes in to play it back, as their front player."
+  ],
+  "watch": null,
+  "source": [
+   "Jake Downey, How to Coach Badminton (1990)",
+   "https://worldbadminton.com/books/documents/HowToCoachBadminton.pdf",
+   "book"
+  ]
+ },
+ {
+  "name": "Mixed: defend the cross-court smash",
+  "kind": "drill",
+  "focus": [
+   "mixed",
+   "defence",
+   "doubles"
+  ],
+  "players": 2,
+  "stage": 2,
+  "level": "intermediate",
+  "kit": [],
+  "src": "HTC",
+  "place": "Chapter 8, Second Practice",
+  "quotes": [
+   "The man smashes straight at the lady who hits the shuttle straight down to the FC or MC."
+  ],
+  "steps": [
+   "One of you is the front player in mixed doubles. Serve high, then stand at the edge of the front court with your racket ready.",
+   "Your partner smashes straight at you from the back.",
+   "Hit it straight down to the front or middle of the court. Take another shuttle and repeat.",
+   "Switch sides of the court, then swap roles."
+  ],
+  "watch": null,
+  "source": [
+   "Jake Downey, How to Coach Badminton (1990)",
+   "https://worldbadminton.com/books/documents/HowToCoachBadminton.pdf",
+   "book"
+  ]
+ },
+ {
+  "name": "Smash and lay-off",
+  "kind": "drill",
+  "focus": [
+   "smash",
+   "lift",
+   "footwork",
+   "stamina"
+  ],
+  "players": 2,
+  "stage": 4,
+  "level": "intermediate",
+  "kit": [],
+  "src": "IN_1V1",
+  "place": "5. Smash and Lay-Off",
+  "quotes": [
+   "the worker lays this off to the service line and then the feeder lifts again"
+  ],
+  "steps": [
+   "Use half a court. Your partner lifts high and you smash.",
+   "They play a half drive or push to the middle. Move in and play it softly to the front service line.",
+   "They lift again, and the pattern repeats. Swap roles."
+  ],
+  "watch": null,
+  "source": [
+   "Badminton Insight, The Best 1v1 Exercises",
+   "https://badminton-insight.com/?p=828",
+   "coach website"
+  ]
+ }
+]

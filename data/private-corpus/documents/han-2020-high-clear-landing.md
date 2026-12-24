@@ -1,0 +1,5 @@
+# Balanced landing after a jump high clear
+
+KiHoon Han, JoonSung Park, WooMoon Kwon, JaeWoong Kim, "Comparative analysis of high-clear motion of female middle school student using COM and COP parameter" (2020), Journal of the Korean Applied Science and Technology. https://doi.org/10.12925/jkocs.2020.37.4.786 Licensed not stated. English abstract and Korean text, translated and shortened; the numbers are left out of the passage; the wording is adapted and is not a quotation.
+
+After a jump high clear, aim to land balanced, with your centre of mass close to your centre of pressure. In plain terms, that means your weight sits over your feet. In a Korean study of ten expert and ten novice female middle-school players, the experts' centre of mass sat closer to their centre of pressure front to back at landing. The experts also moved their body up and down more during the stroke, while the novices moved their body sideways more. The measured differences come from two small groups, so they show a pattern rather than proof that landing this way improves the next shot.

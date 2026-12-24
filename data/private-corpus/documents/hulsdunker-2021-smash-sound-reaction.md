@@ -1,0 +1,5 @@
+# Listen for the smash as well as watch it
+
+Hülsdünker T, Riedel D, Käsbauer H, Ruhnow D, Mierau A, "Auditory Information Accelerates the Visuomotor Reaction Speed of Elite Badminton Players in Multisensory Situations" (2021), Frontiers in Human Neuroscience. https://doi.org/10.3389/fnhum.2021.779343 Licensed CC BY 4.0. Plain-language summary of a laboratory reaction test with 19 elite players using recorded smash and drop sounds and video; the wording is adapted and is not a quotation.
+
+When receiving a smash, listen for the hit as well as watching the shuttle. In a lab test of 19 elite players, reactions to a recorded smash or drop sound were faster than reactions to the matching video alone, and fastest when sound and picture were played together. Average reaction times were 236.6 ms for sound, 287.7 ms for picture and 224.4 ms for both. Smashes were answered faster than drops, at 233.2 ms against 265.9 ms. The sound was delayed by 26 ms to match what happens on court. The test used recorded strokes and no training, so it shows what helps reaction time, not that sound training improves match play.

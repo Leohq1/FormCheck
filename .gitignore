@@ -21,10 +21,8 @@ coverage/
 .vscode/
 .DS_Store
 Thumbs.db
-data/
-# Research with quotes from all-rights-reserved sources: keep off the public repo
-docs/swing-guide/research-review*.md
-docs/swing-guide/pending/
+data/*
+!data/private-corpus/
 uploads/
 artifacts/
 models/

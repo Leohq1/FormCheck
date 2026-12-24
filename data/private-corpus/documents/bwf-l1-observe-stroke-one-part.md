@@ -1,0 +1,5 @@
+# Watch one part of the stroke at a time
+
+Badminton World Federation, "BWF Badminton Coach Education Coaches' Manual Level 1, Module 3: Coaching Process" (2017), Badminton World Federation. https://badminton.lv/faili/bwf_coach_education_coaches_manual_l1-2nd-edition-midres.pdf Licensed all rights reserved. Own-words summary of the manual's advice on observing a player: one area at a time, several viewpoints, descriptive notes, comparison with an ideal model, and a first session spent watching; the wording is adapted and is not a quotation.
+
+Watch the stroke one part at a time, such as footwork, balance, racket skill or tactical choice, rather than trying to see everything at once. Watch from more than one position, because one view can hide what another shows. Note only what you see, without marking it right or wrong. Then compare it with the ideal stroke in your mind and choose the most important area to work on. Mix predictable practice with game play, so you see the stroke both in a set pattern and in a live rally. The first session with a player is mainly for watching and analysing, before you set goals.

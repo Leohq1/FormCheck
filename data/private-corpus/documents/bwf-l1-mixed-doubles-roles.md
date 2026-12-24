@@ -1,0 +1,5 @@
+# Mixed doubles: roles, defence and serve positions
+
+Badminton World Federation, "BWF Badminton Coach Education Coaches' Manual Level 1, 2nd edition (copy hosted by badminton.lv)" (2017), Badminton World Federation. https://badminton.lv/faili/bwf_coach_education_coaches_manual_l1-2nd-edition-midres.pdf Licensed all rights reserved. Own-word summary; the wording is adapted and is not a quotation.
+
+The Level 1 manual notes that the main difference in mixed doubles is that the female player has less power than the male player. For this reason, the woman aims to dominate the forecourt and midcourt, and the man covers the mid- and rearcourt. When attacking, the preferred formation is front and back, with the man at the back. When defending, the preferred formation is side by side, with the woman cross-court to the shuttle, so attacks are less likely to be aimed at her. The man usually lifts straight, so he can take any straight attack. When the man serves from the right court, the woman takes a net position slightly to the left.

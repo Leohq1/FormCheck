@@ -1,0 +1,5 @@
+# Lower body in the preparation for a standing smash
+
+Chien-Lu Tsai, Shaw-Shiun Chang, Chenfu Huang, "Biomechanical analysis of differences in the badminton smash and jump smash between Taiwan elite and collegiate players" (1998), ISBS Conference Proceedings Archive (XVI ISBS, 1998). https://ojs.ub.uni-konstanz.de/cpa/article/view/990 Licensed not stated. Plain-language summary of the centre-of-mass and upward velocity results for standing and jump smashes; wording is ours; the wording is adapted and is not a quotation.
+
+For a standing forehand smash, lower your body during the preparation so that your centre of mass is low just before the hit, then rise up into the shuttle. In a conference study of seven elite men and four college men, the elite players lowered their body more than the college players during the standing smash. The authors say the lower start conserves energy and lets the body release power in the action, and the elite players also moved upward faster before contact. The groups were small and the study measured the movement only, so it does not show that copying the pattern would improve a player's smash.

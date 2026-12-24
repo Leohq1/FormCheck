@@ -1,0 +1,417 @@
+[
+  {
+    "question": "Why does my smash keep going into the net?",
+    "good": [
+      "downey-1993-smash-faults",
+      "niimura-2006-smash-light-swing-elbow-pivot",
+      "shuttle-time-forehand-smash-contact"
+    ]
+  },
+  {
+    "question": "How do I hit a smash that goes steeper instead of flat?",
+    "good": [
+      "knsu-loewen-2018-smash-contact",
+      "downey-1993-smash-faults",
+      "downey-1969-smash-bent-arm"
+    ]
+  },
+  {
+    "question": "My smash is too slow, how do I get more power out of it?",
+    "good": [
+      "stewart-2010-smash-grip-squeeze",
+      "hashman-1977-grip-firm-tight-only-smash",
+      "downey-1993-smash-faults"
+    ]
+  },
+  {
+    "question": "Should my smash contact be higher or lower than my clear?",
+    "good": [
+      "cuhk-2024-clear-smash-contact-point",
+      "bwf-2017-overhead-compare-smash-clear-drop"
+    ]
+  },
+  {
+    "question": "Why does my clear land short every time?",
+    "good": [
+      "downey-1993-clear-short",
+      "downey-1993-clear-short-slicing",
+      "shuttle-time-overhead-clear-technique"
+    ]
+  },
+  {
+    "question": "How do I make my high clear go deeper to the back line?",
+    "good": [
+      "downey-1993-flat-face-clear-distance",
+      "shuttle-time-clear-pair-rally",
+      "shuttle-time-clear-marker-game"
+    ]
+  },
+  {
+    "question": "What should I do with my elbow when I hit an overhead clear?",
+    "good": [
+      "hashman-1977-clear-elbow-reach-up",
+      "uvic-pe352-2002-clear-arm-nearly-straight",
+      "cuhk-2024-overhead-contact-elbow"
+    ]
+  },
+  {
+    "question": "My drop shots float up and get attacked, what am I doing wrong?",
+    "good": [
+      "downey-1993-drop-faults",
+      "downey-1969-overhead-drop-slow-fast",
+      "shuttle-time-overhead-drop-technique"
+    ]
+  },
+  {
+    "question": "How do I make a drop shot look like a smash so the opponent is fooled?",
+    "good": [
+      "bwf-2017-drop-start-like-smash",
+      "schampanier-smash-same-preparation"
+    ]
+  },
+  {
+    "question": "How do I hold the racket for a backhand overhead shot?",
+    "good": [
+      "downey-1969-order-of-learning-strokes",
+      "bwf-2017-backhand-pulled-dropshot",
+      "bwf-2017-backhand-drive"
+    ]
+  },
+  {
+    "question": "My backhand overhead clear always goes into the net, why?",
+    "good": [
+      "hashman-1977-round-the-head-or-backhand",
+      "downey-1969-backhand-clear-turn",
+      "bwf-l1-hanging-shuttle-solo-overhead"
+    ]
+  },
+  {
+    "question": "Which part of my body should I use to hit a backhand overhead?",
+    "good": [
+      "downey-1969-backhand-clear-turn",
+      "bwf-l1-hanging-shuttle-solo-overhead",
+      "swiss-scissor-jump-backhand-side"
+    ]
+  },
+  {
+    "question": "How do I hit a flat drive without it going long?",
+    "good": [
+      "bwf-2017-forehand-drive",
+      "downey-1993-drive-faults",
+      "swiss-drive-forehand"
+    ]
+  },
+  {
+    "question": "My drives keep going out. How do I keep them in?",
+    "good": [
+      "downey-1993-drive-faults",
+      "bwf-2017-forehand-drive",
+      "swiss-drive-forehand"
+    ]
+  },
+  {
+    "question": "When I play a drive, how far back should my racket go?",
+    "good": [
+      "swiss-drive-forehand",
+      "downey-1993-drive-faults",
+      "bwf-2017-forehand-drive"
+    ]
+  },
+  {
+    "question": "How do I push a net shot so it stays low over the net?",
+    "good": [
+      "downey-1993-hairpin-net-faults",
+      "be-smash-up-net-shot-faults",
+      "bwf-2017-forehand-net-shot"
+    ]
+  },
+  {
+    "question": "My lift from the net goes high and gets smashed, how do I fix it?",
+    "good": [
+      "downey-1993-lift-faults",
+      "be-smash-up-lift-faults"
+    ]
+  },
+  {
+    "question": "How do I lift from the net without rushing my hand?",
+    "good": [
+      "bwf-2017-net-lift",
+      "be-smash-up-lift-faults"
+    ]
+  },
+  {
+    "question": "My serve is always too short, how do I get it deeper?",
+    "good": [
+      "downey-1969-serve-short-and-high-practice",
+      "downey-1969-short-serve-attacked",
+      "downey-1993-high-serve-faults"
+    ]
+  },
+  {
+    "question": "How do I serve low so it is hard to flick up?",
+    "good": [
+      "bwf-2017-high-serve",
+      "downey-1969-short-serve-attacked",
+      "bwf-2017-low-serve"
+    ]
+  },
+  {
+    "question": "What is the correct height of my high serve?",
+    "good": [
+      "hashman-1977-high-serve-height",
+      "downey-1993-high-serve-faults"
+    ]
+  },
+  {
+    "question": "What grip should I use for a forehand smash?",
+    "good": [
+      "waddell-2000-smash-power-grip-bunched-fingers",
+      "bwf-2017-overhead-compare-smash-clear-drop",
+      "stewart-2010-smash-grip-squeeze"
+    ]
+  },
+  {
+    "question": "My hand gets tired holding the racket, am I gripping too tight?",
+    "good": [
+      "bwf-2017-grip-tightness",
+      "hashman-1977-grip-firm-tight-only-smash",
+      "downey-1993-gripping-too-tight"
+    ]
+  },
+  {
+    "question": "Should I change my grip between a backhand and a forehand shot?",
+    "good": [
+      "bwf-2017-basic-grip-and-changes",
+      "bwf-2017-backhand-drive",
+      "bwf-2013-backhand-cross-court-net-shot"
+    ]
+  },
+  {
+    "question": "How do I prepare early for a shot without moving my feet too much?",
+    "good": [
+      "ffbad-livret-eps-2026-smash-early-preparation",
+      "schampanier-smash-same-preparation"
+    ]
+  },
+  {
+    "question": "Where should my elbow be when I bring the racket back?",
+    "good": [
+      "bwf-2011-smash-preparation",
+      "richard-2016-smash-finish",
+      "hashman-1977-overhead-backswing-elbow"
+    ]
+  },
+  {
+    "question": "How much should I turn my body before I hit the shuttle?",
+    "good": [
+      "bwf-l1-throw-side-on-game",
+      "downey-1993-wall-hit-from-front",
+      "downey-1993-smash-setup"
+    ]
+  },
+  {
+    "question": "Do my legs do the work when I smash, or only my arm?",
+    "good": [
+      "schampanier-smash-back-leg-drive",
+      "bwf-2011-smash-preparation",
+      "hashman-1977-grip-firm-tight-only-smash"
+    ]
+  },
+  {
+    "question": "Where should I make contact with the shuttle compared to my body?",
+    "good": [
+      "cuhk-2024-clear-smash-contact-point",
+      "bwf-2017-clear-contact-hanging-shuttle"
+    ]
+  },
+  {
+    "question": "Why does my hit feel weak when the shuttle is too far in front of me?",
+    "good": [
+      "bwf-2017-smash-contact-in-front",
+      "downey-1993-clear-short"
+    ]
+  },
+  {
+    "question": "How do I finish my swing so the racket does not stop too early?",
+    "good": [
+      "cuhk-2024-overhead-follow-through",
+      "downey-1969-clear-finish-racket-across-body"
+    ]
+  },
+  {
+    "question": "After I hit, how fast should I get back to the middle of the court?",
+    "good": [
+      "hashman-1977-regain-base-after-clear",
+      "woodward-2013-clear-recovery",
+      "schampanier-smash-follow-through-recovery"
+    ]
+  },
+  {
+    "question": "What is the best recovery position after I play a shot?",
+    "good": [
+      "hashman-1977-regain-base-after-clear",
+      "knsu-schmitz-2019-clear-contact",
+      "bwf-2017-clear-attacking-or-defensive"
+    ]
+  },
+  {
+    "question": "How do I add more power without swinging harder?",
+    "good": [
+      "waddell-2000-smash-forearm-not-wrist",
+      "schampanier-smash-back-leg-drive",
+      "moral-2009-smash-progression"
+    ]
+  },
+  {
+    "question": "How do I improve accuracy so I hit the lines more often?",
+    "good": [
+      "downey-1993-zone-practice-control"
+    ]
+  },
+  {
+    "question": "How do I time my swing so I don't hit the shuttle late?",
+    "good": [
+      "downey-1993-clear-faults",
+      "downey-1993-balance-faults",
+      "ochi-2021-clear-drills"
+    ]
+  },
+  {
+    "question": "How can I make my opponent think I am going to smash, then drop?",
+    "good": [
+      "schampanier-smash-same-preparation",
+      "bwf-2017-drop-start-like-smash"
+    ]
+  },
+  {
+    "question": "Why do I always hit the shuttle too late?",
+    "good": [
+      "downey-1993-balance-faults",
+      "downey-1993-clear-faults",
+      "downey-1969-clear-slow-footwork"
+    ]
+  },
+  {
+    "question": "What is the most common mistake people make when they smash?",
+    "good": [
+      "downey-1993-smash-faults",
+      "be-smash-up-smash-faults"
+    ]
+  },
+  {
+    "question": "What is the most common mistake when they clear?",
+    "good": [
+      "downey-1993-clear-faults",
+      "downey-1993-clear-short",
+      "tzetzis-2008-feedback-by-skill-difficulty"
+    ]
+  },
+  {
+    "question": "Why does my shuttle hit the frame of the racket?",
+    "good": [
+      "mcerlain-naylor-2020-smash-impact-location"
+    ]
+  },
+  {
+    "question": "What are the common faults that make the shuttle go out?",
+    "good": [
+      "downey-1993-clear-faults",
+      "downey-1993-block-faults",
+      "downey-1993-kill-three-shot-practice"
+    ]
+  },
+  {
+    "question": "Which drill can I do alone to improve my smash?",
+    "good": [
+      "sani-2026-smash-drilling-vs-routine",
+      "ffbad-livret-eps-2026-smash-multishuttle-drill",
+      "bwf-l1-hanging-shuttle-solo-overhead"
+    ]
+  },
+  {
+    "question": "What partner drill helps me practise net shots?",
+    "good": [
+      "downey-1969-net-play-practice",
+      "bwf-l1-drill-pull-them-to-the-net",
+      "insight-drill-random-net-attack",
+      "bwf-l1-drill-net-net-surprise-lift"
+    ]
+  },
+  {
+    "question": "How do I practise clears when I have nobody to play with?",
+    "good": [
+      "bwf-l1-hanging-shuttle-solo-overhead",
+      "downey-1993-wall-taps-pushes"
+    ]
+  },
+  {
+    "question": "What drill helps me learn to recover to the middle after each shot?",
+    "good": [
+      "downey-1993-smash-recover-to-midcourt"
+    ]
+  },
+  {
+    "question": "How can I practise my footwork alone at home?",
+    "good": [
+      "downey-1969-footwork-travel-balance",
+      "downey-1993-shadow-badminton-duration"
+    ]
+  },
+  {
+    "question": "How do I stop my arm from getting tired during a long match?",
+    "good": [
+      "downey-1993-tiredness-and-technical-standard",
+      "bwf-2017-grip-tightness"
+    ]
+  },
+  {
+    "question": "I feel tired halfway through a match, how do I keep my technique?",
+    "good": [
+      "downey-1993-tiredness-and-technical-standard"
+    ]
+  },
+  {
+    "question": "How do I stop my shots from getting weaker late in the game?",
+    "good": [
+      "downey-1993-tiredness-and-technical-standard",
+      "wang-2026-mixed-fatigue-smash"
+    ]
+  },
+  {
+    "question": "Why does my forehand feel stiff when I do an overhead?",
+    "good": [
+      "bwf-2017-grip-tightness"
+    ]
+  },
+  {
+    "question": "How do I stop my smash from going long when I'm tired?",
+    "good": [
+      "downey-1993-overload-warning-signs",
+      "bwf-2013-do-not-judge-swing-when-tired",
+      "downey-1993-tiredness-and-technical-standard"
+    ]
+  },
+  {
+    "question": "Why does my drop shot always go too high?",
+    "good": [
+      "downey-1993-drop-faults",
+      "downey-1969-overhead-drop-slow-fast",
+      "shuttle-time-overhead-drop-drill"
+    ]
+  },
+  {
+    "question": "How do I keep my elbow up when I play a backhand clear?",
+    "good": [
+      "be-smash-up-backhand-overhead-faults",
+      "swiss-backhand-clear-elbow-lift",
+      "waddell-gowitzke-backhand-clear-mirror-forehand"
+    ]
+  },
+  {
+    "question": "What should my follow-through look like after a serve?",
+    "good": [
+      "hashman-1977-low-serve-flat-path",
+      "chia-2017-serve-gaze"
+    ]
+  }
+]

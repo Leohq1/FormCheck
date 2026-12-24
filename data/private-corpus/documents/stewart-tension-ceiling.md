@@ -1,0 +1,5 @@
+# String tension: loose is easier, tight has a higher ceiling
+
+Paul Stewart, "Badminton string tension article" (n.d.), badminton-coach.co.uk. https://badminton-coach.co.uk/?p=272 Licensed all rights reserved. Own-word summary; Also uses https://www.ashawayusa.com/BadmintonTip2.php, https://ca.victorsport.com/blog/article/choosingtheperfectstringandtensionforyourbadmintonracket-4, https://ojs.ub.uni-konstanz.de/cpa/article/view/5682, https://mdpi.com/1424-8220/23/13/5957. the wording is adapted and is not a quotation.
+
+Looser strings give you power more easily. They stretch and spring back more, and the sweet spot is bigger, so it matters less if you miss the middle. But the ceiling is lower. Tighter strings have a higher ceiling for power and more control, but you have to work harder: they only pay off if you swing fast and hit cleanly every time. Everyone has a limit, and past it you lose power. Coach Paul Stewart puts it at 20 to 21 lb for many club players and about 24 lb for very strong ones. Two studies measured faster shuttles off looser strings, so don't expect instant speed from going tight. Never go above the maximum your racket's maker gives.

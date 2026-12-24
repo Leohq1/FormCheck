@@ -1,0 +1,5 @@
+# Clear feeding drill: scissor jump, then feed and hit
+
+Badminton World Federation, "Schools Badminton Lesson Plans - Throw and Hit (Shuttle Time)" (2017), Badminton World Federation. https://media.specialolympics.org/resources/sports-essentials/developmental-sports/Developmental-Sports-Shuttle-Time-Lesson-Plans-English.pdf Licensed all rights reserved. Plain-language summary of the Lesson 13 activities for the forehand overhead clear; the wording is adapted and is not a quotation.
+
+To build the forehand overhead clear, start with the scissor jump in shadow work. Pupils stand sideways on a line with their weight on the racket leg, make a scissor jump on the signal, and move forward after landing. Then work in groups of three. Player 1 throws the shuttle high for player 2 to hit a forehand clear with rotation, while player 3 on the other side of the net catches it and throws it back. Players rotate positions after 10 repetitions, and the teaching points focus on a side-on position and elbows at shoulder height.

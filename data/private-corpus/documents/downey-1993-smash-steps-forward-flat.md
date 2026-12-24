@@ -1,0 +1,5 @@
+# Stay behind the shuttle to smash steeply
+
+Jake Downey, "Excelling at Badminton" (1993), Beyond the Basics series, first published in Great Britain 1993. https://worldbadminton.com/books/documents/ExcellingAtBadminton.pdf Licensed all rights reserved. Plain-language summary of a worked fault analysis for a forehand smash that travels horizontally; the wording is adapted and is not a quotation.
+
+If your forehand smash goes flat instead of steeply down, check whether you step forwards before you hit. Stay in your hitting position, behind the shuttle, until after impact, and only then start to recover. Stepping forward puts you under the shuttle, so the racket face points forwards and the racket head has not reached full speed at contact. Both direction and power are lost. To practise this, have a partner feed single shuttles that drop in front of you, so you must stay behind each one until the hit is finished. The advice comes from one coach's worked analysis, not from a measured study.

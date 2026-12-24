@@ -36,7 +36,7 @@ No openly licensed source was found for knee bend while loading, for either the 
 
 ## Private passages
 
-Passages from sources that are not openly licensed do not belong in this folder, because the repository is public. They live in the git-ignored `data/private-corpus/` (`sources.json` plus `documents/`), and the compare service reads them as well when that folder exists. `test_corpus.py` still allows only CC BY and CC BY-SA here.
+Passages from sources that are not openly licensed do not belong in this folder. They live in `data/private-corpus/` (`sources.json` plus `documents/`), and the compare service reads them as well when that folder exists. `test_corpus.py` still allows only CC BY and CC BY-SA here.
 
 `content_hash` is the SHA-256 of the file with CRLF line endings.
 

@@ -1,0 +1,5 @@
+# Singles defence: lifts, drops and blocks
+
+Badminton World Federation, "BWF Badminton Coach Education Coaches' Manual Level 1, 2nd edition (copy hosted by badminton.lv)" (2017), Badminton World Federation. https://badminton.lv/faili/bwf_coach_education_coaches_manual_l1-2nd-edition-midres.pdf Licensed all rights reserved. Own-word summary; the wording is adapted and is not a quotation.
+
+When the shuttle is behind you in the rearcourt, the Level 1 manual suggests a good-length clear to bring you back into the rally, or a pulled dropshot, which restricts your opponent's attack. Cross-court clears can also be used, but they are riskier because they are harder to keep at a good length and harder to follow up. In the midcourt, a cross-court block off a straight smash makes the smasher's follow-up more difficult, and a straight block off a cross-court smash does the same. In the forecourt, straight lifts are easier to recover from than cross-court lifts, because the base needed to cover the next shot is closer.

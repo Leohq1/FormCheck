@@ -1,0 +1,117 @@
+[
+  {
+    "note": "Sources disagree on how straight the arm should be at contact. Some teach a fully stretched arm. Others accept or teach a slight bend.",
+    "words": [
+      "straight",
+      "bent"
+    ],
+    "sides": [
+      [
+        "hashman-1977-clear-elbow-reach-up",
+        "edcity-2000-clear-arm-straight-at-contact",
+        "downey-1969-smash-bent-arm",
+        "knsu-loewen-2018-smash-contact",
+        "niimura-2006-overhead-contact-and-racket-back",
+        "moral-2009-smash-cues",
+        "cuhk-2024-overhead-contact-elbow"
+      ],
+      [
+        "king-2020-elbow-at-contact",
+        "swiss-smash-contact-above-head",
+        "baspo-2016-forehand-clear",
+        "uvic-pe352-2002-clear-arm-nearly-straight",
+        "knsu-pries-2018-clear-contact"
+      ]
+    ],
+    "unless": [
+      "prepare",
+      "backswing",
+      "preparation"
+    ]
+  },
+  {
+    "note": "Sources disagree on the wrist. One study found it gave the largest single share of racket speed. Others say more wrist bend or flick is not what makes a smash faster.",
+    "words": [
+      "wrist",
+      "snap",
+      "flick"
+    ],
+    "sides": [
+      [
+        "rambely-2005-smash-wrist-share"
+      ],
+      [
+        "waddell-2000-smash-forearm-not-wrist",
+        "king-2020-wrist-speed"
+      ]
+    ]
+  },
+  {
+    "note": "Sources disagree here. Some teach meeting the clear above and slightly in front of the racket shoulder. Others say in line with the body or just behind it. All of them want it high.",
+    "words": [
+      "contact",
+      "front",
+      "behind",
+      "meet",
+      "point"
+    ],
+    "sides": [
+      [
+        "bwf-2017-clear-contact-hanging-shuttle",
+        "bwf-l1-clear-shuttle-out-of-hand-high-contact",
+        "edcity-2000-clear-arm-straight-at-contact"
+      ],
+      [
+        "baspo-2016-forehand-clear",
+        "cuhk-2024-clear-smash-contact-point"
+      ]
+    ],
+    "unless": [
+      "prepare",
+      "backswing",
+      "preparation"
+    ]
+  },
+  {
+    "note": "Sources disagree here. Most teach hitting the smash in front of the body. A Swiss sheet puts it above the head or shoulder, in line with the body.",
+    "words": [
+      "contact",
+      "front",
+      "above",
+      "meet",
+      "point"
+    ],
+    "sides": [
+      [
+        "bwf-2017-smash-contact-in-front",
+        "oak-2026-smash-contact-point",
+        "schampanier-smash-contact-in-front",
+        "shuttle-time-forehand-smash-contact",
+        "knsu-loewen-2018-smash-contact",
+        "edcity-2000-smash-contact-highest-point"
+      ],
+      [
+        "swiss-smash-contact-above-head"
+      ]
+    ],
+    "unless": [
+      "prepare",
+      "backswing",
+      "preparation"
+    ]
+  },
+  {
+    "note": "Sources disagree here. One sheet lifts the elbow in the backhand clear backswing. Another warns that lifting it too early loses flow and power.",
+    "words": [
+      "elbow"
+    ],
+    "sides": [
+      [
+        "swiss-backhand-clear-elbow-lift"
+      ],
+      [
+        "be-smash-up-backhand-overhead-faults"
+      ]
+    ]
+  }
+]

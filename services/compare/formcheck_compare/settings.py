@@ -16,7 +16,7 @@ class Settings:
     data_dir: Path = REPO_ROOT / ".local" / "compare-data"
     model_path: Path | None = None
     corpus_manifest: Path = REPO_ROOT / "corpus" / "manifests" / "sources.json"
-    # Passages that may not be published. Lives in the git-ignored data/ folder.
+    # Passages from sources that are not openly licensed, kept apart from the open corpus.
     private_corpus_manifest: Path | None = None
     # Language model for Ask the coach. Without it, questions are matched by words.
     meaning_folder: Path | None = None

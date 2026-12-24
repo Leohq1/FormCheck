@@ -1,0 +1,5 @@
+# Start the smash rotation from the back leg
+
+Mikiya Shimizu, Takashi Uemura, Keita Ogawara, Eiji Ito, Hiroshi Yamada, "A study on the kinetic chain during the smash motion of experienced and inexperienced badminton players (バドミントン競技経験者と未経験者のスマッシュ動作中の運動連鎖に関する研究)" (2021), Tokai Journal of Sports Medicine Science, No. 33, pp. 7-14, Tokai University. https://www.u-tokai.ac.jp/uploads/2024/02/ttj_of_sms_33_p07-14.pdf Licensed not stated. Plain-language summary in English of the abstract and results; Japanese text read for method and sample. Not a translation of any passage; the wording is adapted and is not a quotation.
+
+In the forward swing of a smash, start the rotation with the leg on the non-racket side, then pass it up through the hips to the upper trunk. Experienced university players showed this order in a lab test, with the lower trunk peaking before the upper trunk. The authors read the order as a kinetic chain running from the lower limbs to the trunk, not an arm action alone. The group was small (20 male students in total), so check the order on your own video before you rely on it.

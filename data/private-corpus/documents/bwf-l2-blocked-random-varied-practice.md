@@ -1,0 +1,7 @@
+# Blocked practice first, then mixed and varied practice
+
+Badminton World Federation, "BWF Badminton Coach Education Coaches' Manual Level 2, Module 2: How to Coach" (2013), Badminton World Federation. https://development.bwfbadminton.com/wp-content/uploads/2016/08/BWF_Coach_Manual_Level_2_English.pdf Licensed all rights reserved. Own-words summary of the manual's three practice types: blocked practice early on, random practice mixing different strokes, and varied practice changing one stroke family, with its noted limits; the wording is adapted and is not a quotation.
+
+Use blocked practice, one skill for a set period, early on while a player is still forming the shape of a stroke. Once the basic shape holds, mix strokes so the player has to choose and adjust. Random practice mixes different skills, such as a clear, a drop shot, a net shot and a lift, and the BWF Level 2 manual says it is closer to the demands of a match. Varied practice keeps one family of strokes but changes the force and flight path of each shot, such as clears, drops and smashes practised together to build one overhead action.
+
+The manual says blocked practice can give short-term gains within a session, but long-term learning is weaker than with other designs. The manual also says random practice may fit best in the associative and autonomous stages. The manual refers to studies on these points without naming them, so treat them as coaching guidance rather than settled fact.

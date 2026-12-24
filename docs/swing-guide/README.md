@@ -2,7 +2,7 @@
 
 Research notes on the forehand smash and clear. The drafts below are background notes that FormCheck does not quote directly. Eleven short passages from their openly licensed (CC BY 4.0) sources were approved and are in the RAG corpus; see `corpus/manifests/README.md`.
 
-The `research-review*.md` files hold the later research, and the files in `pending/` hold the same findings with their supporting quotes. Both are git-ignored because they draw on "all rights reserved" sources, so they exist only on the project owner's computer. The 440 approved findings are in the private corpus (`data/private-corpus/`): 52 match a detected fault, and 388 answer questions on the Ask the coach page. The other 23 were left out. A further 69 approved drills feed the Practice page.
+The `research-review*.md` files hold the later research, and the files in `pending/` hold the same findings with their supporting quotes. Many of their sources are "all rights reserved", so the findings are in our own words, with short quotes as evidence. The 440 approved findings are in the private corpus (`data/private-corpus/`): 52 match a detected fault, and 388 answer questions on the Ask the coach page. The other 23 were left out. A further 69 approved drills feed the Practice page.
 
 - [Hips and trunk](drafts/hips-and-trunk.md): side-on turn, hip rotation, hip-shoulder separation, trunk rotation, lean, sequencing.
 - [Legs and balance](drafts/legs-and-balance.md): weight transfer, knee bend, leg drive, jump, landing, recovery.

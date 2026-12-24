@@ -1,0 +1,5 @@
+# Random practice order and skill retention
+
+Stanisław H. Czyż, Aleksandra M. Wójcik, Petra Solarská, Paweł Kiper, "High contextual interference improves retention in motor learning: systematic review and meta-analysis" (2024), Scientific Reports. https://doi.org/10.1038/s41598-024-65753-3 Licensed CC BY 4.0. Plain-language summary of the meta-analysis of random versus blocked practice order and delayed retention, including the weak field-setting result; the wording is adapted and is not a quotation.
+
+Mixed practice order may help a skill last, but the evidence for sport skills is weak. In a meta-analysis of 54 studies, random practice gave better delayed retention than blocked practice, and the advantage was large in laboratory tasks. Retention here means tests run 24 hours after practice. In studies run in field settings with typical sports skills, the advantage was small and not statistically significant, and after removing outlying results it all but disappeared. Treat mixed practice as a reasonable option to try in drills, not as a proven gain.

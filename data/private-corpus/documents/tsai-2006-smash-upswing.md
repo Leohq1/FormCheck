@@ -1,0 +1,5 @@
+# Upswing and contact height: forehand versus backhand smash
+
+Chien-Lu Tsai, Chan-Chang Yang, Mei-Shiu Lin, Kuei-Shu Huang, Shaw-Shiun Chang, "The surface EMG activity of the upper limb muscles of badminton forehand and backhand smashes" (2006), ISBS Conference Proceedings Archive (XXIV ISBS, 2006). https://ojs.ub.uni-konstanz.de/cpa/article/view/291 Licensed not stated. Plain-language summary of the kinematic comparison of forehand and backhand smashes; the EMG results are left out; the wording is adapted and is not a quotation.
+
+When you compare your forehand and backhand smashes, check the height of contact and the length of your upswing. In eight elite Taiwanese men, the forehand smash sent the shuttle off faster than the backhand smash (76.0 against 63.6 metres per second). Contact was higher, and the racket travelled further and faster in the upswing. The authors suggest the longer upswing helps explain the faster forehand shot, but this is their interpretation from eight players, not a tested cause. Use this pattern as a check on your own shape, not as a fixed target.

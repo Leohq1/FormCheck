@@ -1,0 +1,7 @@
+# Set goals as dated, observable actions
+
+Badminton World Federation; Jake Downey, "BWF Badminton Coach Education Coaches' Manual Level 1, Module 3: Coaching Process; Excelling at Badminton" (2017), Badminton World Federation; Excelling at Badminton (Beyond the Basics series), first published in Great Britain 1993. https://badminton.lv/faili/bwf_coach_education_coaches_manual_l1-2nd-edition-midres.pdf Licensed all rights reserved. Own-words summary of the manual's goal-writing rules (a dated 'by the end of' statement with a doing word), the reasons for goals, and Downey's point that performance goals are within the player's control; the wording is adapted and is not a quotation.
+
+Write each goal as what the player will be able to do by a set date. Start with "By the end of" and the date, then use an action word such as demonstrate, perform or explain. For example, the player will consistently perform a stable lunge with correct knee and foot alignment in a predictable rally. Base the goal on what you saw when you observed the player, and when you coach a group, choose goals that benefit the group as a whole.
+
+The BWF Level 1 manual says goals help focus training, monitor progress, motivate and show whether your coaching is working. Jake Downey, writing in 1993, adds that performance goals, which measure how well you play whether you win or lose, are the ones you can control most, so set them alongside competition goals.

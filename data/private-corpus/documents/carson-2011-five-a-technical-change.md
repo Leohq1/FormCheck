@@ -1,0 +1,5 @@
+# A staged plan for changing an ingrained technique
+
+Howie J. Carson, Dave Collins, "Refining and Regaining Skills in Fixation/Diversification Stage Performers: The Five-A Model" (2011), International Review of Sport and Exercise Psychology. https://doi.org/10.1080/1750984X.2011.613682 Licensed not stated. Plain-language summary of a proposed five-stage model for changing an established technique. The authors have not tested it in badminton; the wording is adapted and is not a quotation.
+
+Changing a technique that is already set needs a planned sequence, not only repetition. Carson and Collins propose a five-stage model for elite performers. The model starts by deciding which part of the technique to change, uses awareness drills that set the old and new movement side by side, then adjusts the new movement and automates it through continued drills. A final assurance stage aims to keep the change secure under competitive pressure. The model draws on coaching practice and the wider literature, and the authors call for research to test it.

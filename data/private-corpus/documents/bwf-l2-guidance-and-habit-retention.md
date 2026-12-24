@@ -1,0 +1,7 @@
+# Use guidance to change a habit, then test it without the guidance
+
+Badminton World Federation; Jake Downey, "BWF Badminton Coach Education Coaches' Manual Level 2, Module 2: How to Coach; Excelling at Badminton" (2013), Badminton World Federation; Excelling at Badminton (Beyond the Basics series), first published in Great Britain 1993. https://development.bwfbadminton.com/wp-content/uploads/2016/08/BWF_Coach_Manual_Level_2_English.pdf Licensed all rights reserved. Own-words summary of the manual's coaching methods for changing a habit: physical or equipment guidance, with the warning that the habit may not hold once the guidance is removed, and Downey's warning about practising the wrong technique; the wording is adapted and is not a quotation.
+
+Use a physical or equipment guide to change a habit, then test whether the new movement holds without it. A coach can physically guide the player through the movement, or use a suspended shuttle or balloon, which can help with reach on an overhead. Keep the guide only while the new movement is forming, and check the change once it is removed. The BWF Level 2 manual warns that care is needed, because the habit formed under guidance may not be kept when that guidance is taken away.
+
+Jake Downey, writing in 1993, warns that a player can practise the wrong technique and end up worse than before. Know exactly what each practice is meant to improve before you use it to change a habit.

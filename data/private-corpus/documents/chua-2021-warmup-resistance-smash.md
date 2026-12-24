@@ -1,0 +1,7 @@
+# Resistance warm-up speeds early change of direction, not smash speed
+
+Chua MT et al., "Effectiveness of On-Court Resistive Warm-Ups on Change of Direction Speed and Smash Velocity during a Simulated Badminton Match Play in Well-Trained Players" (2021), Journal of Functional Morphology and Kinesiology. https://doi.org/10.3390/jfmk6040081 Licensed CC BY 4.0. Plain-language summary of the study findings, written in English; the wording is adapted and is not a quotation.
+
+Before a match, a warm-up with resistance on sport-specific plyometric moves may make your first change of direction sprints faster. In a study of fourteen national squad players, each player completed a bodyweight warm-up, a warm-up with weighted wearable resistance, and a warm-up with a resistance band, in random order, before a simulated match. Change of direction speed at the first test was faster after either resistance warm-up than after the bodyweight warm-up. The early gap was gone at the later test points.
+
+Smash speed was faster at all four exercise blocks than at baseline under every warm-up type, but the warm-up type made no difference to smash speed. The authors suggest that resistance on plyometric moves may induce post-activation performance enhancement (PAPE), a short-term rise in muscle power after a conditioning activity, for change of direction speed but not for smash speed. The players were well trained, and the test was a controlled match simulation, so the study does not show that these warm-ups raise smash speed in real matches.
