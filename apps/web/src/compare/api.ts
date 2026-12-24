@@ -1,7 +1,10 @@
 import type {
+  AskResponse,
   CompareResponse,
   ComparisonResponse,
   PoseResponse,
+  PracticeRequest,
+  PracticeResponse,
   ReferenceVideo,
   ShotType,
   UploadResponse,
@@ -69,6 +72,18 @@ export const compareApi = {
     }),
   comparison: (comparisonId: string) =>
     request<ComparisonResponse>(`/api/comparison/${encodeURIComponent(comparisonId)}`),
+  ask: (question: string) =>
+    request<AskResponse>('/api/ask', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ question }),
+    }),
+  practiceSession: (body: PracticeRequest) =>
+    request<PracticeResponse>('/api/practice-session', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(body),
+    }),
   mediaUrl: (path: string) => `${compareApiBase()}${path}`,
 }
 

@@ -1,7 +1,12 @@
 import json
 from pathlib import Path
+from typing import Literal
 
 from pydantic import BaseModel, Field
+
+# drill: an exercise. plan: how to arrange sessions, weeks or a season. warmup: warm-up and
+# cool-down. fitness: stamina, strength and agility. method: how to practise well.
+TrainingTag = Literal["drill", "plan", "warmup", "fitness", "method"]
 
 
 class SourceManifest(BaseModel):
@@ -28,6 +33,12 @@ class SourceManifest(BaseModel):
     citation_scope: str = "test"
     canonical_location: str | None = None
     retrieved_on: str | None = None
+    # Used by question search: what kind of source it is, and questions it answers.
+    evidence_type: str | None = None
+    url: str | None = None
+    questions: list[str] = Field(default_factory=list)
+    # Marks material that can go into a training session. Empty means it is not training material.
+    training_tags: list[TrainingTag] = Field(default_factory=list)
 
     def allows_user_facing_citation(self) -> bool:
         return self.review_status == "approved" and self.citation_scope == "user" and bool(self.license)

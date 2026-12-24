@@ -5,8 +5,7 @@ import { LogoMark } from '@/components/LogoMark'
 export function AppShell() {
   const { pathname } = useLocation()
   const isLanding = pathname === '/'
-  const isToolPage =
-    pathname === '/upload' || pathname === '/compare' || pathname.startsWith('/analyses')
+  const isToolPage = pathname === '/upload' || pathname.startsWith('/analyses')
 
   return (
     <div

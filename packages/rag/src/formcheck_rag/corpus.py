@@ -5,12 +5,19 @@ from formcheck_rag.embeddings import LOCAL_EMBEDDING_MODEL, embed_text
 from formcheck_rag.manifest import SourceManifest, load_manifest
 from formcheck_rag.retrieval import InMemoryIndex
 
-CORPUS_VERSION = "knsu-cc-by-sa-2026-10-17"
+CORPUS_VERSION = "open-license-2026-12-22"
 
 
-def load_index(manifest_path: Path, corpus_version: str = CORPUS_VERSION) -> InMemoryIndex:
-    """Index approved sources whose text files sit next to the manifest."""
-    index = InMemoryIndex()
+def load_index(
+    manifest_path: Path,
+    corpus_version: str = CORPUS_VERSION,
+    into: InMemoryIndex | None = None,
+) -> InMemoryIndex:
+    """Index approved sources whose text files sit next to the manifest.
+
+    Pass ``into`` to add them to an index that already holds another manifest.
+    """
+    index = into if into is not None else InMemoryIndex()
     for source in load_manifest(manifest_path):
         text = _approved_text(manifest_path, source)
         if text is None:

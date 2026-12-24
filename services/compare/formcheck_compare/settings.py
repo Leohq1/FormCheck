@@ -7,6 +7,8 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
+MEANING_FOLDER = REPO_ROOT / ".local" / "models" / "all-MiniLM-L6-v2"
+PRIVATE_MANIFEST = REPO_ROOT / "data" / "private-corpus" / "sources.json"
 
 
 @dataclass(frozen=True)
@@ -14,6 +16,10 @@ class Settings:
     data_dir: Path = REPO_ROOT / ".local" / "compare-data"
     model_path: Path | None = None
     corpus_manifest: Path = REPO_ROOT / "corpus" / "manifests" / "sources.json"
+    # Passages that may not be published. Lives in the git-ignored data/ folder.
+    private_corpus_manifest: Path | None = None
+    # Language model for Ask the coach. Without it, questions are matched by words.
+    meaning_folder: Path | None = None
     max_upload_bytes: int = 100 * 1024 * 1024
     ttl_seconds: int = 3600
     cors_origins: tuple[str, ...] = ("http://localhost:5173", "http://127.0.0.1:5173")
@@ -31,11 +37,16 @@ def settings_from_env() -> Settings:
     env = dict(os.environ)
     defaults = Settings()
     model = env.get("MEDIAPIPE_POSE_MODEL_PATH", "").strip()
+    private = env.get("FORMCHECK_PRIVATE_CORPUS_MANIFEST", "").strip()
     origins = env.get("FORMCHECK_COMPARE_CORS_ORIGINS", "").strip()
     return Settings(
         data_dir=Path(env.get("FORMCHECK_COMPARE_DATA_DIR", str(defaults.data_dir))),
         model_path=Path(model) if model else None,
         corpus_manifest=Path(env.get("FORMCHECK_CORPUS_MANIFEST", str(defaults.corpus_manifest))),
+        private_corpus_manifest=Path(private)
+        if private
+        else (PRIVATE_MANIFEST if PRIVATE_MANIFEST.exists() else None),
+        meaning_folder=MEANING_FOLDER,
         max_upload_bytes=int(env.get("FORMCHECK_COMPARE_MAX_UPLOAD_MB", "100")) * 1024 * 1024,
         ttl_seconds=int(env.get("FORMCHECK_COMPARE_TTL_SECONDS", str(defaults.ttl_seconds))),
         cors_origins=tuple(o.strip() for o in origins.split(",") if o.strip())

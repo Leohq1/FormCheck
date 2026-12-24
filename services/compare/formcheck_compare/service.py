@@ -9,7 +9,7 @@ from pathlib import Path
 from formcheck_compare.diff import ComparisonError, compare_poses
 from formcheck_compare.pose import PoseExtractionError, PoseExtractor
 from formcheck_compare.retrieval import CoachingRetriever
-from formcheck_compare.schemas import ComparisonResponse, Tip
+from formcheck_compare.schemas import Check, ComparisonResponse, PoseData, ShotType, Tip
 from formcheck_compare.store import JsonStore
 from formcheck_compare.tips import TipGenerator
 
@@ -18,6 +18,19 @@ log = logging.getLogger(__name__)
 
 class PipelineUnavailable(Exception):
     pass
+
+
+class ReferenceRejected(Exception):
+    """The footage would make a misleading reference; the message says why."""
+
+
+def unassessed_checks(pose: PoseData, shot_type: ShotType) -> list[Check]:
+    """Checks this footage cannot support, found by comparing it with itself."""
+    try:
+        result = compare_poses(pose, pose, shot_type)
+    except ComparisonError as exc:
+        raise ReferenceRejected(str(exc)) from exc
+    return [check for check in result.checks if check.status == "not_assessed"]
 
 
 class Pipeline:
@@ -64,7 +77,7 @@ class Pipeline:
             reference = self.store.get_pose(record["reference_video_id"])
             if user is None or reference is None:
                 raise ComparisonError("Pose data is no longer available; upload again.")
-            result = compare_poses(user, reference)
+            result = compare_poses(user, reference, record["shot_type"])
             tips: list[Tip] = []
             for difference in result.differences:
                 passages = self.retriever.retrieve(record["shot_type"], difference)
@@ -75,6 +88,7 @@ class Pipeline:
                 key_moments=[item.model_dump() for item in result.key_moments],
                 frame_mapping=[item.model_dump() for item in result.frame_mapping],
                 differences=[item.model_dump() for item in result.differences],
+                checks=[item.model_dump() for item in result.checks],
                 tips=[item.model_dump() for item in tips],
                 error=None,
             )
@@ -87,15 +101,31 @@ class Pipeline:
         self.store.put_comparison(record)
 
     def register_reference(
-        self, video_path: Path, *, label: str, shot_type: str, video_id: str | None = None
+        self,
+        video_path: Path,
+        *,
+        label: str,
+        shot_type: ShotType,
+        video_id: str | None = None,
+        allow_partial: bool = False,
     ) -> str:
-        """Pre-process a reference video once (design doc 5.2) and keep its footage."""
+        """Pre-process a reference video once (design doc 5.2) and keep its footage.
+
+        Nothing is stored unless the clip is usable: a reference with untracked contact
+        would silently switch off the contact checks for every user.
+        """
         extractor = self._require_extractor()
         identifier = video_id or JsonStore.new_id("ref")
+        pose = extractor.extract(video_path, identifier)
+        gaps = unassessed_checks(pose, shot_type)
+        for check in gaps:
+            log.warning("reference %s: %s not assessed. %s", identifier, check.label, check.reason)
+        if any(check.key_moment == "contact_point" for check in gaps) and not allow_partial:
+            names = ", ".join(check.label.lower() for check in gaps)
+            raise ReferenceRejected(f"These checks would be unavailable to every user: {names}.")
         folder = self.store.reference_dir(identifier)
         target = folder / f"video{video_path.suffix.lower()}"
         shutil.copyfile(video_path, target)
-        pose = extractor.extract(target, identifier)
         self.store.put_pose(pose)
         self.store.put_video(
             {

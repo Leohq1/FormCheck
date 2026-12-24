@@ -1,0 +1,5 @@
+# Calf muscles absorb most of the scissor-kick landing load
+
+Niels Jensby Nedergaard, Niels Christian Kaldau, Per Hölmich, Jesper Bencke, "Lower limb landing mechanics of scissor-kick jumps in elite badminton players" (2025), International Journal of Racket Sports Science. https://doi.org/10.30827/ijrss.34541 Licensed CC BY 4.0. Plain-language summary written for this corpus; the wording is adapted and is not a quotation from the authors.
+
+The calf of the non-racket leg does much of the braking after a scissor-kick jump. During the landing after a scissor-kick jump, the calf muscles absorbed about 41% of the total eccentric joint work in the non-racket leg. In 10 elite male players, the triceps surae (calf) muscles carried this share of the work during the landing phase. Changing the jump height or adding game-like footwork before the jump did not produce significant differences in hip, knee or ankle joint angles, moments or power. The test used a force platform and a 10-camera motion capture system in a laboratory, so it describes the landing alone.

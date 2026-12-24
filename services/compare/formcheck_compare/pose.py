@@ -1,6 +1,7 @@
 """Pose Detector component: video file -> landmark sequence (schema 1).
 
-Frames are decoded one at a time, sampled down to about ``TARGET_FPS``, shrunk so
+Frames are decoded one at a time, sampled at up to about ``TARGET_FPS`` (a smash's
+forward swing lasts only about a tenth of a second, so 30 fps is too coarse), shrunk so
 the long edge is at most ``MAX_EDGE`` pixels, and sent to MediaPipe in small
 batches. A long high-resolution phone clip therefore never sits in memory all at
 once. Normalized landmark coordinates are unaffected by the resize.
@@ -19,10 +20,11 @@ from formcheck_compare.schemas import Landmark, PoseData, PoseFrame
 if TYPE_CHECKING:
     from numpy.typing import NDArray
 
-TARGET_FPS = 30.0
+TARGET_FPS = 60.0
+MIN_SAMPLE_GAP_MS = 0.9 * 1000.0 / TARGET_FPS  # tolerate timestamp jitter
 MAX_EDGE = 640
 BATCH_FRAMES = 120
-MAX_FRAMES = 900  # 30 s at the sampled rate
+MAX_SECONDS = 30.0
 
 
 class PoseExtractionError(Exception):
@@ -41,12 +43,12 @@ class MediaPipeExtractor:
         model_path: Path,
         *,
         backend_factory: Callable[[Any], Any] | None = None,
-        max_frames: int = MAX_FRAMES,
+        max_seconds: float = MAX_SECONDS,
     ) -> None:
         from formcheck_pose.mediapipe_estimator import MediaPipePoseEstimator
 
         self._estimator = MediaPipePoseEstimator(model_path, backend_factory=backend_factory)
-        self._max_frames = max_frames
+        self._max_ms = max_seconds * 1000.0
 
     def extract(self, video_path: Path, video_id: str) -> PoseData:
         import cv2
@@ -59,40 +61,45 @@ class MediaPipeExtractor:
         if fps <= 0:
             capture.release()
             raise PoseExtractionError("The video frame rate could not be read.")
-        step = max(1, int(round(fps / TARGET_FPS)))
         frames: list[PoseFrame] = []
         batch_images: list[NDArray[np.uint8]] = []
         batch_sources: list[int] = []
+        batch_stamps: list[int] = []
         size: tuple[int, int] | None = None
 
         def flush() -> None:
             if not batch_images:
                 return
-            stamps = [_timestamp(index, fps) for index in batch_sources]
             try:
-                sequence = self._estimator.infer(video_path, stamps, frames=batch_images)
+                sequence = self._estimator.infer(video_path, batch_stamps, frames=batch_images)
             except PoseEstimationError as exc:
                 raise PoseExtractionError(exc.safe_message) from exc
             for source, frame in zip(batch_sources, sequence.frames, strict=True):
                 frames.append(_convert(source, frame))
             batch_images.clear()
             batch_sources.clear()
+            batch_stamps.clear()
 
         source = 0
+        stamp = -1000.0 / fps
+        last_sampled = float("-inf")
         try:
             while True:
                 ok, bgr = capture.read()
                 if not ok or bgr is None:
                     break
-                if source % step == 0:
+                stamp = _next_stamp(capture.get(cv2.CAP_PROP_POS_MSEC), stamp, fps)
+                if stamp > self._max_ms:
+                    raise PoseExtractionError(
+                        "The clip is too long; trim it to a single swing (under 30 s)."
+                    )
+                if stamp - last_sampled >= MIN_SAMPLE_GAP_MS:
+                    last_sampled = stamp
                     if size is None:
                         size = (int(bgr.shape[1]), int(bgr.shape[0]))
-                    if len(frames) + len(batch_images) >= self._max_frames:
-                        raise PoseExtractionError(
-                            "The clip is too long; trim it to a single swing (under 30 s)."
-                        )
                     batch_images.append(_prepare(bgr))
                     batch_sources.append(source)
+                    batch_stamps.append(int(round(stamp)))
                     if len(batch_images) >= BATCH_FRAMES:
                         flush()
                 source += 1
@@ -111,8 +118,13 @@ class MediaPipeExtractor:
         )
 
 
-def _timestamp(source_index: int, fps: float) -> int:
-    return int(round(source_index * 1000.0 / fps))
+def _next_stamp(reported: float, previous: float, fps: float) -> float:
+    """The frame's real presentation time in ms.
+
+    Phones record variable frame rates, so ``index / fps`` drifts away from the
+    picture. It is only used when the container reports no usable timestamp.
+    """
+    return reported if reported > previous else previous + 1000.0 / fps
 
 
 def _prepare(bgr: Any) -> NDArray[np.uint8]:

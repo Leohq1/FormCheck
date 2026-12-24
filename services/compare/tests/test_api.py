@@ -5,6 +5,7 @@ import pytest
 from fastapi.testclient import TestClient
 from formcheck_compare.api import create_app
 from formcheck_compare.schemas import PoseData
+from formcheck_compare.service import ReferenceRejected
 from formcheck_compare.settings import Settings
 from formcheck_compare.tips import TemplateTipGenerator
 from synthetic import Swing, make_pose
@@ -18,6 +19,7 @@ class FakeExtractor:
     SWINGS = {
         b"good": Swing(),
         b"bent": Swing(contact_elbow=140),
+        b"blurred": Swing(dropout=(33, 44)),  # hitting arm lost around contact
         b"slow": Swing(swing_seconds=1.8, idle_before=40),
     }
 
@@ -103,6 +105,7 @@ def test_full_flow_returns_mapping_differences_and_tips(setup):
     assert result["key_moment"] == "contact_point"
     assert result["frame_mapping"][0].keys() == {"user_frame", "reference_frame"}
     assert [d["fault_id"] for d in result["differences"]] == ["late_elbow_extension"]
+    assert {c["status"] for c in result["checks"]} == {"fault", "ok"}
     assert result["tips"][0]["fault"] == "late elbow extension at contact"
     assert result["tips"][0]["source_citations"]
 
@@ -196,3 +199,17 @@ def test_upload_without_pose_model_is_a_500(tmp_path):
     response = _upload(TestClient(app), b"good")
     assert response.status_code == 500
     assert TestClient(app).get("/api/health").json()["pose_detection"] is False
+
+
+def test_reference_without_a_tracked_contact_is_refused(setup, tmp_path):
+    client = setup[0]
+    pipeline = client.app.state.pipeline
+    footage = tmp_path / "blurred.mov"
+    footage.write_bytes(b"blurred")
+    details = {"label": "Blurred", "shot_type": "smash", "video_id": "ref_blurred"}
+    with pytest.raises(ReferenceRejected, match="elbow extension"):
+        pipeline.register_reference(footage, **details)
+    # Nothing is left behind, including the footage of an identifiable person.
+    assert pipeline.store.get_video("ref_blurred") is None
+    assert not (pipeline.store.root / "references" / "ref_blurred").exists()
+    assert pipeline.register_reference(footage, **details, allow_partial=True) == "ref_blurred"

@@ -8,7 +8,9 @@ Endpoints (polling design):
 * ``GET  /api/comparison/{id}``          comparison status/result
 * ``GET  /api/reference-videos``         list pre-processed references
 
-One addition: ``GET /api/reference-videos/{video_id}/video`` streams the
+Three additions. ``POST /api/practice-session`` builds a practice session from a typed
+request (see ``sessions.py``). ``POST /api/ask`` answers a typed question directly and lists its
+sources (see ``ask.py``); the question is not logged. ``GET /api/reference-videos/{video_id}/video`` streams the
 reference footage, because the doc's API has no other way to deliver it to the
 side-by-side player.
 
@@ -24,18 +26,26 @@ from fastapi import BackgroundTasks, FastAPI, File, Form, HTTPException, UploadF
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 
+from formcheck_compare.answers import AnswerWriter, answer_writer_from_env
+from formcheck_compare.ask import MAX_QUESTION_CHARS, CoachSearch
+from formcheck_compare.meaning import meaning_model
 from formcheck_compare.pose import MediaPipeExtractor, PoseExtractor
 from formcheck_compare.retrieval import CoachingRetriever
 from formcheck_compare.schemas import (
+    AskRequest,
+    AskResponse,
     CompareRequest,
     CompareResponse,
     ComparisonResponse,
     PoseResponse,
+    PracticeRequest,
+    PracticeResponse,
     ReferenceList,
     ReferenceVideo,
     UploadResponse,
 )
 from formcheck_compare.service import Pipeline
+from formcheck_compare.sessions import SessionBuilder, SessionPicker, session_picker_from_env
 from formcheck_compare.settings import Settings, settings_from_env
 from formcheck_compare.store import JsonStore
 from formcheck_compare.tips import TipGenerator, tip_generator_from_env
@@ -48,16 +58,31 @@ def create_app(
     *,
     extractor: PoseExtractor | None = None,
     tips: TipGenerator | None = None,
+    answers: AnswerWriter | None = None,
+    picker: SessionPicker | None = None,
 ) -> FastAPI:
-    settings = settings or settings_from_env()
+    if settings is None:
+        settings = settings_from_env()
+        answers = answers or answer_writer_from_env(settings.environ)
+        picker = picker or session_picker_from_env(settings.environ)
     store = JsonStore(settings.data_dir, ttl_seconds=settings.ttl_seconds)
     if extractor is None and settings.model_path is not None:
         extractor = MediaPipeExtractor(settings.model_path)
     pipeline = Pipeline(
         store=store,
         extractor=extractor,
-        retriever=CoachingRetriever(settings.corpus_manifest),
+        retriever=CoachingRetriever(
+            settings.corpus_manifest, settings.private_corpus_manifest
+        ),
         tips=tips or tip_generator_from_env(settings.environ),
+    )
+
+    meaning = meaning_model(settings.meaning_folder) if settings.meaning_folder else None
+    coach = CoachSearch(
+        settings.corpus_manifest, settings.private_corpus_manifest, answers, meaning
+    )
+    sessions = SessionBuilder(
+        coach, (settings.corpus_manifest, settings.private_corpus_manifest), picker, meaning
     )
 
     app = FastAPI(title="Badminton Movement Assistant", version="0.1.0")
@@ -185,6 +210,26 @@ def create_app(
             raise HTTPException(404, "Unknown reference video.")
         media = "video/quicktime" if path.suffix == ".mov" else "video/mp4"
         return FileResponse(path, media_type=media)
+
+    @app.post("/api/ask", response_model=AskResponse)
+    def ask(body: AskRequest) -> AskResponse:
+        question = body.question.strip()
+        if not question:
+            raise HTTPException(400, "Type a question first.")
+        if len(question) > MAX_QUESTION_CHARS:
+            raise HTTPException(400, f"Keep the question under {MAX_QUESTION_CHARS} characters.")
+        answer = coach.ask(question)
+        # A copy, because the coach keeps its own answers for repeat questions.
+        return answer.model_copy(update={"session": sessions.suggest(question, answer)})
+
+    @app.post("/api/practice-session", response_model=PracticeResponse)
+    def practice_session(body: PracticeRequest) -> PracticeResponse:
+        text = body.request.strip()
+        if not text:
+            raise HTTPException(400, "Type what you want to practise first.")
+        if len(text) > MAX_QUESTION_CHARS:
+            raise HTTPException(400, f"Keep the request under {MAX_QUESTION_CHARS} characters.")
+        return sessions.build(body.model_copy(update={"request": text}))
 
     @app.get("/api/health")
     def health() -> dict[str, object]:

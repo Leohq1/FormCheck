@@ -12,10 +12,12 @@ describe('objectFitCover', () => {
 
   it('keeps real frame spacing when a replay jumps backward', () => {
     const clock = createPoseClock()
-    expect(nextVideoTimestamp(40, clock)).toBe(40)
-    expect(nextVideoTimestamp(80, clock)).toBe(80)
-    expect(nextVideoTimestamp(10, clock)).toBe(1010)
-    expect(nextVideoTimestamp(26, clock)).toBe(1026)
+    const before = [1960, 2000].map((media) => nextVideoTimestamp(media, clock))
+    const after = [10, 26, 59].map((media) => nextVideoTimestamp(media, clock))
+    expect(before).toEqual([1960, 2000])
+    expect(after[0]).toBeGreaterThan(before[1])
+    expect(after[1] - after[0]).toBe(16)
+    expect(after[2] - after[1]).toBe(33)
   })
 
   it('crops the top and bottom when the video is taller than the box', () => {

@@ -1,7 +1,11 @@
+import hashlib
 from pathlib import Path
 
+import pytest
+from pydantic import ValidationError
+
 from formcheck_rag.corpus import load_index, metadata_sql
-from formcheck_rag.manifest import load_manifest
+from formcheck_rag.manifest import SourceManifest, load_manifest
 from formcheck_rag.retrieval import RetrievalQuery
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -20,20 +24,21 @@ def _arm_query() -> RetrievalQuery:
     )
 
 
-def test_approved_sources_are_cc_by_sa_and_present():
+def test_approved_sources_are_openly_licensed_and_present():
     sources = load_manifest(MANIFEST)
     assert sources
     for source in sources:
-        assert source.license == "CC BY-SA 4.0"
+        assert source.license in {"CC BY-SA 4.0", "CC BY 4.0"}
         assert source.review_status == "approved"
         assert source.source_version == "en-1"
-        assert source.audience == "school physical education"
-        assert source.skill_level == "beginner"
         assert source.body_region_tags
-        assert source.page_locator.startswith("p")
+        assert source.page_locator.startswith(("p", "section"))
         assert source.text_file
         text = (MANIFEST.parent / source.text_file).read_text(encoding="utf-8")
-        assert "CC BY-SA 4.0" in text
+        assert f"Licensed {source.license}." in text
+        # Hashes cover the CRLF form of the file, whatever the checkout's line endings.
+        stored = text.replace("\n", "\r\n").encode("utf-8")
+        assert hashlib.sha256(stored).hexdigest() == source.content_hash
         assert "http" in text
 
 
@@ -71,3 +76,12 @@ def test_low_arm_extension_retrieves_extended_arm_clear_and_not_smash():
     assert all(hit.audience == "school physical education" for hit in hits)
     assert all(hit.skill_level == "beginner" for hit in hits)
     assert all("high serve" not in hit.text.lower() for hit in hits)
+
+
+def test_training_tags_are_optional_and_limited_to_known_kinds():
+    record = load_manifest(MANIFEST)[0].model_dump()
+    assert record["training_tags"] == []
+    tagged = SourceManifest.model_validate({**record, "training_tags": ["drill", "fitness"]})
+    assert tagged.training_tags == ["drill", "fitness"]
+    with pytest.raises(ValidationError):
+        SourceManifest.model_validate({**record, "training_tags": ["drills"]})

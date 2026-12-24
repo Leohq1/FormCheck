@@ -1,10 +1,13 @@
 # Badminton Movement Assistant comparison service (services/compare).
-# Pose detection also needs the root project's "analysis" group
-# (mediapipe, opencv-python-headless) and a Pose Landmarker model file.
+# Pose detection also needs a Pose Landmarker model file (see .local/README.md).
+# mediapipe brings OpenCV (cv2) with it.
+mediapipe>=1.1.1,<2
 fastapi==0.115.6
 uvicorn[standard]==0.34.0
 python-multipart==0.0.20
 numpy>=2,<3
+# Runs the optional language model for Ask the coach.
+onnxruntime>=1.20,<2
 pydantic>=2.10,<3
 # Tests
 pytest>=8

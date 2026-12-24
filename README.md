@@ -2,6 +2,8 @@
 
 FormCheck is a web application for asynchronous badminton movement analysis. The MVP accepts one short clip of a clear, smash, or drop, extracts pose information with MediaPipe, applies rule-based technique checks, and produces coaching feedback grounded in curated sources.
 
+The main flow is `/compare`: upload one smash, compare it with a pre-processed reference swing, and get tips quoted from the coaching corpus. It runs on `services/compare` alone; see [its README](services/compare/README.md) for setup. The architecture below describes the earlier `/upload` prototype, which is still available.
+
 ## Architecture
 
 The project is a modular monolith: one repository with clear internal module boundaries and multiple runtime processes.
@@ -21,7 +23,7 @@ Browser <- API <- PostgreSQL
 apps/web/                 React and TypeScript web client
 services/api/             FastAPI endpoints and orchestration
 services/worker/          Background analysis worker
-services/compare/         Design-doc pose comparison service (DTW vs reference swing)
+services/compare/         Main flow (/compare): pose comparison with a reference swing
 packages/contracts/       Shared JSON schemas and examples
 packages/video/           Video inspection and normalization
 packages/pose/            PoseEstimator interface and MediaPipe adapter

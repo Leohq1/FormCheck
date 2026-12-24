@@ -35,11 +35,16 @@ class Passage:
 
 
 class CoachingRetriever:
-    def __init__(self, manifest_path: Path) -> None:
+    def __init__(self, manifest_path: Path, private_manifest: Path | None = None) -> None:
         self._index: InMemoryIndex = load_index(manifest_path)
         self._sources: dict[str, SourceManifest] = {
             source.source_id: source for source in load_manifest(manifest_path)
         }
+        if private_manifest is not None:
+            load_index(private_manifest, into=self._index)
+            self._sources |= {
+                source.source_id: source for source in load_manifest(private_manifest)
+            }
 
     def retrieve(self, shot_type: str, difference: Difference) -> list[Passage]:
         stroke = STROKE_TAGS.get(shot_type, shot_type)

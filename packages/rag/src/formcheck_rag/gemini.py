@@ -94,8 +94,10 @@ class GeminiFeedbackGenerator:
 class UrllibGeminiTransport:
     """POST generateContent. The API key stays in the request header."""
 
-    def __init__(self, api_key: str) -> None:
+    def __init__(self, api_key: str, thinking_level: str | None = None) -> None:
         self._api_key = api_key
+        # How long the model thinks first. None keeps the model's own default.
+        self._thinking_level = thinking_level
 
     def complete(self, *, model: str, prompt: str, timeout_seconds: float) -> dict[str, object]:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
@@ -103,6 +105,8 @@ class UrllibGeminiTransport:
             "contents": [{"role": "user", "parts": [{"text": prompt}]}],
             "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"},
         }
+        if self._thinking_level:
+            body["generationConfig"]["thinkingConfig"] = {"thinkingLevel": self._thinking_level}
         request = urllib.request.Request(
             url,
             data=json.dumps(body).encode("utf-8"),

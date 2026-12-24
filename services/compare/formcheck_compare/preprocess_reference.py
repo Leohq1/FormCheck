@@ -17,9 +17,9 @@ import argparse
 import sys
 from pathlib import Path
 
-from formcheck_compare.pose import MediaPipeExtractor
+from formcheck_compare.pose import MediaPipeExtractor, PoseExtractionError
 from formcheck_compare.retrieval import CoachingRetriever
-from formcheck_compare.service import Pipeline
+from formcheck_compare.service import Pipeline, ReferenceRejected, unassessed_checks
 from formcheck_compare.settings import settings_from_env
 from formcheck_compare.store import JsonStore
 from formcheck_compare.tips import TemplateTipGenerator
@@ -36,6 +36,11 @@ def main(argv: list[str] | None = None) -> int:
         action="store_true",
         help="The person in the video gave informed consent for this use.",
     )
+    parser.add_argument(
+        "--allow-partial",
+        action="store_true",
+        help="Accept footage whose contact could not be fully tracked.",
+    )
     args = parser.parse_args(argv)
     if not args.consent_confirmed:
         print("Refusing: confirm consent with --consent-confirmed.", file=sys.stderr)
@@ -50,10 +55,27 @@ def main(argv: list[str] | None = None) -> int:
         retriever=CoachingRetriever(settings.corpus_manifest),
         tips=TemplateTipGenerator(),
     )
-    video_id = pipeline.register_reference(
-        args.video, label=args.label, shot_type=args.shot_type, video_id=args.video_id
-    )
+    try:
+        video_id = pipeline.register_reference(
+            args.video,
+            label=args.label,
+            shot_type=args.shot_type,
+            video_id=args.video_id,
+            allow_partial=args.allow_partial,
+        )
+    except (ReferenceRejected, PoseExtractionError) as exc:
+        print(f"Not registered: {exc}", file=sys.stderr)
+        if isinstance(exc, ReferenceRejected):
+            print(
+                "Use a sharper or better-lit clip, or --allow-partial to accept missing "
+                "contact checks.",
+                file=sys.stderr,
+            )
+        return 1
     pose = pipeline.store.get_pose(video_id)
+    gaps = unassessed_checks(pose, args.shot_type) if pose else []
+    for check in gaps:
+        print(f"Warning: {check.label} will not be assessed. {check.reason}", file=sys.stderr)
     frames = pose.frame_count if pose else 0
     print(f"Registered reference {video_id} ({frames} frames) in {settings.data_dir}")
     return 0

@@ -14,6 +14,7 @@ from pydantic import BaseModel, ConfigDict, Field
 
 ShotType = Literal["smash", "clear"]
 JobStatus = Literal["processing", "done", "failed"]
+CheckStatus = Literal["ok", "fault", "not_assessed"]
 
 
 class Landmark(BaseModel):
@@ -87,6 +88,16 @@ class Difference(BaseModel):
     severity: float = Field(ge=0.0)
 
 
+class Check(BaseModel):
+    """Outcome of one technique check, so "not judged" is never mistaken for "fine"."""
+
+    fault_id: str
+    label: str
+    key_moment: str
+    status: CheckStatus
+    reason: str | None = None
+
+
 class DiffOutput(BaseModel):
     """Schema 3: pose difference / semantic description."""
 
@@ -146,6 +157,7 @@ class ComparisonResponse(BaseModel):
     key_moments: list[KeyMoment] = Field(default_factory=list)
     frame_mapping: list[FrameMatch] = Field(default_factory=list)
     differences: list[Difference] = Field(default_factory=list)
+    checks: list[Check] = Field(default_factory=list)
     tips: list[Tip] = Field(default_factory=list)
     error: str | None = None
 
@@ -160,3 +172,80 @@ class ReferenceVideo(BaseModel):
 
 class ReferenceList(BaseModel):
     references: list[ReferenceVideo]
+
+
+class AskRequest(BaseModel):
+    question: str
+
+
+class SessionSource(BaseModel):
+    title: str
+    source: str
+    license: str
+    url: str | None = None
+
+
+class SessionPart(BaseModel):
+    kind: Literal["warmup", "drill", "game", "cooldown"]
+    name: str
+    minutes: int
+    steps: list[str]
+    watch: str | None = None
+    players: int = 1  # fewest people it needs
+    kit: list[str] = Field(default_factory=list)
+    sources: list[SessionSource] = Field(default_factory=list)
+
+
+SessionPlayers = Literal["alone", "partner", "group"]
+SessionLevel = Literal["beginner", "intermediate", "experienced"]
+
+
+class PracticeSession(BaseModel):
+    title: str
+    summary: str
+    minutes: int
+    players: SessionPlayers
+    level: SessionLevel | None = None
+    note: str | None = None  # set when few drills fit the request
+    picked_by: Literal["ai", "rules"]
+    parts: list[SessionPart]
+
+
+class PracticeRequest(BaseModel):
+    """Options left out are read from the text, then fall back to 60 minutes with a partner."""
+
+    request: str
+    minutes: Literal[30, 60, 90] | None = None
+    players: SessionPlayers | None = None
+    level: SessionLevel | None = None
+
+
+class PracticeResponse(BaseModel):
+    kind: Literal["session", "injury", "none"]
+    message: str | None = None
+    urgent: str | None = None
+    session: PracticeSession | None = None
+
+
+class AskPassage(BaseModel):
+    source_id: str
+    title: str
+    text: str
+    source: str
+    evidence_type: str | None = None
+    license: str
+    url: str | None = None
+
+
+class AskResponse(BaseModel):
+    kind: Literal["answer", "injury", "no_answer"]
+    answer: str | None = None
+    steps: list[str] = Field(default_factory=list)
+    written_by: Literal["prepared", "ai"] | None = None
+    message: str | None = None
+    urgent: str | None = None
+    note: str | None = None  # set when the sources disagree
+    passages: list[AskPassage] = Field(default_factory=list)
+    suggestion: str | None = None
+    related: list[str] = Field(default_factory=list)  # other prepared questions that came close
+    session: PracticeSession | None = None  # a practice session on the same subject

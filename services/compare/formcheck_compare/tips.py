@@ -31,11 +31,11 @@ MOMENT_LABELS = {
 # Words that tie a fault to the sentences that talk about it.
 FAULT_KEYWORDS: dict[str, tuple[str, ...]] = {
     "late_elbow_extension": ("elbow", "extend", "extends", "extension", "stretched", "arm"),
-    "low_contact_point": ("highest", "high", "point", "front", "head", "stretched", "contact"),
-    "arm_not_raised_at_contact": ("arm", "stretched", "highest", "extends", "front", "head"),
-    "low_elbow_in_preparation": ("elbow", "raising", "raise", "height", "head", "high"),
-    "limited_trunk_rotation": ("rotation", "rotate", "rotating", "turn", "sideways", "hip"),
-    "limited_leg_loading": ("knee", "knees", "leg", "legs", "jump", "bent", "bend"),
+    "low_contact_point": ("highest",),
+    "arm_not_raised_at_contact": ("above", "stretched", "highest"),
+    "low_elbow_in_preparation": ("elbow", "raising", "leading", "upward", "height"),
+    "limited_trunk_rotation": ("rotation", "rotate", "rotating", "turn", "turned", "hip", "hips"),
+    "limited_leg_loading": ("knee", "knees"),
     "abbreviated_follow_through": ("follow", "through", "swing", "down", "across"),
 }
 
@@ -49,9 +49,11 @@ def measurement_sentence(difference: Difference) -> str:
     moment = MOMENT_LABELS.get(difference.key_moment, difference.key_moment)
     user, ref, delta = difference.user_value, difference.reference_value, abs(difference.delta)
     if rule.unit == "deg":
+        # Subtract the rounded values so the sentence adds up as written.
+        user, ref = round(user), round(ref)
         return (
-            f"{moment.capitalize()}, your {_joint(difference)} measured {user:.0f}° "
-            f"versus {ref:.0f}° for the reference ({delta:.0f}° difference)."
+            f"{moment.capitalize()}, your {_joint(difference)} measured {user}° "
+            f"versus {ref}° for the reference ({abs(user - ref)}° difference)."
         )
     return (
         f"{moment.capitalize()}, your {_joint(difference)} measured {user:.2f} "

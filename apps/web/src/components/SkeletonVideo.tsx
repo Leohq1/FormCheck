@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import type { PoseLandmarker } from '@mediapipe/tasks-vision'
 import { POSE_CONNECTIONS, createPoseClock, nextVideoTimestamp, objectFitCover } from '@/lib/poseGeometry'
 import type { PosePoint } from '@/lib/poseTracker'
 
@@ -42,12 +43,8 @@ export function SkeletonVideo({ src, label }: SkeletonVideoProps) {
     const clock = createPoseClock()
     let landmarks: PosePoint[] | null = null
     let usingVideoFrames = false
-    type Landmarker = {
-      detectForVideo: (frame: CanvasImageSource, timestamp: number) => { landmarks: PosePoint[][] }
-      close: () => void
-    }
-    let landmarker: Landmarker | null = null
-    let sparePromise: Promise<Landmarker> | null = null
+    let landmarker: PoseLandmarker | null = null
+    let sparePromise: Promise<PoseLandmarker> | null = null
     let replaying = false
     const loadLandmarker = () =>
       import('@/lib/poseTracker').then((module) => module.createPoseLandmarker())

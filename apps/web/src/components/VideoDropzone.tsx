@@ -7,6 +7,7 @@ interface VideoDropzoneProps {
   file: File | null
   onFileChange: (file: File | null) => void
   disabled?: boolean
+  prompt?: string
 }
 
 function formatBytes(size: number) {
@@ -18,6 +19,7 @@ export function VideoDropzone({
   file,
   onFileChange,
   disabled = false,
+  prompt = 'Drop your rally clip here',
 }: VideoDropzoneProps) {
   const inputId = useId()
   const [dragging, setDragging] = useState(false)
@@ -68,7 +70,7 @@ export function VideoDropzone({
           />
         </span>
         <span className="relative z-[1] max-w-md text-balance font-[family-name:var(--font-display)] text-2xl font-semibold leading-tight text-[var(--color-ink)]">
-          {file ? file.name : 'Drop your rally clip here'}
+          {file ? file.name : prompt}
         </span>
         <span className="relative z-[1] mt-2 max-w-sm text-sm leading-relaxed text-[var(--color-muted)]">
           {file

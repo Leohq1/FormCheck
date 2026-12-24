@@ -1,0 +1,5 @@
+# Why one elite player's smashes vary in speed
+
+Yuvaraj Ramasamy, Yeap Ming Wei, Harley Towler, Mark King, "Intra-Individual Variation in the Jump Smash for Elite Malaysian Male Badminton Players" (2025), Applied Sciences (MDPI). https://doi.org/10.3390/app15020844 Licensed CC BY 4.0. Plain-language summary written for this corpus; the wording is adapted and is not a quotation from the authors.
+
+Work on timing and clean impact once the smash technique is sound. When the same elite player hit fast and slow smashes, the fastest smashes differed from the slowest ones mainly in racket, impact and timing variables, not in body technique. In 19 elite male Malaysian players, the three fastest and three slowest jump smashes of each player were compared. Only the shoulder elevation angle differed between the groups during the forward swing, and it was lower in the faster smashes. Shoulder internal rotation at contact and trunk counter-rotation across the swing did not differ. The comparison covers elite men only, so working on timing first is a reasonable reading of the result, not something the study tested in club players.

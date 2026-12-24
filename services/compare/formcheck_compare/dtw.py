@@ -66,6 +66,33 @@ def dtw_path(
     return path, float(acc[n, m] / len(path))
 
 
+def anchored_path(
+    user: FloatArray, reference: FloatArray, anchors: list[tuple[int, int]]
+) -> tuple[list[tuple[int, int]], float]:
+    """DTW that is forced through known matching positions, e.g. contact to contact.
+
+    Plain DTW matches frames by posture, so a user with a low contact would be paired
+    with a reference frame from before its own contact. Aligning each stretch between
+    anchors separately keeps the named moments matched whatever the user's form.
+    """
+    last = (len(user) - 1, len(reference) - 1)
+    stops = [(0, 0)]
+    for anchor in [*anchors, last]:
+        previous = stops[-1]
+        if anchor != previous and anchor[0] >= previous[0] and anchor[1] >= previous[1]:
+            stops.append(anchor)
+    if len(stops) == 1:
+        return dtw_path(user, reference)
+    path: list[tuple[int, int]] = []
+    total = 0.0
+    for (i0, j0), (i1, j1) in zip(stops, stops[1:], strict=False):
+        part, cost = dtw_path(user[i0 : i1 + 1], reference[j0 : j1 + 1])
+        total += cost * len(part)
+        shifted = [(i0 + i, j0 + j) for i, j in part]
+        path.extend(shifted[1:] if path else shifted)  # the boundary is shared
+    return path, total / len(path)
+
+
 def mapped_reference(path: list[tuple[int, int]], user_position: int) -> int:
     """Reference position matched to a user position (median of its matches)."""
     matches = [j for i, j in path if i == user_position]

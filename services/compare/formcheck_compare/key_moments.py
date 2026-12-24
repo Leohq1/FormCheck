@@ -24,6 +24,12 @@ from formcheck_compare.features import SwingFeatures, smooth
 PREPARATION_SECONDS = 1.0
 FOLLOW_SECONDS = 0.5
 LEAD_IN_SECONDS = 0.2
+# A clip counts as an overhead swing only if the racket wrist gets above the shoulders,
+# having risen at least MIN_WRIST_RISE and then dropped at least MIN_WRIST_DROP (torso
+# lengths). Kept loose so poor technique still passes.
+MIN_WRIST_RISE = 0.5
+MIN_WRIST_DROP = 0.3
+SWING_SECONDS = 2.0  # searched each side of the highest point; generous for slow swings
 
 KEY_MOMENT_NAMES = ("racket_up", "contact_point", "follow_through")
 
@@ -43,6 +49,25 @@ class SwingMoments:
 
     def position(self, name: str) -> int:
         return int(getattr(self, name))
+
+
+def has_overhead_swing(features: SwingFeatures) -> bool:
+    """The wrist must go up *and* come back down around its highest point.
+
+    Total travel is not enough: MediaPipe takes a few frames to settle at the start of a
+    clip, and that wobble alone can look like half a torso length of movement.
+    """
+    height = smooth(features.values["wrist_height"], 3)
+    peak = int(np.argmax(height))
+    reach = int(round(SWING_SECONDS * features.fps))
+    before = height[max(0, peak - reach) : peak + 1]
+    after = height[peak : peak + 1 + reach]
+    top = height[peak]
+    return bool(
+        top > 0.0
+        and top - before.min() >= MIN_WRIST_RISE
+        and top - after.min() >= MIN_WRIST_DROP
+    )
 
 
 def detect_moments(features: SwingFeatures) -> SwingMoments:

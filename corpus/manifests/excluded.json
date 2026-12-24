@@ -129,5 +129,162 @@
     "audience": "unspecified",
     "skill_level": "unspecified",
     "page_locator": "not-stored"
+  },
+  {
+    "source_id": "zhang-2016-x-factor",
+    "title": "The Influence of X-Factor (Trunk Rotation) and Experience on the Quality of the Badminton Forehand Smash",
+    "author": "Zhang et al.",
+    "publisher": "Journal of Human Kinetics",
+    "publication_date": "2016",
+    "license": "not-granted",
+    "allowed_use": "Bibliographic record only. The article page shows a copyright notice and no reuse license, so its text is not stored or indexed.",
+    "stroke_tags": [
+      "overhead_smash"
+    ],
+    "fault_tags": [
+      "preparation"
+    ],
+    "phase_tags": [],
+    "review_status": "rejected",
+    "reviewer": "claude-draft",
+    "review_date": "2026-12-22",
+    "content_hash": "not-stored",
+    "text_file": null,
+    "source_version": "excluded-1",
+    "body_region_tags": [],
+    "audience": "unspecified",
+    "skill_level": "unspecified",
+    "page_locator": "not-stored"
+  },
+  {
+    "source_id": "cui-2022-overhead-take-off",
+    "title": "Biomechanical Analysis on Skilled Badminton Players during Take-Off Phase in Forehand Overhead Strokes: A Pilot Study",
+    "author": "Xinze Cui, Wing Kai Lam, Qiang Gao, Xin Wang, Tianyu Zhao",
+    "publisher": "MDPI, Biology",
+    "publication_date": "2022",
+    "license": "CC BY 4.0",
+    "allowed_use": "Bibliographic record only. Openly licensed, but its knee-bend statement is second-hand and about vertical jumps in general, so it does not support a smash knee-bend cue.",
+    "stroke_tags": [
+      "overhead_smash"
+    ],
+    "fault_tags": [
+      "preparation"
+    ],
+    "phase_tags": [],
+    "review_status": "rejected",
+    "reviewer": "claude-draft",
+    "review_date": "2026-12-22",
+    "content_hash": "not-stored",
+    "text_file": null,
+    "source_version": "excluded-1",
+    "body_region_tags": [],
+    "audience": "unspecified",
+    "skill_level": "unspecified",
+    "page_locator": "not-stored"
+  },
+  {
+    "source_id": "uga-open-badminton",
+    "title": "Badminton open course: drive, smash, and drop shot",
+    "author": "University of Georgia",
+    "publisher": "University of Georgia",
+    "publication_date": "unknown",
+    "license": "not-verified",
+    "allowed_use": "Bibliographic record only. The site refused access, so neither the license nor the text could be checked.",
+    "stroke_tags": [
+      "overhead_smash"
+    ],
+    "fault_tags": [
+      "preparation"
+    ],
+    "phase_tags": [],
+    "review_status": "rejected",
+    "reviewer": "claude-draft",
+    "review_date": "2026-12-22",
+    "content_hash": "not-stored",
+    "text_file": null,
+    "source_version": "excluded-1",
+    "body_region_tags": [],
+    "audience": "unspecified",
+    "skill_level": "unspecified",
+    "page_locator": "not-stored"
+  },
+  {
+    "source_id": "leipzig-oer-badminton",
+    "title": "Handreichung Badminton",
+    "author": "Universit\u00e4t Leipzig",
+    "publisher": "Universit\u00e4t Leipzig",
+    "publication_date": "2023",
+    "license": "not-verified",
+    "allowed_use": "Bibliographic record only. Search results describe it as CC BY-SA 4.0, but the file could not be downloaded to confirm the license or content.",
+    "stroke_tags": [
+      "overhead_smash"
+    ],
+    "fault_tags": [
+      "preparation"
+    ],
+    "phase_tags": [],
+    "review_status": "rejected",
+    "reviewer": "claude-draft",
+    "review_date": "2026-12-22",
+    "content_hash": "not-stored",
+    "text_file": null,
+    "source_version": "excluded-1",
+    "body_region_tags": [],
+    "audience": "unspecified",
+    "skill_level": "unspecified",
+    "page_locator": "not-stored"
+  },
+  {
+    "source_id": "sportunterricht-ueberkopf",
+    "title": "Badminton: \u00dcberkopfschl\u00e4ge, Bewegungsanalyse",
+    "author": "sportunterricht.de",
+    "publisher": "sportunterricht.de",
+    "publication_date": "unknown",
+    "license": "not-granted",
+    "allowed_use": "Bibliographic record only. No reuse license was found on the page.",
+    "stroke_tags": [
+      "overhead_smash",
+      "overhead_clear"
+    ],
+    "fault_tags": [
+      "contact_reach"
+    ],
+    "phase_tags": [],
+    "review_status": "rejected",
+    "reviewer": "claude-draft",
+    "review_date": "2026-12-22",
+    "content_hash": "not-stored",
+    "text_file": null,
+    "source_version": "excluded-1",
+    "body_region_tags": [],
+    "audience": "unspecified",
+    "skill_level": "unspecified",
+    "page_locator": "not-stored"
+  },
+  {
+    "source_id": "baspo-mobilesport-smash",
+    "title": "Hilfsmittel Lektion Smash",
+    "author": "Bundesamt f\u00fcr Sport BASPO",
+    "publisher": "mobilesport.ch",
+    "publication_date": "2013",
+    "license": "not-granted",
+    "allowed_use": "Bibliographic record only. No reuse license was found in the document.",
+    "stroke_tags": [
+      "overhead_smash"
+    ],
+    "fault_tags": [
+      "contact_reach"
+    ],
+    "phase_tags": [],
+    "review_status": "rejected",
+    "reviewer": "claude-draft",
+    "review_date": "2026-12-22",
+    "content_hash": "not-stored",
+    "text_file": null,
+    "source_version": "excluded-1",
+    "body_region_tags": [],
+    "audience": "unspecified",
+    "skill_level": "unspecified",
+    "page_locator": "not-stored"
   }
 ]

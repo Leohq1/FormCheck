@@ -14,8 +14,8 @@ The service runs alongside the existing FormCheck stack (`services/api`, `servic
 
 | Component | Module | Notes |
 |---|---|---|
-| Pose Detector | `pose.py` | MediaPipe Pose Landmarker via `packages/pose`. Runs on every frame. |
-| Aligner | `dtw.py` | NumPy DTW with a Sakoe-Chiba band. Runs on standardized, mirror- and scale-invariant joint-angle features. |
+| Pose Detector | `pose.py` | MediaPipe Pose Landmarker via `packages/pose`. Samples up to 60 fps, using each frame's real timestamp. |
+| Aligner | `dtw.py` | NumPy DTW with a Sakoe-Chiba band, anchored at the key moments found in both swings. Runs on standardized, mirror- and scale-invariant joint-angle features. |
 | Diff Engine | `features.py`, `key_moments.py`, `diff.py` | Compares joint angles at DTW-matched key moments, then maps differences to coaching concepts. |
 | RAG Retriever | `retrieval.py` | Searches the curated `corpus/` with the `formcheck_rag` index. |
 | Tip Generator | `tips.py` | Uses a deterministic template by default, or Gemini when `GEMINI_API_KEY` and `GEMINI_MODEL` are set. |
@@ -29,7 +29,7 @@ The service runs alongside the existing FormCheck stack (`services/api`, `servic
   - **Racket-up:** the most flexed elbow in the second before contact.
   - **Follow-through:** the lowest wrist position in the half-second after contact.
 
-  DTW runs only on the window from racket-up to follow-through, so idle footage at the start or end of a clip does not distort the alignment.
+  DTW runs only on the window from racket-up to follow-through, so idle footage at the start or end of a clip does not distort the alignment. Within that window it is forced through every moment tracked in both videos. Without that, a user with a low contact is matched to a reference frame from before its own contact, which hides the fault.
 - **Rendering approach.** The overlay is an HTML canvas drawn over the video, using the landmarks returned by the backend.
 - **Backend framework.** FastAPI.
 - **Vector store.** No external vector store is used. The repo's in-memory `formcheck_rag` index is enough for a corpus this small.
@@ -39,6 +39,8 @@ The service runs alongside the existing FormCheck stack (`services/api`, `servic
 
 Each fault fires when the difference from the reference passes a threshold. The thresholds are starting values for the human validation described in design doc 6.1. At most three faults are reported, ordered by severity.
 
+Every check returns `ok`, `fault` or `not_assessed` in `checks`, so the page never presents "could not see it" as "it was fine".
+
 | Fault | Moment | Fires when |
 |---|---|---|
 | late elbow extension at contact | contact | elbow ≥15° less extended than the reference |
@@ -47,13 +49,41 @@ Each fault fires when the difference from the reference passes a threshold. The 
 | elbow held too low in the racket-up position | racket-up | arm elevation ≥20° lower |
 | limited trunk rotation from racket-up to contact | contact | shoulder-width change ≥0.25 smaller |
 | limited knee bend while loading | racket-up | knee ≥15° straighter |
-| racket arm stops short after contact | follow-through | wrist drop ≥0.5 torso lengths smaller |
+| racket arm stops short after contact (clear only) | follow-through | wrist drop ≥0.5 torso lengths smaller |
+
+The follow-through rule is off for smashes because the smash source describes a short follow-through.
 
 ### Grounding
 
 A tip quotes a sentence from a retrieved passage only when that sentence mentions the fault. Otherwise the tip gives the measurement alone and is marked `grounded: false`, with no citation.
 
-The corpus has only one smash passage. The smash source says smash preparation "matches the other overhead shots", so preparation faults on a smash may cite the overhead-clear preparation passage. Those citations are labelled as shared preparation material. No passage in the corpus covers knee bend or the smash follow-through, so those faults are reported as measurements only.
+Every smash check except knee bend now has a smash source: two KNSU teaching guides (CC BY-SA 4.0) for contact and preparation, and two CC BY 4.0 motion-capture studies for trunk rotation. Eleven more CC BY 4.0 passages cover arm timing, jump height, landing, shoulder pain and pose-measurement limits; none of them carries a fault tag that the compare page looks up, so they do not appear in tips yet. No openly licensed source was found for knee bend, for the smash or the clear, so with the open corpus alone that fault is reported as a measurement only.
+
+**Private passages.** If `data/private-corpus/sources.json` exists, the service searches it together with the open corpus. That folder is git-ignored and holds approved passages from sources that are not openly licensed, for private use. With it, all 13 smash and clear checks get a quoted tip, including knee bend. Set `FORMCHECK_PRIVATE_CORPUS_MANIFEST` to use another path. Without the folder, the service uses only the open corpus. No coach has checked the private passages. If a Gemini key is configured, retrieved private passages are sent to Gemini like any others.
+
+**Ask the coach.** `POST /api/ask` with `{"question": "..."}` (300 characters at most) returns a direct answer, practical steps and the source passages behind them. Questions are not logged. AI answers are kept in memory until the service stops, under a hash of the question, so a repeat is instant. The route depends on the question:
+
+- **Pain and injury questions** get only NHS passages for the named joint and advice on when to get help. They are recognised by a word list, so unusual phrasing can be missed.
+- **Rules and kit questions** (scoring, strings, rackets, shoes) are declined unless the private library covers them. Brands, prices and results are always declined.
+- **Everything else** is written by Gemini when a key is set. It gets the 12 closest passages, plus the two closest prepared answers as notes, and answers the exact question. A reply is thrown away if it cites no passage or contains a number its passages and notes do not.
+- **Without a key, or if Gemini fails**, the closest prepared answer is shown, then the closest passages, then "no good source". `data/private-corpus/answers.json` holds 255 prepared answers, each with sample phrasings and the passages it came from. To add or change one, edit that file and restart the service.
+
+Questions are matched by words and by meaning. The meaning part needs a small language model that runs locally (see `.local/README.md`). Without it, unusual wording is missed more often.
+
+To turn on Gemini, put `GEMINI_API_KEY=your-key` in `services/compare/.env` (git-ignored) and restart. `GEMINI_ASK_MODEL` changes the model from `gemini-3.5-flash-lite`, which answered in one to six seconds when tested on 2026-12-24. Larger models took 10 to 40 seconds or were overloaded. Every question except pain, off-topic and repeated ones, and the passages used to answer it, is then sent to Google. The free tier allowed 15 questions a minute when tested. Above that, the prepared answers are used. On Google's free tier they may be used to improve its products.
+
+**Practice sessions.** `POST /api/practice-session` with `{"request": "...", "minutes": 30 | 60 | 90, "players": "alone" | "partner" | "group", "level": "beginner" | "intermediate" | "experienced"}` returns a warm-up, drills, a game (unless alone) and a cool-down that add up to the chosen length. Only `request` is required; the rest is read from its text, then defaults to 60 minutes with a partner. Requests are not logged.
+
+- Exercises come only from the cards in `data/private-corpus/drills.json` (152 cards), each written from the passages in its `sources`. Without that file every request gets "no drills".
+- With an AI key, the AI picks card ids and writes the title and summary. A reply with an unknown id, or a number nobody gave it, is rejected. Otherwise rules pick the best-matching cards.
+- Injury wording gets the same help text as Ask the coach and never reaches the AI.
+- `/api/ask` also returns `session`, a suggestion for answers about a shot, movement or fitness. It is built by the rules, so it adds no AI request.
+
+`data/private-corpus/disagreements.json` lists topics where sources conflict, and `ask-eval.json` holds labelled questions for the passage search. Without the private folder there are no prepared answers and only the open corpus is searched, so far fewer questions get an answer.
+
+If a smash preparation fault ever finds no smash passage, retrieval falls back to the overhead-clear preparation passage and labels the citation as shared preparation material.
+
+The sources added on 2026-12-22 have not been checked by a person yet. See `corpus/manifests/README.md`.
 
 ### Tracking dropouts
 
@@ -61,6 +91,8 @@ MediaPipe often loses the hitting arm during the blurred part of the smash. Shor
 
 - The metric was not actually tracked at its key moment.
 - The key moment itself sits next to a tracking gap, so the true peak may have been missed.
+
+A clip is rejected if the racket wrist never rises above the shoulders or barely moves, because it holds no overhead swing to compare.
 
 The racket arm is chosen by elbow-flexion range rather than wrist height, so a raised non-racket arm doesn't confuse it.
 
@@ -80,6 +112,7 @@ The racket arm is chosen by elbow-flexion range rather than wrist height, so a r
 - `video_url` on each reference entry.
 - `width` and `height` on pose data. Without them, angles cannot be measured correctly on non-square frames.
 - `key_moments`, which lists all three matched moments.
+- `checks`, the outcome of every technique check with a reason when it was not assessed.
 - `fault_id`, `fault_tags`, `phase` and `severity` on each difference.
 - `grounded` on each tip.
 - `GET /api/health`.
@@ -93,9 +126,11 @@ The racket arm is chosen by elbow-flexion range rather than wrist height, so a r
 
 ## Running locally
 
-Run these commands from the repository root. Dependencies: the root `analysis` group (MediaPipe, OpenCV) plus `services/compare/requirements.txt`.
+Run these commands from the repository root with Python 3.12.
 
 ```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
 pip install -r services/compare/requirements.txt
 $env:PYTHONPATH = "services/compare;packages/pose;packages/rag/src"
 $env:MEDIAPIPE_POSE_MODEL_PATH = (Resolve-Path '.local/models/pose_landmarker_full.task').Path
@@ -107,6 +142,16 @@ Pre-process a reference once:
 
 ```powershell
 python -m formcheck_compare.preprocess_reference path\to\smash.mov --label "Husky Badminton smash (side-on)" --shot-type smash --video-id ref_smash_side --consent-confirmed
+```
+
+The command refuses a clip whose contact could not be tracked, since that would switch off the contact checks for every user. It prints a warning for any other check the clip cannot support. `--allow-partial` overrides the refusal.
+
+Every registered reference appears as a card on `/compare`, named by its `--label`. To offer another player, register another clip.
+
+**Slow-motion footage must be sped back up first.** Key moments are searched in real seconds (up to 1 s before contact), so a slowed clip hides the preparation. Trim to one swing and divide the timestamps by the slow-motion factor, for example 4x:
+
+```powershell
+ffmpeg -ss 0 -t 4.7 -i slow.mp4 -vf "setpts=PTS/4" -r 60 -an reference.mp4
 ```
 
 Start the API:
@@ -132,10 +177,10 @@ Optional environment variables:
 
 ## Tests
 
-Run from `services/compare`:
+Run from `services/compare` with the virtual environment active:
 
 ```powershell
-..\..\.venv\Scripts\python -m pytest
+python -m pytest
 ```
 
 The tests use synthetic stick-figure swings (`tests/synthetic.py`), so they need no video or model. Those swings exercise DTW under timing changes, idle padding, body scale and left-handed players, along with fault detection, retrieval, tips, and every API status code.
