@@ -1,5 +1,9 @@
 import { describe, expect, it } from 'vitest'
-import { CONTACT, REFERENCE_SWING, YOUR_SWING, figureAt, poseAt, type Point } from '@/desk/swing'
+import { CONTACT, MOMENTS, figureAt, type Point } from '@/desk/swing'
+
+const SWINGS = ['you', 'reference'] as const
+const STEPS = Array.from({ length: 201 }, (_, i) => i / 200)
+const RACKET_UP = MOMENTS[0].t
 
 function angle([a, b, c]: Point[]): number {
   const [ux, uy] = [a[0] - b[0], a[1] - b[1]]
@@ -8,30 +12,56 @@ function angle([a, b, c]: Point[]): number {
 }
 
 describe('landing swing illustration', () => {
-  it('shows the elbow angles it claims at contact', () => {
-    expect(poseAt(YOUR_SWING, CONTACT).elbow).toBeCloseTo(142)
-    expect(poseAt(REFERENCE_SWING, CONTACT).elbow).toBeCloseTo(165)
+  it('shows the elbow angles the example tip quotes at contact', () => {
+    expect(figureAt('you', CONTACT).elbow).toBeCloseTo(142)
+    expect(figureAt('reference', CONTACT).elbow).toBeCloseTo(165)
   })
 
   it('draws the arm at the angle shown in the number', () => {
-    for (const t of [0, 0.3, 0.42, 0.6, 0.7, 1]) {
-      const { elbow } = poseAt(YOUR_SWING, t)
-      expect(angle(figureAt(YOUR_SWING, t).racketArm)).toBeCloseTo(elbow, 3)
+    for (const swing of SWINGS) {
+      for (const t of STEPS) {
+        const { elbow, racketArm } = figureAt(swing, t)
+        expect(angle(racketArm)).toBeCloseTo(elbow, 2)
+      }
     }
   })
 
-  it('takes the racket arm back behind the player at racket-up, forearm pointing up', () => {
-    for (const swing of [REFERENCE_SWING, YOUR_SWING]) {
-      const { racketArm, racketHead } = figureAt(swing, 0.42)
+  it('holds the racket up behind the player at racket-up', () => {
+    for (const swing of SWINGS) {
+      const { racketArm, racketHead } = figureAt(swing, RACKET_UP)
       const [shoulder, elbow, wrist] = racketArm
       expect(elbow[0]).toBeLessThan(shoulder[0] - 20)
       expect(wrist[1]).toBeLessThan(elbow[1] - 20)
-      expect(racketHead[0]).toBeLessThan(wrist[0])
+      expect(racketHead[1]).toBeLessThan(wrist[1] - 40)
     }
   })
 
-  it('clamps outside the swing', () => {
-    expect(poseAt(YOUR_SWING, -1).elbow).toBe(100)
-    expect(poseAt(YOUR_SWING, 2).elbow).toBe(146)
+  it('only the reference jumps, drops the racket behind the back and hits high', () => {
+    const highest = (swing: (typeof SWINGS)[number]) =>
+      Math.max(...STEPS.map((t) => figureAt(swing, t).lift))
+    expect(highest('you')).toBeLessThan(2)
+    expect(highest('reference')).toBeGreaterThan(30)
+
+    const drops = (swing: (typeof SWINGS)[number]) =>
+      STEPS.filter((t) => t > RACKET_UP && t < CONTACT).some((t) => {
+        const { racketArm, racketHead } = figureAt(swing, t)
+        return racketHead[1] > racketArm[0][1] + 20
+      })
+    expect(drops('reference')).toBe(true)
+    expect(drops('you')).toBe(false)
+
+    expect(figureAt('reference', CONTACT).racketHead[1]).toBeLessThan(
+      figureAt('you', CONTACT).racketHead[1] - 40,
+    )
+  })
+
+  it('moves smoothly and holds still outside the swing', () => {
+    for (const swing of SWINGS) {
+      for (const [i, t] of STEPS.slice(1).entries()) {
+        const [a, b] = [figureAt(swing, STEPS[i]).racketArm[2], figureAt(swing, t).racketArm[2]]
+        expect(Math.hypot(a[0] - b[0], a[1] - b[1])).toBeLessThan(15)
+      }
+      expect(figureAt(swing, -1).racketHead).toEqual(figureAt(swing, 0).racketHead)
+    }
   })
 })

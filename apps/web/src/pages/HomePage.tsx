@@ -1,15 +1,8 @@
-import { useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { DotNumber } from '@/desk/DotNumber'
 import { SwingFigure } from '@/desk/SwingFigure'
-import {
-  CONTACT,
-  MOMENTS,
-  REFERENCE_SWING,
-  YOUR_SWING,
-  poseAt,
-  type SwingKeys,
-} from '@/desk/swing'
+import { CONTACT, MOMENTS, figureAt, type Figure } from '@/desk/swing'
 
 const FILMING_TIPS = [
   ['Side-on camera', 'Stand it level with your hips, on your racket side.'],
@@ -29,35 +22,40 @@ function prefersStill(): boolean {
   return window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? true
 }
 
-/** Plays the swing once up to contact, then leaves it to the visitor. */
-function useSwingIntro() {
+const SWING_MS = 3200
+
+/** Plays the whole swing once, then leaves it to the visitor. */
+function useSwing() {
   const [t, setT] = useState<number>(CONTACT)
   const handle = useRef(0)
-  useEffect(() => {
-    if (prefersStill()) return undefined
+  const play = useCallback(() => {
+    cancelAnimationFrame(handle.current)
     let start = 0
     const step = (now: number) => {
       start ||= now
-      const progress = Math.min(1, (now - start) / 1900)
-      setT(progress * CONTACT)
+      const progress = Math.min(1, (now - start) / SWING_MS)
+      setT(progress)
       if (progress < 1) handle.current = requestAnimationFrame(step)
     }
     handle.current = requestAnimationFrame(step)
-    return () => cancelAnimationFrame(handle.current)
   }, [])
+  useEffect(() => {
+    if (!prefersStill()) play()
+    return () => cancelAnimationFrame(handle.current)
+  }, [play])
   const scrub = (value: number) => {
     cancelAnimationFrame(handle.current)
     setT(value)
   }
-  return [t, scrub] as const
+  return { t, scrub, play }
 }
 
-function SwingCard({ tone, label, swing, t }: { tone: string; label: string; swing: SwingKeys; t: number }) {
-  const elbow = Math.round(poseAt(swing, t).elbow)
+function SwingCard({ tone, label, figure }: { tone: string; label: string; figure: Figure }) {
+  const elbow = Math.round(figure.elbow)
   return (
     <section className={`desk-card desk-swing desk-swing--${tone}`} aria-label={`${label}, example`}>
       <span className="desk-pill">{label}</span>
-      <SwingFigure swing={swing} t={t} />
+      <SwingFigure figure={figure} />
       <div className="desk-swing__reading">
         <DotNumber value={`${elbow}°`} className="desk-dots" />
         <p>
@@ -70,7 +68,9 @@ function SwingCard({ tone, label, swing, t }: { tone: string; label: string; swi
 
 export function HomePage() {
   const { hash } = useLocation()
-  const [t, scrub] = useSwingIntro()
+  const { t, scrub, play } = useSwing()
+  const you = figureAt('you', t)
+  const reference = figureAt('reference', t)
 
   useEffect(() => {
     if (hash) document.getElementById(hash.slice(1))?.scrollIntoView?.()
@@ -112,8 +112,8 @@ export function HomePage() {
         </div>
       </section>
 
-      <SwingCard tone="you" label="You" swing={YOUR_SWING} t={t} />
-      <SwingCard tone="reference" label="Reference" swing={REFERENCE_SWING} t={t} />
+      <SwingCard tone="you" label="You" figure={you} />
+      <SwingCard tone="reference" label="Reference" figure={reference} />
 
       <section className="desk-card desk-timeline" aria-labelledby="timeline-heading">
         <div className="desk-card__head">
@@ -125,14 +125,13 @@ export function HomePage() {
         </div>
         <div className="desk-track">
           <span className="desk-track__marker" style={{ left: `${t * 100}%` }} aria-hidden="true">
-            {Math.abs(poseAt(REFERENCE_SWING, t).elbow - poseAt(YOUR_SWING, t).elbow).toFixed(0)}°
-            apart
+            {Math.abs(Math.round(reference.elbow) - Math.round(you.elbow))}° apart
           </span>
           <input
             type="range"
             min="0"
             max="1"
-            step="0.01"
+            step="0.005"
             value={t}
             onChange={(event) => scrub(Number(event.target.value))}
             aria-label="Position in the swing"
@@ -140,6 +139,9 @@ export function HomePage() {
           />
         </div>
         <div className="desk-moments">
+          <button type="button" onClick={play}>
+            Play
+          </button>
           {MOMENTS.map((moment) => (
             <button
               key={moment.name}

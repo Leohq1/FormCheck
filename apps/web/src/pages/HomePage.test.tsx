@@ -14,7 +14,7 @@ describe('HomePage', () => {
     render(<HomePage />, { wrapper: MemoryRouter })
     expect(screen.getByText('142 degrees')).toBeInTheDocument()
     expect(screen.getByText('165 degrees')).toBeInTheDocument()
-    fireEvent.change(screen.getByRole('slider'), { target: { value: '0.42' } })
+    fireEvent.change(screen.getByRole('slider'), { target: { value: '0.27' } })
     expect(screen.getByText('80 degrees')).toBeInTheDocument()
     expect(screen.getByRole('button', { name: 'Racket-up' })).toHaveAttribute('aria-pressed', 'true')
   })

@@ -283,7 +283,7 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  min-height: 21rem;
+  min-height: 24rem;
   overflow: hidden;
   border: 0;
   color: #fff;
@@ -311,33 +311,44 @@
 
 .desk-figure {
   position: absolute;
-  inset: 0.5rem 0.25rem auto auto;
-  width: 100%;
-  height: 72%;
+  /* Ends above the reading, so the legs never run behind the number. */
+  inset: 0.4rem 0.4rem 6.4rem;
+  width: calc(100% - 0.8rem);
+  height: calc(100% - 6.8rem);
+  overflow: visible;
   fill: none;
   stroke-linecap: round;
   stroke-linejoin: round;
 }
 
+/* Every part must move together, even where the reduced-motion rule sets a transition time. */
+.desk-figure * {
+  transition: none !important;
+}
+
 .desk-figure__body {
   stroke: rgb(255 255 255 / 0.55);
-  stroke-width: 4;
+  stroke-width: 5;
+}
+
+.desk-figure__shadow {
+  fill: rgb(0 0 0 / 0.18);
 }
 
 .desk-figure__racket {
-  stroke: rgb(255 255 255 / 0.8);
-  stroke-width: 2;
+  stroke: rgb(255 255 255 / 0.88);
+  stroke-width: 3;
 }
 
 .desk-figure__arm {
   stroke: #fff;
-  stroke-width: 6;
+  stroke-width: 8;
 }
 
 .desk-figure__joint {
   fill: #101513;
   stroke: #fff;
-  stroke-width: 2;
+  stroke-width: 2.5;
 }
 
 .desk-swing__reading {
@@ -783,12 +794,12 @@
   }
 
   .desk-swing {
-    min-height: 18.75rem;
+    min-height: 22rem;
   }
 
   .desk-figure {
-    top: 2.9rem;
-    height: 56%;
+    inset: 2.6rem 0.4rem 5.2rem;
+    height: calc(100% - 7.8rem);
   }
 
   .desk-dots {
