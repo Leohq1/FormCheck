@@ -4,11 +4,13 @@ Endpoints (polling design):
 
 * ``POST /api/upload``                   upload user video, start pose detection
 * ``GET  /api/pose/{video_id}``          pose status/result (user or reference)
+* ``GET  /api/pose3d/{video_id}``        3D view status/result, made after the pose
 * ``POST /api/compare``                  start alignment + diff + RAG + tips
 * ``GET  /api/comparison/{id}``          comparison status/result
 * ``GET  /api/reference-videos``         list pre-processed references
 
-Three additions. ``POST /api/practice-session`` builds a practice session from a typed
+Four additions. ``GET /api/pose3d/{video_id}`` gives the 3D view (docs/3d-view-plan.md).
+``POST /api/practice-session`` builds a practice session from a typed
 request (see ``sessions.py``). ``POST /api/ask`` answers a typed question directly and lists its
 sources (see ``ask.py``); the question is not logged. ``GET /api/reference-videos/{video_id}/video`` streams the
 reference footage, because the doc's API has no other way to deliver it to the
@@ -19,6 +21,7 @@ Run: ``uvicorn formcheck_compare.api:app --port 8001``
 
 from __future__ import annotations
 
+import logging
 from pathlib import Path
 from typing import Annotated
 
@@ -30,6 +33,7 @@ from formcheck_compare.answers import AnswerWriter, answer_writer_from_env
 from formcheck_compare.ask import MAX_QUESTION_CHARS, CoachSearch
 from formcheck_compare.meaning import meaning_model
 from formcheck_compare.pose import MediaPipeExtractor, PoseExtractor
+from formcheck_compare.pose3d import Pose3DMaker, SubprocessPose3DMaker, pose3d_available
 from formcheck_compare.retrieval import CoachingRetriever
 from formcheck_compare.schemas import (
     AskRequest,
@@ -37,6 +41,7 @@ from formcheck_compare.schemas import (
     CompareRequest,
     CompareResponse,
     ComparisonResponse,
+    Pose3DResponse,
     PoseResponse,
     PracticeRequest,
     PracticeResponse,
@@ -50,6 +55,8 @@ from formcheck_compare.settings import Settings, settings_from_env
 from formcheck_compare.store import JsonStore
 from formcheck_compare.tips import TipGenerator, tip_generator_from_env
 
+log = logging.getLogger(__name__)
+
 CHUNK_BYTES = 1024 * 1024
 
 
@@ -60,6 +67,7 @@ def create_app(
     tips: TipGenerator | None = None,
     answers: AnswerWriter | None = None,
     picker: SessionPicker | None = None,
+    maker: Pose3DMaker | None = None,
 ) -> FastAPI:
     if settings is None:
         settings = settings_from_env()
@@ -68,6 +76,14 @@ def create_app(
     store = JsonStore(settings.data_dir, ttl_seconds=settings.ttl_seconds)
     if extractor is None and settings.model_path is not None:
         extractor = MediaPipeExtractor(settings.model_path)
+    if maker is None and settings.pose3d_model_dir is not None:
+        if pose3d_available(settings.pose3d_model_dir):
+            maker = SubprocessPose3DMaker(settings.pose3d_model_dir)
+        else:
+            log.warning(
+                "The 3D view is off: FORMCHECK_3D_MODEL_DIR has no usable model, "
+                "or requirements-3d.txt is not installed."
+            )
     pipeline = Pipeline(
         store=store,
         extractor=extractor,
@@ -75,6 +91,7 @@ def create_app(
             settings.corpus_manifest, settings.private_corpus_manifest
         ),
         tips=tips or tip_generator_from_env(settings.environ),
+        maker=maker,
     )
 
     meaning = meaning_model(settings.meaning_folder) if settings.meaning_folder else None
@@ -151,6 +168,13 @@ def create_app(
         return PoseResponse(
             video_id=video_id, status=status, pose_data=data, error=record.get("error")
         )
+
+    @app.get("/api/pose3d/{video_id}", response_model=Pose3DResponse)
+    def pose3d(video_id: str) -> Pose3DResponse:
+        result = pipeline.pose3d_status(video_id)
+        if result is None:
+            raise HTTPException(404, "Unknown video_id.")
+        return result
 
     @app.post("/api/compare", response_model=CompareResponse)
     def compare(body: CompareRequest, background: BackgroundTasks) -> CompareResponse:
@@ -233,7 +257,11 @@ def create_app(
 
     @app.get("/api/health")
     def health() -> dict[str, object]:
-        return {"status": "ok", "pose_detection": pipeline.extractor is not None}
+        return {
+            "status": "ok",
+            "pose_detection": pipeline.extractor is not None,
+            "pose_3d": pipeline.maker is not None,
+        }
 
     return app
 

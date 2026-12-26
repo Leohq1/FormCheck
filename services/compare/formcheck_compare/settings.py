@@ -15,6 +15,8 @@ PRIVATE_MANIFEST = REPO_ROOT / "data" / "private-corpus" / "sources.json"
 class Settings:
     data_dir: Path = REPO_ROOT / ".local" / "compare-data"
     model_path: Path | None = None
+    # Folder of the 3D model. Without it, the 3D view is off.
+    pose3d_model_dir: Path | None = None
     corpus_manifest: Path = REPO_ROOT / "corpus" / "manifests" / "sources.json"
     # Passages from sources that are not openly licensed, kept apart from the open corpus.
     private_corpus_manifest: Path | None = None
@@ -37,11 +39,13 @@ def settings_from_env() -> Settings:
     env = dict(os.environ)
     defaults = Settings()
     model = env.get("MEDIAPIPE_POSE_MODEL_PATH", "").strip()
+    pose3d = env.get("FORMCHECK_3D_MODEL_DIR", "").strip()
     private = env.get("FORMCHECK_PRIVATE_CORPUS_MANIFEST", "").strip()
     origins = env.get("FORMCHECK_COMPARE_CORS_ORIGINS", "").strip()
     return Settings(
         data_dir=Path(env.get("FORMCHECK_COMPARE_DATA_DIR", str(defaults.data_dir))),
         model_path=Path(model) if model else None,
+        pose3d_model_dir=Path(pose3d) if pose3d else None,
         corpus_manifest=Path(env.get("FORMCHECK_CORPUS_MANIFEST", str(defaults.corpus_manifest))),
         private_corpus_manifest=Path(private)
         if private

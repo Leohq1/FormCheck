@@ -178,3 +178,37 @@ export interface ReferenceVideo {
   label: string
   video_url: string
 }
+
+/** One moment of the 3D figure. */
+export interface Pose3DFrame {
+  /** Source video frame, numbered as in PoseFrame. */
+  frame_index: number
+  timestamp_ms: number
+  /** [x, y, z] in cm from the hips (x right in the picture, y up, z to the camera), in joint_ids order. */
+  joints: [number, number, number][]
+}
+
+/** The 3D figure for the part of a clip around the hit. Shown only, never judged. */
+export interface Pose3D {
+  video_id: string
+  racket_side: 'left' | 'right'
+  contact_frame: number
+  joint_ids: number[]
+  /** Trusted moments only; each value is a frame_index in `frames`. */
+  key_moments: Record<string, number>
+  frames: Pose3DFrame[]
+}
+
+export interface Pose3DResponse {
+  video_id: string
+  status: JobStatus | 'unavailable'
+  /** Set only when unavailable. */
+  reason: 'off' | 'no_swing' | 'no_pose' | null
+  pose_3d: Pose3D | null
+  error: string | null
+}
+
+export interface HealthResponse {
+  /** Missing from services that predate the 3D view. */
+  pose_3d?: boolean
+}

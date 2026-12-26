@@ -1,0 +1,6 @@
+# Optional: the 3D view (see docs/3d-view-plan.md). The app runs without these.
+# Install after requirements.txt, then set FORMCHECK_3D_MODEL_DIR to the model folder.
+torch>=2.16,<3
+torchvision>=0.29.2,<1
+# Reads the model's settings file.
+PyYAML>=6,<7

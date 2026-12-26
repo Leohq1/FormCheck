@@ -8,9 +8,9 @@ engine checks three).
 
 from __future__ import annotations
 
-from typing import Literal
+from typing import Annotated, Literal
 
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, ConfigDict, Field, FiniteFloat
 
 ShotType = Literal["smash", "clear"]
 JobStatus = Literal["processing", "done", "failed"]
@@ -122,6 +122,40 @@ class TipOutput(BaseModel):
     tips: list[Tip]
 
 
+# ---- 3D view (docs/3d-view-plan.md) ---------------------------------------------
+
+Pose3DStatus = Literal["processing", "done", "failed", "unavailable"]
+Pose3DReason = Literal["off", "no_swing", "no_pose"]
+# MediaPipe numbers of the joints in the 3D figure: shoulders, elbows, wrists, hips,
+# knees, ankles, left before right.
+POSE_3D_JOINT_IDS = (11, 12, 13, 14, 15, 16, 23, 24, 25, 26, 27, 28)
+Point3D = Annotated[list[FiniteFloat], Field(min_length=3, max_length=3)]
+
+
+class Pose3DFrame(BaseModel):
+    """Joints as [x, y, z] in cm from the hips: x right in the picture, y up, z to the camera."""
+
+    model_config = ConfigDict(extra="forbid")
+
+    frame_index: int = Field(ge=0)  # source video frame, numbered as in PoseFrame
+    timestamp_ms: int = Field(ge=0)
+    joints: list[Point3D] = Field(min_length=12, max_length=12)  # in joint_ids order
+
+
+class Pose3D(BaseModel):
+    """The 3D figure for the part of a clip around the hit. Shown only, never judged."""
+
+    model_config = ConfigDict(extra="forbid")
+
+    video_id: str
+    racket_side: Literal["left", "right"]
+    contact_frame: int = Field(ge=0)
+    joint_ids: list[int] = Field(default_factory=lambda: list(POSE_3D_JOINT_IDS))
+    # Trusted moments inside the section only; each value is a frame_index in ``frames``.
+    key_moments: dict[str, int]
+    frames: list[Pose3DFrame]
+
+
 # ---- API payloads (section 5.3) -------------------------------------------------
 
 
@@ -134,6 +168,14 @@ class PoseResponse(BaseModel):
     video_id: str
     status: JobStatus
     pose_data: PoseData | None = None
+    error: str | None = None
+
+
+class Pose3DResponse(BaseModel):
+    video_id: str
+    status: Pose3DStatus
+    reason: Pose3DReason | None = None  # set only when unavailable
+    pose_3d: Pose3D | None = None
     error: str | None = None
 
 

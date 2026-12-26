@@ -15,6 +15,7 @@ The service runs alongside the existing FormCheck stack (`services/api`, `servic
 | Component | Module | Notes |
 |---|---|---|
 | Pose Detector | `pose.py` | MediaPipe Pose Landmarker via `packages/pose`. Samples up to 60 fps, using each frame's real timestamp. |
+| 3D view | `pose3d.py`, `pose3d_worker.py` | Optional. Makes a 3D figure of the second around the hit, after the 2D result. It is a picture only: checks and tips never use it. |
 | Aligner | `dtw.py` | NumPy DTW with a Sakoe-Chiba band, anchored at the key moments found in both swings. Runs on standardized, mirror- and scale-invariant joint-angle features. |
 | Diff Engine | `features.py`, `key_moments.py`, `diff.py` | Compares joint angles at DTW-matched key moments, then maps differences to coaching concepts. |
 | RAG Retriever | `retrieval.py` | Searches the curated `corpus/` with the `formcheck_rag` index. |
@@ -87,10 +88,14 @@ The sources added on 2026-12-22 have not been checked by a person yet. See `corp
 
 ### Tracking dropouts
 
-MediaPipe often loses the hitting arm during the blurred part of the smash. Short gaps are interpolated for alignment, but faults are never judged on interpolated values. A rule is skipped in two cases:
+MediaPipe often loses the hitting arm during the blurred part of the smash. Gaps are interpolated for alignment, but faults are never judged on interpolated values. A check is skipped if any of these is true in either clip:
 
-- The metric was not actually tracked at its key moment.
-- The key moment itself sits next to a tracking gap, so the true peak may have been missed.
+- A value it needs was not tracked on that exact frame.
+- A key moment it uses sits right next to a tracking gap, so the true peak may have been missed.
+- The wrist height is missing for more than 100 ms in a row, and any of that gap is within half a second of contact. This skips every check, because the other two moments are found from contact.
+- The elbow angle is missing for more than 100 ms in a row, and any of that gap is in the second before contact. This skips the checks that use racket-up.
+
+The cost is that one long gap near the hit switches off many checks, even if contact itself was seen. We accept that because a missed tip is safer than a wrong one. The 100 ms limit comes from made-up swings, not real video. Gap length is measured from the time stamped on each frame, so it holds up when a phone records at an uneven rate, and dropped video counts as a gap too.
 
 A clip is rejected if the racket wrist never rises above the shoulders or barely moves, because it holds no overhead swing to compare.
 
@@ -102,6 +107,7 @@ The racket arm is chosen by elbow-flexion range rather than wrist height, so a r
 |---|---|---|
 | POST | `/api/upload` | multipart `video` (MP4/MOV, ≤100 MB) + `shot_type` (`smash` or `clear`) → `{video_id, status}` |
 | GET | `/api/pose/{video_id}` | Works for user and reference videos. Returns `pose_data` once `status` is `done`. |
+| GET | `/api/pose3d/{video_id}` | The 3D view. `status` is `processing`, `done`, `failed` or `unavailable`. `reason` says why it is unavailable: `off`, `no_swing` or `no_pose`. Not in the doc. |
 | POST | `/api/compare` | `{user_video_id, reference_video_id}`. Returns 400 if a video is not yet pose-processed, 404 for an unknown id. |
 | GET | `/api/comparison/{id}` | Returns `frame_mapping`, `differences`, `tips`, `key_moment` and `key_moments`. |
 | GET | `/api/reference-videos` | Lists pre-processed references. |
@@ -115,12 +121,12 @@ The racket arm is chosen by elbow-flexion range rather than wrist height, so a r
 - `checks`, the outcome of every technique check with a reason when it was not assessed.
 - `fault_id`, `fault_tags`, `phase` and `severity` on each difference.
 - `grounded` on each tip.
-- `GET /api/health`.
+- `GET /api/health`, which also says whether pose detection and the 3D view are on.
 
 ## Privacy
 
-- Uploaded videos are deleted as soon as pose detection finishes. The browser plays the user's own local copy.
-- User pose data and comparisons expire after `FORMCHECK_COMPARE_TTL_SECONDS` (default 3600). Expired data is swept on each upload or compare.
+- Uploaded videos are deleted as soon as pose detection finishes. With the 3D view on, they are kept until that finishes too, then deleted even if it fails. Clips take turns, so a clip that is waiting is kept longer. The browser plays the user's own local copy.
+- User pose data, 3D views and comparisons expire after `FORMCHECK_COMPARE_TTL_SECONDS` (default 3600). Expired data, and files left behind by a crash, are swept on each upload or compare once they are that old.
 - Only fault text and corpus passages are sent to Gemini, and only when a key is configured. Video and pose data are never sent.
 - Reference footage identifies a real person. The preprocessing CLI refuses to run without `--consent-confirmed`. Reference footage lives in the git-ignored data directory and must never be committed.
 
@@ -168,12 +174,28 @@ npm run dev
 
 Optional environment variables:
 
+- `FORMCHECK_3D_MODEL_DIR` (see below; the 3D view is off without it)
 - `FORMCHECK_COMPARE_DATA_DIR` (default `.local/compare-data`)
 - `FORMCHECK_COMPARE_CORS_ORIGINS`
 - `FORMCHECK_COMPARE_MAX_UPLOAD_MB`
 - `FORMCHECK_COMPARE_TTL_SECONDS`
 - `GEMINI_API_KEY` and `GEMINI_MODEL`
 - `VITE_COMPARE_API_BASE_URL` for the web app (default `http://localhost:8001`)
+
+### 3D view (optional)
+
+1. Run `pip install -r services/compare/requirements-3d.txt`. It adds PyTorch, which is large.
+2. The model comes from [MeTRAbs](https://github.com/isarandi/metrabs). Set `FORMCHECK_3D_MODEL_DIR` to the folder that holds it, and restart the service:
+
+   ```powershell
+   $env:FORMCHECK_3D_MODEL_DIR = (Resolve-Path '.local/models/metrabs_eff2l_384px_800k_28ds_pytorch').Path
+   ```
+
+3. Open http://localhost:8001/api/health. It shows `"pose_3d": true` when the 3D view is on. If the model or PyTorch is missing, the service log says the 3D view is off, and everything else still works.
+
+To turn it off, remove the setting and restart.
+
+With 3D on, an uploaded video is kept until its 3D view is finished, then deleted. **The model is for non-commercial use only**, so a paid app would need a different one.
 
 ## Tests
 

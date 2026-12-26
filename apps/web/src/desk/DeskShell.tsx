@@ -28,8 +28,8 @@ export function DeskShell() {
         </main>
         <footer className="desk-foot">
           <p>
-            Technique guidance only, not medical advice. Your video is deleted as soon as your pose
-            has been read; the results are temporary.
+            Technique guidance only, not medical advice. Your video is deleted as soon as we’ve
+            finished reading it; the results are temporary.
           </p>
           <Link to="/upload">Earlier single-clip prototype</Link>
         </footer>

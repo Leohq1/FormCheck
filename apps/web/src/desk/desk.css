@@ -684,6 +684,18 @@
   width: 100%;
 }
 
+.desk-setup__submit .desk-button + .desk-button {
+  margin-top: 0.5rem;
+}
+
+.desk-view3d {
+  scroll-margin-top: 0.5rem;
+}
+
+.desk-view3d > h2 {
+  margin-bottom: 0.75rem;
+}
+
 .desk-note {
   font-size: 0.88rem;
   line-height: 1.5;
@@ -840,6 +852,19 @@
 
   .desk-advice {
     grid-column: span 4;
+  }
+
+  /* The 3D card goes under the two videos and the tips keep their place beside both.
+     Rows: 1 intro, 2 form, 3 videos, 4 the 3D card. */
+  .desk-watch + .desk-view3d {
+    grid-column: 1 / span 8;
+    grid-row: 4;
+  }
+
+  .desk-watch + .desk-view3d + .desk-advice {
+    grid-column: 9 / -1;
+    grid-row: 3 / span 2;
+    align-self: start;
   }
 }
 

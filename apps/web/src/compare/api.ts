@@ -2,6 +2,8 @@ import type {
   AskResponse,
   CompareResponse,
   ComparisonResponse,
+  HealthResponse,
+  Pose3DResponse,
   PoseResponse,
   PracticeRequest,
   PracticeResponse,
@@ -61,6 +63,9 @@ export const compareApi = {
     return request<UploadResponse>('/api/upload', { method: 'POST', body: form })
   },
   pose: (videoId: string) => request<PoseResponse>(`/api/pose/${encodeURIComponent(videoId)}`),
+  pose3d: (videoId: string) =>
+    request<Pose3DResponse>(`/api/pose3d/${encodeURIComponent(videoId)}`),
+  health: () => request<HealthResponse>('/api/health'),
   compare: (userVideoId: string, referenceVideoId: string) =>
     request<CompareResponse>('/api/compare', {
       method: 'POST',
@@ -100,6 +105,8 @@ export async function pollUntilSettled<T extends { status: string }>(
   for (;;) {
     if (signal?.aborted) throw new CompareApiError('Cancelled.', 0)
     const result = await fetchOnce()
+    // The caller may have left while the request was out.
+    if (signal?.aborted) throw new CompareApiError('Cancelled.', 0)
     if (result.status !== 'processing') return result
     if (Date.now() > deadline) {
       throw new CompareApiError('Processing is taking too long; try a shorter clip.', 0)

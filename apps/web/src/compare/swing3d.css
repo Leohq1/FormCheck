@@ -1,0 +1,256 @@
+/* The turnable 3D figure: the desk's controls around a dark stage. */
+.swing3d {
+  --swing3d-stage: #18342a;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.swing3d__screens {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.swing3d__screen {
+  position: relative;
+  display: grid;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 1.1rem;
+  color: #eef3ea;
+  background: var(--swing3d-stage);
+}
+
+.swing3d__screen video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  /* The picture is laid out larger than its panel to show the player up close. */
+  max-width: none;
+  height: 100%;
+  object-fit: contain;
+}
+
+.swing3d__video {
+  height: min(38vh, 14rem);
+}
+
+.desk .swing3d__missing {
+  align-self: center;
+  max-width: 34ch;
+  margin: 0 auto;
+  padding: 3.25rem 1.25rem 2rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* Never taller than 60% of the window, so a finger can still scroll past it. */
+.swing3d__stage {
+  height: min(60vh, 22rem);
+}
+
+.swing3d__stage canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  border-radius: inherit;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.swing3d__stage canvas:active {
+  cursor: grabbing;
+}
+
+.swing3d__stage canvas:focus-visible {
+  outline: 3px solid #f6d64a;
+  outline-offset: -3px;
+}
+
+.swing3d__tag,
+.swing3d__guess {
+  position: absolute;
+  top: 0.6rem;
+  padding: 0.2rem 0.65rem;
+  border-radius: 99px;
+  font-size: 0.82rem;
+  pointer-events: none;
+}
+
+.swing3d__tag {
+  left: 0.6rem;
+  background: rgb(16 35 28 / 0.8);
+}
+
+.swing3d__guess {
+  right: 0.6rem;
+  color: #101513;
+  background: #f6d64a;
+}
+
+.swing3d__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+}
+
+.swing3d__row > .swing3d__slider {
+  flex: 1 1 12rem;
+  min-width: 0;
+  height: 2.75rem;
+  margin: 0;
+  accent-color: var(--color-ink);
+  cursor: pointer;
+}
+
+.swing3d .desk-moments button,
+.swing3d .desk-segment label {
+  min-height: 2.75rem;
+}
+
+.swing3d .desk-moments .swing3d__icon {
+  min-width: 2.75rem;
+  padding: 0;
+}
+
+.swing3d .desk-segment {
+  margin: 0;
+  border: 0;
+}
+
+.swing3d .desk-segment label {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 1rem;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+/* Both words are the same width, so the row doesn't move when it plays. */
+.swing3d__play {
+  min-width: 6.4rem;
+}
+
+.swing3d__time {
+  min-width: 11rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.swing3d__legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.88rem;
+}
+
+.swing3d__legend li {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.swing3d__legend span {
+  width: 1.3rem;
+  height: 0.45rem;
+  border-radius: 99px;
+  box-shadow: 0 0 0 1px rgb(16 21 19 / 0.25);
+}
+
+/* Phone: the figure, its view buttons and the slider fit on one screen together. */
+@media (max-width: 47.99rem) {
+  .swing3d {
+    gap: 0.6rem;
+  }
+
+  .swing3d .desk-moments button {
+    min-height: 2.5rem;
+    padding: 0 0.6rem;
+    font-size: 0.85rem;
+  }
+
+  .swing3d__views {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0.4rem;
+  }
+
+  .swing3d__views > .desk-moments {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .swing3d__views > .desk-moments:last-child {
+    grid-template-columns: auto;
+  }
+
+  .swing3d .desk-moments .swing3d__icon {
+    min-width: 2.5rem;
+    padding: 0;
+  }
+
+  .swing3d__transport {
+    gap: 0 0.5rem;
+  }
+
+  .swing3d__play {
+    min-width: 5.4rem;
+    min-height: 2.5rem;
+    padding: 0 0.75rem;
+  }
+
+  .swing3d__time {
+    flex: 1;
+    min-width: 0;
+    font-size: 0.88rem;
+    line-height: 1.25;
+  }
+
+  .swing3d__row > .swing3d__slider {
+    flex-basis: 100%;
+    height: 2.5rem;
+  }
+
+  .swing3d__more {
+    gap: 0.4rem;
+  }
+
+  .swing3d .desk-segment label {
+    min-height: 2.5rem;
+  }
+
+  .swing3d__legend {
+    gap: 0.1rem 0.9rem;
+    font-size: 0.82rem;
+  }
+
+  .swing3d__legend span {
+    width: 1rem;
+  }
+}
+
+@media (min-width: 48rem) {
+  .swing3d__screens {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .swing3d__screen {
+    height: min(60vh, 34rem);
+  }
+
+  /* Under the figure, which is on the right. */
+  .swing3d__views {
+    justify-content: flex-end;
+  }
+
+  .swing3d__time {
+    order: 1;
+  }
+}
