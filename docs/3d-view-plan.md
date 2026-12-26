@@ -1,6 +1,6 @@
 # 3D view of your swing: plan
 
-Status: **approved 2026-12-25. Step 1 (3D in the service) is built and passed every mark below. Step 2 (the card) is built and tested in a desktop browser at phone and desktop size; the user approved its recording on 2026-12-25. Steps 3 and 4 are not started.** Branch `3d-pose-from-side-view`. This replaces the build steps in `docs/3d-pose-plan.md`, which used an older 3D method. The test history stays there.
+Status: **approved 2026-12-25. Step 1 (3D in the service) is built and passed every mark below. Step 2 (the card) is built and tested in a desktop browser at phone and desktop size; the user approved its recording on 2026-12-25. Step 3 has first results. Step 4 is not started.** Branch `3d-pose-from-side-view`. This replaces the build steps in `docs/3d-pose-plan.md`, which used an older 3D method. The test history stays there.
 
 ## 1. In short
 
@@ -115,6 +115,17 @@ The uploaded video is deleted today as soon as 2D tracking ends. It would now be
 | **2. The 3D card** | Turnable figure, controls, messages, the button that works without a pro clip | It works by touch, mouse and keyboard at phone and desktop width. **You see a recording and approve it** |
 | **3. New clips** | 3 to 5 swings the model has not seen, at least one left-handed or from a different angle if you can | You are happy with how they look |
 | **4. Pro next to you** | 3D for a reference clip, two figures matched at the key moments | Needs a pro clip first |
+
+### Step 3 so far (2026-12-25)
+
+Three new videos of the same two players, cut into ten one-shot clips and run through the real app. The user finds the 3D good enough for now. The main thing to improve is the racket arm around the hit; next to try is footage at 60 fps or more, with every frame used, and a second camera on the net side.
+
+- **Overhead swings:** 5 of 6 got a figure. The sixth starts about 0.3 s before the hit with the racket already up, so the app found no swing.
+- **Other shots:** 3 of 4 were declined. The fourth, a soft shot in front with the hand above the shoulder, was accepted as an overhead swing. Its figure looks right, but smash checks would not suit it.
+- **Seen from the camera side:** body parts are usually within 2 to 7 degrees of the 2D tracking.
+- **Wrong in 3D:** about 0.1 s before the hit, when the racket hand drops behind the back, the forearm is drawn too level in at least two of the three swings by the player in white.
+- **Wrong in 2D:** just after the hit in two swings, MediaPipe put the racket arm on the other arm, and the 3D figure was right. This may affect follow-through checks.
+- **Still untested:** a left-hander, another camera angle, a new player.
 
 ### Pass marks for step 1
 
