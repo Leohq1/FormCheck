@@ -85,7 +85,7 @@ The uploaded video is deleted today as soon as 2D tracking ends. It would now be
 ## 5. What it needs
 
 - **Model:** 461.5 MB, already downloaded for the test. It goes in the ignored `.local/models` folder and is never committed.
-- **PyTorch:** about 550 MB installed, already downloaded for the test but not in the app's own setup.
+- **PyTorch:** about 550 MB, installed in the coach's own ignored folder, `services/compare/.venv`. `services/compare/README.md` has the setup steps.
 - **Memory:** about 1.2 GB in use while working, about 2 GB reserved at the peak. It is loaded for each clip in its own short-lived process, one clip at a time, so a crash cannot stop the app.
 - **Licence:** the code is MIT, but the [authors say the models are for non-commercial use only](https://github.com/isarandi/metrabs). Fine for a private or free project. A paid app would need a different model.
 

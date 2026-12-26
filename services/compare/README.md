@@ -132,11 +132,11 @@ The racket arm is chosen by elbow-flexion range rather than wrist height, so a r
 
 ## Running locally
 
-Run these commands from the repository root with Python 3.12.
+Run these commands from the repository root with Python 3.12. Git ignores the `.venv` folder: everyone makes their own from the package list, because the installed files are large and only fit the kind of computer they were installed on.
 
 ```powershell
-python -m venv .venv
-.venv\Scripts\Activate.ps1
+python -m venv services/compare/.venv
+services\compare\.venv\Scripts\Activate.ps1
 pip install -r services/compare/requirements.txt
 $env:PYTHONPATH = "services/compare;packages/pose;packages/rag/src"
 $env:MEDIAPIPE_POSE_MODEL_PATH = (Resolve-Path '.local/models/pose_landmarker_full.task').Path
@@ -184,14 +184,28 @@ Optional environment variables:
 
 ### 3D view (optional)
 
-1. Run `pip install -r services/compare/requirements-3d.txt`. It adds PyTorch, which is large.
-2. The model comes from [MeTRAbs](https://github.com/isarandi/metrabs). Set `FORMCHECK_3D_MODEL_DIR` to the folder that holds it, and restart the service:
+1. Install PyTorch into the same `.venv`. It takes about 550 MB:
+
+   ```powershell
+   pip install -r services/compare/requirements-3d.txt
+   ```
+
+2. Download the model (461 MB) from its author, [MeTRAbs](https://github.com/isarandi/metrabs), and unpack it into the ignored `.local/models` folder. It is not in this repository, because it is large and **for non-commercial use only**.
+
+   ```powershell
+   curl.exe -L -o .local/models/metrabs.tar.gz https://bit.ly/metrabs_l_pt
+   tar -xzf .local/models/metrabs.tar.gz -C .local/models
+   ```
+
+   The copy tested here is 461,490,715 bytes, SHA-256 `a43f245db7f26a696ccfaa37b8ecaabe3ce9e428f61ceb0e48d50be62965b417`.
+
+3. Point the service at it, then start or restart the service in the same window. The setting lasts until the window is closed:
 
    ```powershell
    $env:FORMCHECK_3D_MODEL_DIR = (Resolve-Path '.local/models/metrabs_eff2l_384px_800k_28ds_pytorch').Path
    ```
 
-3. Open http://localhost:8001/api/health. It shows `"pose_3d": true` when the 3D view is on. If the model or PyTorch is missing, the service log says the 3D view is off, and everything else still works.
+4. Open http://localhost:8001/api/health. It shows `"pose_3d": true` when the 3D view is on. If the model or PyTorch is missing, the service log says the 3D view is off, and everything else still works.
 
 To turn it off, remove the setting and restart.
 

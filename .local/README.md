@@ -48,6 +48,7 @@ Only this README is tracked under `.local/`. Recommended asset locations are:
 - Sample videos: `.local/samples/clear/overhead_clear.mov`, `.local/samples/smash/smash1.mov`, and `.local/samples/drop/overhead_clear.mov` (the drop clip is a clear placeholder)
 - Pose model: `.local/models/pose_landmarker_full.task`
 - Language model for Ask the coach (optional, 23 MB, Apache 2.0): `onnx/model_quantized.onnx` and `vocab.txt` from https://huggingface.co/Xenova/all-MiniLM-L6-v2, both saved in `.local/models/all-MiniLM-L6-v2/`
+- 3D model for the Compare page (optional, 461 MB, non-commercial use only): see "3D view" in `services/compare/README.md`
 
 Explicitly provide their paths for asset-dependent tests or development runs:
 

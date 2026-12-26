@@ -1,7 +1,9 @@
 # Badminton Movement Assistant comparison service (services/compare).
 # Pose detection also needs a Pose Landmarker model file (see .local/README.md).
 # mediapipe brings OpenCV (cv2) with it.
-mediapipe>=1.1.1,<2
+# Exact version: the limits for faults were set with this tracker, and others place joints
+# slightly differently.
+mediapipe==1.1.1
 fastapi==0.115.6
 uvicorn[standard]==0.34.0
 python-multipart==0.0.20
