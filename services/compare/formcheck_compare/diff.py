@@ -289,7 +289,7 @@ def _measured_ok(
         needed = [("wrist_height", contact), ("wrist_height", position)]
     else:
         needed = [(metric, position)]
-    return all(features.measured_near(name, at) for name, at in needed)
+    return all(features.measured_at(name, at) for name, at in needed)
 
 
 def _skip_reason(

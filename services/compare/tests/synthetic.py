@@ -38,6 +38,23 @@ class Swing:
     left_handed: bool = False
     dropout: tuple[int, int] | None = None  # frames with low hitting-arm visibility
     off_arm_raise: float = 35.0  # non-racket arm elevation at racket-up (raised to sight)
+    # What the dropout hides: "side" (every joint on the racket side), "wrist", "elbow",
+    # "both", or "body" (nobody found, so no positions at all, as the real extractor says).
+    lost: str = "side"
+
+
+LOST_JOINTS = {
+    "wrist": ("right_wrist",),
+    "elbow": ("right_elbow",),
+    "both": ("right_wrist", "right_elbow"),
+    "body": NAMES,
+}
+
+
+def _is_lost(s: Swing, frame: int, source: str) -> bool:
+    if not s.dropout or not s.dropout[0] <= frame < s.dropout[1]:
+        return False
+    return "right_" in source if s.lost == "side" else source in LOST_JOINTS[s.lost]
 
 
 # Key poses: (phase t, elevation, elbow, knee, shoulder half-width)
@@ -114,9 +131,11 @@ def make_pose(video_id: str, swing: Swing | None = None) -> PoseData:
             x, y = pts.get(source, head)
             if source.endswith(("pinky", "index", "thumb")) and "foot" not in source:
                 x, y = pts[f"{source.split('_')[0]}_wrist"]
-            visibility = 0.95
-            if s.dropout and s.dropout[0] <= f < s.dropout[1] and "right_" in source:
-                visibility = 0.1
+            lost = _is_lost(s, f, source)
+            if lost and s.lost == "body":
+                landmarks.append(Landmark(name=name, x=None, y=None, z=None, visibility=0.0))
+                continue
+            visibility = 0.1 if lost else 0.95
             if s.left_handed:
                 x = WIDTH - x
             landmarks.append(

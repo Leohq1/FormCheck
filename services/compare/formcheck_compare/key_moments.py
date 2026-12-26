@@ -11,6 +11,10 @@ Heuristics, chosen because MediaPipe does not track the racket or shuttle:
 
 The analysis window spans just before ``racket_up`` to the end of the follow-through
 search, so idle time at the start or end of a clip does not distort DTW.
+
+A moment is unreliable when tracking was lost right beside it. A long loss of the elbow in
+the second before contact also makes ``racket_up`` unreliable. A long loss of the wrist near
+contact makes all three unreliable, because the other two are found from contact.
 """
 
 from __future__ import annotations
@@ -24,6 +28,12 @@ from formcheck_compare.features import SwingFeatures, smooth
 PREPARATION_SECONDS = 1.0
 FOLLOW_SECONDS = 0.5
 LEAD_IN_SECONDS = 0.2
+# Longer gaps in tracking may hide the true moment. The 100 ms comes from made-up
+# swings, not real video, so review it once there are real clips with gaps.
+MAX_GAP_MS = 100.0
+# Timestamps are whole milliseconds, so a gap of exactly 100 ms can measure 101: three
+# frames lost at 30 fps can give 134 - 33.
+GAP_TOLERANCE_MS = 1.0
 # A clip counts as an overhead swing only if the racket wrist gets above the shoulders,
 # having risen at least MIN_WRIST_RISE and then dropped at least MIN_WRIST_DROP (torso
 # lengths). Kept loose so poor technique still passes.
@@ -43,8 +53,8 @@ class SwingMoments:
     follow_through: int
     window_start: int
     window_stop: int  # exclusive
-    # Moments whose defining extreme fell next to a tracking gap. The true peak may
-    # have been inside the gap, so measurements there are not trusted.
+    # Moments that a tracking gap may have hidden (see the module docstring). The true peak
+    # may have been inside the gap, so measurements there are not trusted.
     unreliable: frozenset[str] = frozenset()
 
     def position(self, name: str) -> int:
@@ -100,6 +110,20 @@ def detect_moments(features: SwingFeatures) -> SwingMoments:
         )
         if not _tracked_around(features, feature, position)
     }
+    # Gaps are looked for by the clock, because frames may be unevenly spaced. The median
+    # step, because a few long steps skew the average.
+    times = features.times_ms
+    normal = float(np.median(np.diff(times))) if count > 1 else 1000.0 / fps
+    now = float(times[contact])
+    prep_start = now - 1000.0 * PREPARATION_SECONDS - normal / 2
+    # Stops halfway to the frame before, so that contact itself is left out.
+    prep_stop = float(times[max(0, contact - 1) : contact + 1].mean())
+    if _has_long_gap(features, "elbow_angle", normal, prep_start, prep_stop):
+        unreliable.add("racket_up")
+    # The true contact may be in the gap, and the other two moments are found from contact.
+    reach = 1000.0 * FOLLOW_SECONDS + normal / 2
+    if _has_long_gap(features, "wrist_height", normal, now - reach, now + reach):
+        unreliable.update(KEY_MOMENT_NAMES)
     return SwingMoments(
         racket_up=racket_up,
         contact_point=contact,
@@ -115,3 +139,28 @@ def _tracked_around(features: SwingFeatures, feature: str, position: int) -> boo
     mask = features.measured[feature]
     lo, hi = max(0, position - 1), min(len(mask), position + 2)
     return bool(mask[lo:hi].all())
+
+
+def _has_long_gap(
+    features: SwingFeatures, feature: str, normal: float, start_ms: float, stop_ms: float
+) -> bool:
+    """A gap over the limit is partly between the two times, counted at full length.
+
+    A gap is the time between two consecutive seen frames, less one normal frame interval.
+    That covers both frames without the feature and frames the video never had.
+    """
+    times = features.times_ms
+    # The clip's edges act as seen frames one interval outside it.
+    padded = np.concatenate(([times[0] - normal], times, [times[-1] + normal]))
+    seen = np.flatnonzero(np.concatenate(([True], features.measured[feature], [True])))
+    limit = MAX_GAP_MS + GAP_TOLERANCE_MS
+    for i in np.flatnonzero(np.diff(padded[seen]) > limit):
+        rows = padded[seen[i] : seen[i + 1] + 1]
+        # The swing may be filmed faster than the rest of the clip. The clip's own interval
+        # still matters where video was dropped, as the only step there is the hole itself.
+        step = min(normal, float(np.median(np.diff(rows))))
+        # When the missing part starts and ends, whether or not the video has frames there.
+        first, last = min(rows[1], rows[0] + step), max(rows[-2], rows[-1] - step)
+        if rows[-1] - rows[0] - step > limit and first < stop_ms and last > start_ms:
+            return True
+    return False

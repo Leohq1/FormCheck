@@ -46,17 +46,16 @@ class SwingFeatures:
     fps: float
     hitting_side: Side
     frame_indexes: NDArray[np.int64]
+    times_ms: FloatArray  # when each frame was filmed; the steps may be uneven
     values: dict[str, FloatArray]
     # Fraction of frames where each feature was measured rather than interpolated.
     coverage: dict[str, float]
     # Per-frame: was the feature measured (True) or filled by interpolation (False)?
     measured: dict[str, NDArray[np.bool_]]
 
-    def measured_near(self, name: str, position: int, tolerance: int = 1) -> bool:
-        """True if the feature was really measured at, or right next to, ``position``."""
-        mask = self.measured[name]
-        lo, hi = max(0, position - tolerance), min(len(mask), position + tolerance + 1)
-        return bool(mask[lo:hi].any())
+    def measured_at(self, name: str, position: int) -> bool:
+        """True if the feature was really measured on that exact frame."""
+        return bool(self.measured[name][position])
 
     def at(self, name: str, position: int) -> float:
         return float(self.values[name][position])
@@ -133,6 +132,7 @@ def extract_features(pose: PoseData) -> SwingFeatures:
         fps=_sampled_fps(pose),
         hitting_side=side,
         frame_indexes=np.array([frame.frame_index for frame in pose.frames], dtype=np.int64),
+        times_ms=_frame_times_ms(pose),
         values=values,
         coverage=coverage,
         measured=measured,
@@ -147,6 +147,14 @@ def _sampled_fps(pose: PoseData) -> float:
     if span_ms <= 0:
         return pose.fps
     return (len(pose.frames) - 1) * 1000.0 / span_ms
+
+
+def _frame_times_ms(pose: PoseData) -> FloatArray:
+    """Timestamps, or evenly spaced times if they never advance (as in _sampled_fps)."""
+    times = np.array([frame.timestamp_ms for frame in pose.frames], dtype=np.float64)
+    if times[-1] > times[0]:
+        return times
+    return np.arange(len(times), dtype=np.float64) * 1000.0 / pose.fps
 
 
 def _hitting_side(
