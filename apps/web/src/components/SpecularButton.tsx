@@ -209,46 +209,6 @@ export type SpecularButtonProps = {
   to?: string
 }
 
-/** Solid accent CTA for dark surfaces (landing, tool shell). */
-export const specularPrimaryProps = {
-  size: 'lg' as const,
-  radius: 12,
-  tint: '#ae3121',
-  tintOpacity: 0.92,
-  blur: 0,
-  textColor: '#f5f5f5',
-  lineColor: '#ffffff',
-  baseColor: '#691f15',
-  intensity: 1,
-  idleIntensity: 0.4,
-  shineSize: 10,
-  shineFade: 34,
-  thickness: 1.2,
-  glow: 1,
-  followMouse: true,
-  proximity: 250,
-}
-
-/** Glass secondary on dark surfaces. */
-export const specularGhostDarkProps = {
-  size: 'lg' as const,
-  radius: 12,
-  tint: '#ffffff',
-  tintOpacity: 0.06,
-  blur: 8,
-  textColor: '#f0efed',
-  lineColor: '#ffffff',
-  baseColor: '#6e6e6b',
-  intensity: 1,
-  idleIntensity: 0.3,
-  shineSize: 10,
-  shineFade: 34,
-  thickness: 1.2,
-  glow: 1,
-  followMouse: true,
-  proximity: 250,
-}
-
 /** Glass secondary on light panels. */
 export const specularGhostLightProps = {
   size: 'md' as const,
@@ -265,26 +225,6 @@ export const specularGhostLightProps = {
   shineFade: 34,
   thickness: 1.1,
   glow: 0.7,
-  followMouse: true,
-  proximity: 220,
-}
-
-/** Destructive confirm on light panels. */
-export const specularDangerProps = {
-  size: 'md' as const,
-  radius: 10,
-  tint: '#691f15',
-  tintOpacity: 0.95,
-  blur: 0,
-  textColor: '#f5f5f5',
-  lineColor: '#f0e4e1',
-  baseColor: '#3d120c',
-  intensity: 1,
-  idleIntensity: 0.35,
-  shineSize: 10,
-  shineFade: 34,
-  thickness: 1.2,
-  glow: 1,
   followMouse: true,
   proximity: 220,
 }

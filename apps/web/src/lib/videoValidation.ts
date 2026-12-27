@@ -1,4 +1,8 @@
-import { VIDEO_CONSTRAINTS } from '@/sports/config'
+const VIDEO_CONSTRAINTS = {
+  maxSizeBytes: 100 * 1024 * 1024,
+  acceptedExtensions: ['.mp4', '.mov'],
+  acceptedMimeTypes: ['video/mp4', 'video/quicktime'],
+} as const
 
 export interface VideoValidationResult {
   ok: boolean
@@ -40,9 +44,4 @@ export function validateVideoFile(file: File | null): VideoValidationResult {
   }
 
   return { ok: errors.length === 0, errors }
-}
-
-export function formatConfidence(value: number): string {
-  const pct = Math.round(value * 100)
-  return `About ${pct}% model confidence`
 }

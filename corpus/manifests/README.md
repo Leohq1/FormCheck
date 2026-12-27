@@ -1,12 +1,12 @@
 # Corpus manifests
 
-Owner: Person 4. Store source metadata and rights records here.
+Store source metadata and rights records here.
 
 `sources.json` indexes the English technique passages in `corpus/documents/`. The KNSU guides are CC BY-SA 4.0, so the translations are stored with attribution and the same license. The two MDPI studies are CC BY 4.0 and are stored as short attributed summaries. Each record has source version `en-1`, audience, skill level, body-region tags, and the original PDF page locator. Clear contact, clear recovery, drop, smash, and the high serve are separate records so a clear arm-extension query cannot retrieve smash, drop, or serve text.
 
 ## Added 2026-12-22, awaiting human review
 
-These records were drafted by Claude and have `reviewer` `claude-draft`. Their `review_status` is `approved` only because the loader ignores anything else. **Person 4 or a coach still needs to check the translations and summaries against the originals**, then replace the reviewer name. To hold one back, set its `review_status` to anything other than `approved`.
+These records were drafted by Claude and have `reviewer` `claude-draft`. Their `review_status` is `approved` only because the loader ignores anything else. **A person, ideally a coach, still needs to check the translations and summaries against the originals**, then replace the reviewer name. To hold one back, set its `review_status` to anything other than `approved`.
 
 | Records | Source | License | Covers |
 |---|---|---|---|

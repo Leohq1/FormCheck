@@ -1,6 +1,6 @@
 # Better body tracking, without 3D: plan
 
-Status: **Step 0 is built but not committed. Nothing else is built.** This is the smaller alternative to `docs/3d-pose-plan.md`.
+Status: **Step 0 is built. Nothing else is built.** This is the smaller alternative to `docs/3d-pose-plan.md`.
 
 The "tracker" is the part that finds the player's joints in each video frame. Today that is MediaPipe. The idea was to replace it with a newer one, RTMPose-m, and to hide the racket arm when it cannot be seen.
 
@@ -32,7 +32,7 @@ The swap makes more sense if you want the app to cope with blurry clips, where t
 
 ## 4. Step 0: trust the contact moment only when it was seen
 
-**Built, not committed.** "Today" below means before the fix. The final check used far more made-up swings than the table below: three speeds, 30 and 60 frames a second, both shots, and a gap in either clip.
+**Built.** "Today" below means before the fix. The final check used far more made-up swings than the table below: three speeds, 30 and 60 frames a second, both shots, and a gap in either clip.
 
 | Gap | Cases with a false fault, before and after |
 |---|---|
@@ -190,7 +190,7 @@ Python files are in `services/compare/formcheck_compare/`, unless a path is give
 | `features.py` | `_hitting_side` ignores stray extreme angles |
 | `service.py`, `api.py`, `preprocess_reference.py` | Refuse mixed trackers, list only matching references, add `--retrack` |
 
-The older prototype (`services/worker`, `packages/biomechanics`) and the in-browser tracker (`apps/web/src/lib/poseTracker.ts`) stay as they are. `onnxruntime` is already in `services/compare/requirements.txt`.
+`onnxruntime` is already in `services/compare/requirements.txt`.
 
 **Swap: details that would break it**
 

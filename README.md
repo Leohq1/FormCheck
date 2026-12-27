@@ -1,62 +1,60 @@
 # FormCheck
 
-FormCheck is a web application for asynchronous badminton movement analysis. The MVP accepts one short clip of a clear, smash, or drop, extracts pose information with MediaPipe, applies rule-based technique checks, and produces coaching feedback grounded in curated sources.
+FormCheck compares your badminton swing with a professional's and tells you what to work on.
 
-The main flow is `/compare`: upload one smash, compare it with a pre-processed reference swing, and get tips quoted from the coaching corpus. It runs on `services/compare` alone; see [its README](services/compare/README.md) for setup. The architecture below describes the earlier `/upload` prototype, which is still available.
+| Page | What it does |
+|---|---|
+| Compare (`/compare`) | Upload one side-on smash or clear, pick a player, and see both swings side by side with up to three coaching tips. It can also show your swing as a 3D figure. |
+| Ask the coach (`/ask`) | Answers badminton questions from a library of coaching sources, and shows the sources. |
+| Practice (`/practice`) | Builds a training session from what you want to work on. Saved sessions stay in your browser. |
 
-## Architecture
-
-The project is a modular monolith: one repository with clear internal module boundaries and multiple runtime processes.
-
-```text
-Browser -> API -> object storage
-              -> job queue -> analysis worker
-                              -> pose and quality checks
-                              -> phases, features, and rules
-                              -> coaching retrieval and generation
-Browser <- API <- PostgreSQL
-```
-
-## Repository layout
+## How it works
 
 ```text
-apps/web/                 React and TypeScript web client
-services/api/             FastAPI endpoints and orchestration
-services/worker/          Background analysis worker
-services/compare/         Main flow (/compare): pose comparison with a reference swing
-packages/contracts/       Shared JSON schemas and examples
-packages/video/           Video inspection and normalization
-packages/pose/            PoseEstimator interface and MediaPipe adapter
-packages/biomechanics/    Phases, normalization, and features
-packages/rules/           Rule-based fault detection
-packages/rag/             Corpus ingestion, retrieval, and feedback
-corpus/manifests/         Source metadata and rights records
-evals/                    Evaluation datasets, metrics, and reports
-infra/local/              Local containers and configuration
-tests/                    Cross-module and end-to-end tests
-docs/                     Architecture decisions and runbooks
+Web page (apps/web) -> coach service (services/compare)
+                         -> body tracking and swing comparison
+                         -> coaching library (corpus, data/private-corpus)
 ```
 
-## Team ownership
+There are two programs to run and no database or Docker. Results are kept in small files that expire after an hour, and an uploaded video is deleted as soon as it has been read.
 
-- Person 1: `apps/web`
-- Person 2: `services/api`, worker orchestration, database, and `infra/local`
-- Person 3: `packages/video`, `packages/pose`, `packages/biomechanics`, and `packages/rules`
-- Person 4: `packages/rag`, `corpus/manifests`, and evaluation coordination
+## Set up and run
 
-Shared contracts require review from at least one member of each group before they change.
+You need Python 3.12 and Node.js. Follow [the coach service's README](services/compare/README.md): it covers installing, the body-tracking model, adding the pro clips, and the optional AI key and 3D view. Then start the web page:
 
-## Initial integration target
+```powershell
+cd apps/web
+npm install
+npm run dev
+```
+
+Open http://127.0.0.1:5173.
+
+## Folders
 
 ```text
-Real frontend -> real API -> stored upload -> fake worker -> sample result -> real result screen
+apps/web/              Web page (React and TypeScript)
+services/compare/      Coach service (Python, FastAPI)
+packages/pose/         Finds the player's joints in a video
+packages/rag/          Loads and searches the coaching library
+corpus/                Openly licensed coaching passages
+data/private-corpus/   Other approved passages, practice drills and prepared answers
+docs/                  Plans and research notes
+.local/                Models and clips kept on your own computer (not in Git)
 ```
 
-In parallel, the analysis group should demonstrate:
+## Tests
 
-```text
-Sample video -> MediaPipe -> PoseSequence
-Sample finding -> coaching retrieval -> cited passages
+From the repository root, with the coach service's virtual environment active:
+
+```powershell
+python -m pytest
 ```
 
-See [contracts](packages/contracts/README.md) for the integration boundary and [contributing guidance](CONTRIBUTING.md) for working agreements.
+From `apps/web`:
+
+```powershell
+npm test
+```
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) before changing anything.

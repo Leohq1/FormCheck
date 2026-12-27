@@ -1,4 +1,4 @@
-"""Local 1536-d retrieval vectors used when no OpenAI key is configured."""
+"""Local 1536-d word vectors that break ties in the passage search."""
 
 from __future__ import annotations
 
@@ -6,7 +6,6 @@ import hashlib
 import math
 import re
 
-LOCAL_EMBEDDING_MODEL = "local-bow-1536"
 DIMENSIONS = 1536
 _TOKEN = re.compile(r"[a-z0-9_]+")
 

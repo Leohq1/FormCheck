@@ -92,32 +92,6 @@ test('asking about a tip keeps the comparison open', async ({ page }) => {
   await page.locator('.desk-advice').screenshot({ path: test.info().outputPath('tip-mobile.png') })
 })
 
-test('earlier prototype: upload to results happy path', async ({ page }) => {
-  // This page draws an animated WebGL background, which is slow without a GPU.
-  test.setTimeout(120_000)
-  await page.goto('/upload')
-  await expect(
-    page.getByRole('heading', { name: /send your clip to the coach/i }),
-  ).toBeVisible()
-
-  await page.locator('input[type="file"]').setInputFiles({
-    name: 'clear.mp4',
-    mimeType: 'video/mp4',
-    buffer: Buffer.from('mock-overhead-clear-bytes'),
-  })
-  await page.getByRole('combobox', { name: /dominant hand/i }).click()
-  await page.getByRole('option', { name: /right/i }).click()
-  await page.getByRole('combobox', { name: /camera view/i }).click()
-  await page.getByRole('option', { name: /^side/i }).click()
-  await page.getByRole('checkbox').check()
-  await page.getByRole('button', { name: /analyze clip/i }).click()
-
-  await expect(page.getByRole('heading', { name: /coach debrief/i })).toBeVisible({
-    timeout: 60_000,
-  })
-  await expect(page.getByText(/reach through contact/i).first()).toBeVisible({ timeout: 15_000 })
-})
-
 test('a session suggested by the coach can be saved and found again', async ({ page }) => {
   const part = { minutes: 10, steps: ['Do it.'], watch: null, players: 1, kit: [], sources: [] }
   const session = {

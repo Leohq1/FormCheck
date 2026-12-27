@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { formatConfidence, validateVideoFile } from '@/lib/videoValidation'
+import { validateVideoFile } from '@/lib/videoValidation'
 
 describe('validateVideoFile', () => {
   it('rejects a missing file', () => {
@@ -34,11 +34,5 @@ describe('validateVideoFile', () => {
     const result = validateVideoFile(big)
     expect(result.ok).toBe(false)
     expect(result.errors.some((error) => /100 mb/i.test(error))).toBe(true)
-  })
-})
-
-describe('formatConfidence', () => {
-  it('formats confidence without claiming certainty', () => {
-    expect(formatConfidence(0.74)).toBe('About 74% model confidence')
   })
 })

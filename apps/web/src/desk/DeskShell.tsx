@@ -31,7 +31,6 @@ export function DeskShell() {
             Technique guidance only, not medical advice. Your video is deleted as soon as we’ve
             finished reading it; the results are temporary.
           </p>
-          <Link to="/upload">Earlier single-clip prototype</Link>
         </footer>
       </div>
     </div>

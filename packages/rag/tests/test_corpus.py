@@ -4,7 +4,7 @@ from pathlib import Path
 import pytest
 from pydantic import ValidationError
 
-from formcheck_rag.corpus import load_index, metadata_sql
+from formcheck_rag.corpus import load_index
 from formcheck_rag.manifest import SourceManifest, load_manifest
 from formcheck_rag.retrieval import RetrievalQuery
 
@@ -40,15 +40,6 @@ def test_approved_sources_are_openly_licensed_and_present():
         stored = text.replace("\n", "\r\n").encode("utf-8")
         assert hashlib.sha256(stored).hexdigest() == source.content_hash
         assert "http" in text
-
-
-def test_metadata_sql_carries_the_new_fields():
-    sql = metadata_sql(MANIFEST)
-    assert "source_version" in sql
-    assert "body_region_tags" in sql
-    assert "school physical education" in sql
-    assert "p. 3" in sql
-    assert "local-bow-1536" in sql
 
 
 def test_excluded_sources_have_no_text_and_are_not_indexed():

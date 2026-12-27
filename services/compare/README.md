@@ -8,7 +8,7 @@ User uploads video -> Pose detection (both videos) -> DTW alignment -> Pose diff
   -> side-by-side skeleton-overlay videos + tips in the web app (/compare)
 ```
 
-The service runs alongside the existing FormCheck stack (`services/api`, `services/worker`) and does not change it. It needs no database, Redis or object storage; all data is kept as flat JSON files.
+The service needs no database, Redis or object storage; all data is kept as flat JSON files.
 
 ## Components (design doc 5.2)
 
@@ -235,7 +235,7 @@ With 3D on, an uploaded video is kept until its 3D view is finished, then delete
 
 ## Tests
 
-Run from `services/compare` with the virtual environment active:
+Run from the repository root with the virtual environment active. This also tests `packages/`:
 
 ```powershell
 python -m pytest
