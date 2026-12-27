@@ -217,7 +217,7 @@ describe('ComparePage', () => {
     routes['GET /api/reference-videos'] = { references: [] }
     renderPage()
     await waitFor(() =>
-      expect(screen.getByText(/No smash reference has been pre-processed yet/)).toBeInTheDocument(),
+      expect(screen.getByText(/There’s no smash player to compare with yet/)).toBeInTheDocument(),
     )
   })
 })
@@ -349,10 +349,10 @@ describe('ComparePage with the 3D view', () => {
 
     api['GET /api/reference-videos'] = () => ok({ references: [] })
     const empty = renderPage()
-    await screen.findByText(/No smash reference has been pre-processed yet/)
+    await screen.findByText(/There’s no smash player to compare with yet/)
     expect(screen.getByText(INTRO)).toBeInTheDocument()
     expect(empty.container.querySelector('.desk-note')).toHaveTextContent(
-      'No smash reference has been pre-processed yet. Run python -m formcheck_compare.preprocess_reference first.',
+      'There’s no smash player to compare with yet. The setup guide in services/compare/README.md shows how to add the pro clips or your own.',
     )
     expect(screen.getAllByRole('button').map((item) => item.textContent)).toEqual([COMPARE])
     await userEvent.click(button(COMPARE))

@@ -225,8 +225,9 @@ export function ComparePage() {
             </p>
           ) : available.length === 0 ? (
             <p className="desk-note">
-              No {SHOT_LABELS[shotType].toLowerCase()} reference has been pre-processed yet. Run{' '}
-              <code>python -m formcheck_compare.preprocess_reference</code> first.
+              There’s no {SHOT_LABELS[shotType].toLowerCase()} player to compare with yet. The setup
+              guide in <code>services/compare/README.md</code> shows how to add the pro clips or your
+              own.
             </p>
           ) : (
             <ReferencePicker

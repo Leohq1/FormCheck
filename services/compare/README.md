@@ -144,7 +144,27 @@ $env:MEDIAPIPE_POSE_MODEL_PATH = (Resolve-Path '.local/models/pose_landmarker_fu
 
 `.local/README.md` explains where to obtain the model.
 
-Pre-process a reference once:
+**Add the pro clips.** The repository holds no footage, so `/compare` has nobody to compare with until you add clips. `pro-clips.json` lists four pro swings: a video link plus the times and crop to cut.
+
+1. Install [ffmpeg](https://ffmpeg.org/download.html).
+2. Download each whole video yourself into one folder, at 720p or better, keeping the YouTube id in the file name. Two of them are full matches of over an hour, so allow about 3 GB.
+
+   | Player | Shot | Video |
+   |---|---|---|
+   | Lee Chong Wei | Smash | https://www.youtube.com/watch?v=f9vRfyV_tZU |
+   | Lee Zii Jia | Smash | https://www.youtube.com/watch?v=IittbXCgxm8 |
+   | Kunlavut Vitidsarn | Clear | https://www.youtube.com/watch?v=jsG9swdBk4s |
+   | An Se Young | Clear | https://www.youtube.com/watch?v=99riPBazzfk |
+
+3. Cut and add them:
+
+```powershell
+python -m formcheck_compare.add_pro_clips path\to\downloads
+```
+
+It says which videos are missing and skips players already added, so you can run it again. A different download quality can shift the key moments by a few frames. The clips are added for private use only (see Privacy). Afterwards you can delete the downloads.
+
+**Add your own clip.** Pre-process a reference once:
 
 ```powershell
 python -m formcheck_compare.preprocess_reference path\to\smash.mov --label "Husky Badminton smash (side-on)" --shot-type smash --video-id ref_smash_side --consent-confirmed
