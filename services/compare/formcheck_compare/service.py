@@ -197,11 +197,15 @@ class Pipeline:
         shot_type: ShotType,
         video_id: str | None = None,
         allow_partial: bool = False,
+        private_use: bool = False,
     ) -> str:
         """Pre-process a reference video once (design doc 5.2) and keep its footage.
 
         Nothing is stored unless the clip is usable: a reference with untracked contact
         would silently switch off the contact checks for every user.
+
+        ``private_use`` records that the person has not given consent. The API then
+        only offers the clip to a browser on this computer.
         """
         extractor = self._require_extractor()
         identifier = video_id or JsonStore.new_id("ref")
@@ -225,6 +229,7 @@ class Pipeline:
                 "status": "done",
                 "error": None,
                 "video_file": str(target.relative_to(self.store.root)),
+                "private_use": private_use,
             }
         )
         return identifier

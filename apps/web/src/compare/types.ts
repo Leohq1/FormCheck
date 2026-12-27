@@ -177,6 +177,8 @@ export interface ReferenceVideo {
   shot_type: ShotType
   label: string
   video_url: string
+  /** No consent on record: the service only offers it on this computer. */
+  private_use?: boolean
 }
 
 /** One moment of the 3D figure. */

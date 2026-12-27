@@ -5,8 +5,10 @@ Example::
     python -m formcheck_compare.preprocess_reference path/to/smash.mov \
         --label "Husky Badminton smash (side-on)" --shot-type smash --consent-confirmed
 
-``--consent-confirmed`` is required: the reference footage identifies a real
-person, so their informed consent must be on record first (design doc 7.2).
+Reference footage identifies a real person, so say which applies (design doc 7.2):
+``--consent-confirmed`` when their informed consent is on record, or
+``--private-use-only`` when it is not. A private clip is only offered to a browser
+on this computer. Remove private clips before sharing or hosting the app.
 The video and its pose data are stored under the data directory, which is
 git-ignored. Never commit reference footage.
 """
@@ -31,10 +33,16 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--label", required=True)
     parser.add_argument("--shot-type", choices=("smash", "clear"), default="smash")
     parser.add_argument("--video-id", help="Optional stable id, e.g. ref_smash_side")
-    parser.add_argument(
+    permission = parser.add_mutually_exclusive_group()
+    permission.add_argument(
         "--consent-confirmed",
         action="store_true",
         help="The person in the video gave informed consent for this use.",
+    )
+    permission.add_argument(
+        "--private-use-only",
+        action="store_true",
+        help="No consent on record: offer the clip on this computer only.",
     )
     parser.add_argument(
         "--allow-partial",
@@ -42,8 +50,12 @@ def main(argv: list[str] | None = None) -> int:
         help="Accept footage whose contact could not be fully tracked.",
     )
     args = parser.parse_args(argv)
-    if not args.consent_confirmed:
-        print("Refusing: confirm consent with --consent-confirmed.", file=sys.stderr)
+    if not (args.consent_confirmed or args.private_use_only):
+        print(
+            "Refusing: confirm consent with --consent-confirmed, or keep the clip to this "
+            "computer with --private-use-only.",
+            file=sys.stderr,
+        )
         return 2
     settings = settings_from_env()
     if settings.model_path is None:
@@ -62,6 +74,7 @@ def main(argv: list[str] | None = None) -> int:
             shot_type=args.shot_type,
             video_id=args.video_id,
             allow_partial=args.allow_partial,
+            private_use=args.private_use_only,
         )
     except (ReferenceRejected, PoseExtractionError) as exc:
         print(f"Not registered: {exc}", file=sys.stderr)
@@ -78,6 +91,8 @@ def main(argv: list[str] | None = None) -> int:
         print(f"Warning: {check.label} will not be assessed. {check.reason}", file=sys.stderr)
     frames = pose.frame_count if pose else 0
     print(f"Registered reference {video_id} ({frames} frames) in {settings.data_dir}")
+    if args.private_use_only:
+        print("Private use only: no consent on record, so it is shown on this computer only.")
     return 0
 
 

@@ -42,7 +42,10 @@ export function ReferencePicker({
             aria-hidden="true"
             tabIndex={-1}
           />
-          <span className="desk-player__name">{item.label}</span>
+          <span className="desk-player__name">
+            {item.label}{' '}
+            {item.private_use && <span className="desk-player__private">Private use</span>}
+          </span>
           <span className="desk-player__mark" aria-hidden="true">
             {item.video_id === selectedId ? 'Your pick' : 'Pick'}
           </span>

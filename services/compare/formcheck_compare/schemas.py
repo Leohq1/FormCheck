@@ -210,6 +210,8 @@ class ReferenceVideo(BaseModel):
     label: str
     # Addition to the doc: where the frontend can stream the reference footage.
     video_url: str
+    # True when the person has not given consent, so only this computer may see it.
+    private_use: bool = False
 
 
 class ReferenceList(BaseModel):

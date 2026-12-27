@@ -23,9 +23,9 @@ from __future__ import annotations
 
 import logging
 from pathlib import Path
-from typing import Annotated
+from typing import Annotated, Any
 
-from fastapi import BackgroundTasks, FastAPI, File, Form, HTTPException, UploadFile
+from fastapi import BackgroundTasks, FastAPI, File, Form, HTTPException, Request, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 
@@ -58,6 +58,29 @@ from formcheck_compare.tips import TipGenerator, tip_generator_from_env
 log = logging.getLogger(__name__)
 
 CHUNK_BYTES = 1024 * 1024
+
+
+LOCAL_HOSTS = frozenset({"localhost", "127.0.0.1", "::1"})
+
+
+def _on_this_computer(request: Request) -> bool:
+    """Whether the request comes from a browser on the machine running the service.
+
+    A tunnel or proxy on this machine also connects locally, so the address the
+    browser asked for must be local too, and nothing may have been forwarded.
+    """
+    return (
+        request.client is not None
+        and request.client.host in LOCAL_HOSTS
+        and request.url.hostname in LOCAL_HOSTS
+        and "x-forwarded-for" not in request.headers
+        and "forwarded" not in request.headers
+    )
+
+
+def _may_see(record: dict[str, Any], request: Request) -> bool:
+    """Private-use references are hidden from every other computer."""
+    return not record.get("private_use") or _on_this_computer(request)
 
 
 def create_app(
@@ -159,9 +182,9 @@ def create_app(
         return UploadResponse(video_id=video_id, status="processing")
 
     @app.get("/api/pose/{video_id}", response_model=PoseResponse)
-    def pose(video_id: str) -> PoseResponse:
+    def pose(video_id: str, request: Request) -> PoseResponse:
         record = store.get_video(video_id)
-        if record is None:
+        if record is None or not _may_see(record, request):
             raise HTTPException(404, "Unknown video_id.")
         status = record["status"]
         data = store.get_pose(video_id) if status == "done" else None
@@ -177,11 +200,13 @@ def create_app(
         return result
 
     @app.post("/api/compare", response_model=CompareResponse)
-    def compare(body: CompareRequest, background: BackgroundTasks) -> CompareResponse:
+    def compare(
+        body: CompareRequest, background: BackgroundTasks, request: Request
+    ) -> CompareResponse:
         store.sweep()
         user = store.get_video(body.user_video_id)
         reference = store.get_video(body.reference_video_id)
-        if user is None or reference is None:
+        if user is None or reference is None or not _may_see(reference, request):
             raise HTTPException(404, "Unknown video_id.")
         if reference.get("kind") != "reference":
             raise HTTPException(400, "reference_video_id is not a reference video.")
@@ -210,7 +235,7 @@ def create_app(
         return ComparisonResponse.model_validate(record)
 
     @app.get("/api/reference-videos", response_model=ReferenceList)
-    def references() -> ReferenceList:
+    def references(request: Request) -> ReferenceList:
         return ReferenceList(
             references=[
                 ReferenceVideo(
@@ -218,16 +243,19 @@ def create_app(
                     shot_type=item["shot_type"],
                     label=item["label"],
                     video_url=f"/api/reference-videos/{item['video_id']}/video",
+                    private_use=bool(item.get("private_use")),
                 )
                 for item in store.list_videos("reference")
-                if item.get("status") == "done"
+                if item.get("status") == "done" and _may_see(item, request)
             ]
         )
 
     @app.get("/api/reference-videos/{video_id}/video")
-    def reference_video(video_id: str) -> FileResponse:
+    def reference_video(video_id: str, request: Request) -> FileResponse:
         record = store.get_video(video_id)
         if record is None or record.get("kind") != "reference" or not record.get("video_file"):
+            raise HTTPException(404, "Unknown reference video.")
+        if not _may_see(record, request):
             raise HTTPException(404, "Unknown reference video.")
         path = (store.root / record["video_file"]).resolve()
         if store.root.resolve() not in path.parents or not path.is_file():

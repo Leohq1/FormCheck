@@ -128,7 +128,7 @@ The racket arm is chosen by elbow-flexion range rather than wrist height, so a r
 - Uploaded videos are deleted as soon as pose detection finishes. With the 3D view on, they are kept until that finishes too, then deleted even if it fails. Clips take turns, so a clip that is waiting is kept longer. The browser plays the user's own local copy.
 - User pose data, 3D views and comparisons expire after `FORMCHECK_COMPARE_TTL_SECONDS` (default 3600). Expired data, and files left behind by a crash, are swept on each upload or compare once they are that old.
 - Only fault text and corpus passages are sent to Gemini, and only when a key is configured. Video and pose data are never sent.
-- Reference footage identifies a real person. The preprocessing CLI refuses to run without `--consent-confirmed`. Reference footage lives in the git-ignored data directory and must never be committed.
+- Reference footage identifies a real person. The preprocessing CLI refuses to run unless you state `--consent-confirmed`, or `--private-use-only` when there is no consent on record. The API only offers a private clip to a browser on the computer running the service, and the page marks it "Private use". Remove private clips before sharing or hosting the app: delete `videos/<id>.json`, `poses/<id>.json` and `references/<id>/` from the data directory. Reference footage lives in the git-ignored data directory and must never be committed.
 
 ## Running locally
 
@@ -149,6 +149,8 @@ Pre-process a reference once:
 ```powershell
 python -m formcheck_compare.preprocess_reference path\to\smash.mov --label "Husky Badminton smash (side-on)" --shot-type smash --video-id ref_smash_side --consent-confirmed
 ```
+
+Use `--private-use-only` instead of `--consent-confirmed` for footage of someone who has not agreed, such as a public video you study on your own computer.
 
 The command refuses a clip whose contact could not be tracked, since that would switch off the contact checks for every user. It prints a warning for any other check the clip cannot support. `--allow-partial` overrides the refusal.
 

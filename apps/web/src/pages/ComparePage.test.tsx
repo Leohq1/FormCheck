@@ -197,6 +197,22 @@ describe('ComparePage', () => {
     expect(sent).toEqual(['ref_b'])
   })
 
+  it('marks a player whose clip is for private use only', async () => {
+    const reference = {
+      video_id: 'ref_smash', shot_type: 'smash', label: 'Player A',
+      video_url: '/api/reference-videos/ref_smash/video',
+    }
+    routes['GET /api/reference-videos'] = {
+      references: [
+        { ...reference, private_use: true },
+        { ...reference, video_id: 'ref_b', label: 'Player B' },
+      ],
+    }
+    renderPage()
+    expect(await screen.findByRole('radio', { name: 'Player A Private use' })).toBeInTheDocument()
+    expect(screen.getByRole('radio', { name: 'Player B' })).toBeInTheDocument()
+  })
+
   it('explains when no reference exists for the shot', async () => {
     routes['GET /api/reference-videos'] = { references: [] }
     renderPage()
