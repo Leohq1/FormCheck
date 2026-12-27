@@ -502,48 +502,43 @@
   min-width: 5.5rem;
 }
 
+/* Each clip keeps its own shape, so nobody's racket or feet are cropped. Widths follow
+   the shapes, which makes every clip in a row the same height. */
 .desk-players {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
-  gap: 0.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
 }
 
 .desk-player {
+  --clip-shape: 1; /* width / height, set from the video once it loads */
   position: relative;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  min-height: 19rem;
-  padding: 1.25rem;
+  display: grid;
+  flex: calc(var(--clip-shape) * 100) 1 calc(var(--clip-shape) * 13rem);
+  grid-template-columns: 1fr auto;
+  grid-template-rows: auto 1fr;
+  align-items: start;
+  gap: 0 0.75rem;
+  box-sizing: border-box;
+  min-width: 0;
+  max-width: calc(var(--clip-shape) * 30rem);
   border-radius: 1.4rem;
   overflow: hidden;
-  isolation: isolate;
-  color: #fff;
-  background: linear-gradient(150deg, #54805a, #2f4a35);
+  background: #e6eae8;
   cursor: pointer;
 }
 
-.desk-player:nth-child(even) {
-  background: linear-gradient(150deg, #b5673c, #7d3a1f);
-}
-
 .desk-player video {
-  position: absolute;
-  inset: 0;
-  z-index: -2;
+  display: block;
+  grid-column: 1 / -1;
   width: 100%;
-  height: 100%;
+  aspect-ratio: var(--clip-shape);
   object-fit: cover;
-  object-position: 50% 30%; /* keeps the head in view on tall clips */
+  background: linear-gradient(150deg, #54805a, #2f4a35);
 }
 
-/* Keeps the name readable over any footage. */
-.desk-player::before {
-  content: '';
-  position: absolute;
-  inset: 45% 0 0;
-  z-index: -1;
-  background: linear-gradient(transparent, rgb(10 16 13 / 82%));
+.desk-player:nth-child(even) video {
+  background: linear-gradient(150deg, #b5673c, #7d3a1f);
 }
 
 .desk-player input {
@@ -552,29 +547,30 @@
 }
 
 .desk-player__name {
-  font-size: clamp(1.4rem, 3.4vw, 2.4rem);
+  padding: 0.85rem 0 1rem 1.1rem;
+  font-size: clamp(1.25rem, 1.8vw, 1.6rem);
   font-weight: 300;
-  line-height: 1.05;
-  letter-spacing: -0.04em;
+  line-height: 1.1;
+  letter-spacing: -0.035em;
 }
 
 .desk-player__private {
   display: block;
-  margin-top: 0.5rem;
+  margin-top: 0.35rem;
   font-size: 0.85rem;
   font-weight: 400;
   letter-spacing: 0;
+  color: var(--color-muted);
 }
 
 .desk-player__mark {
-  position: absolute;
-  top: 1rem;
-  right: 1rem;
+  margin: 0.8rem 0.9rem 0 0;
   padding: 0.35rem 0.8rem;
   border-radius: 99px;
   font-size: 0.85rem;
+  white-space: nowrap;
   color: var(--color-ink);
-  background: rgb(255 255 255 / 88%);
+  background: #fff;
 }
 
 .desk-player:has(:checked) {
@@ -727,6 +723,16 @@
   margin-top: 1rem;
 }
 
+.desk-clip {
+  --clip-shape: 1.778; /* width / height, set from the pose data */
+  min-width: 0;
+}
+
+.desk-clip video {
+  aspect-ratio: var(--clip-shape);
+  max-height: 75vh;
+}
+
 .desk-tips {
   display: grid;
   gap: 0.6rem;
@@ -829,21 +835,43 @@
 }
 
 @media (min-width: 40rem) {
-  .desk-videos,
   .desk-checks {
     grid-template-columns: 1fr 1fr;
+  }
+
+  /* Widths follow the clips' shapes, so both videos are the same height. */
+  .desk-videos {
+    display: flex;
+  }
+
+  .desk-clip {
+    flex: calc(var(--clip-shape) * 100) 1 0;
+    min-width: 12rem;
   }
 }
 
 @media (min-width: 64rem) {
-  .desk-hero,
-  .desk-upload {
+  .desk-hero {
     grid-column: span 7;
   }
 
-  .desk-sample,
-  .desk-setup {
+  .desk-sample {
     grid-column: span 5;
+  }
+
+  /* Players on the left, your clip and the buttons beside them. */
+  .desk-pick {
+    grid-column: span 8;
+    grid-row: 1 / span 2;
+  }
+
+  .desk-upload,
+  .desk-setup {
+    grid-column: 9 / -1;
+  }
+
+  .desk-upload {
+    min-height: 16rem;
   }
 
   .desk-swing {

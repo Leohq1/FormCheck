@@ -41,6 +41,7 @@ export function ReferencePicker({
             preload="metadata"
             aria-hidden="true"
             tabIndex={-1}
+            onLoadedMetadata={(event) => fitCard(event.currentTarget)}
           />
           <span className="desk-player__name">
             {item.label}{' '}
@@ -53,6 +54,13 @@ export function ReferencePicker({
       ))}
     </div>
   )
+}
+
+/** Gives the card the clip's own shape, so none of the swing is cropped. */
+function fitCard(video: HTMLVideoElement) {
+  if (!video.videoWidth || !video.videoHeight) return
+  const shape = String(video.videoWidth / video.videoHeight)
+  video.parentElement?.style.setProperty('--clip-shape', shape)
 }
 
 /** Hovering a card plays that player's swing. */

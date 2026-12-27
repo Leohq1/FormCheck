@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, type CSSProperties } from 'react'
 import {
   KEY_MOMENT_LABELS,
   frameAtTime,
@@ -99,7 +99,10 @@ export function PoseOverlayVideo({
   }
 
   return (
-    <figure className="m-0 space-y-2">
+    <figure
+      className="desk-clip m-0 space-y-2"
+      style={pose ? ({ '--clip-shape': pose.width / pose.height } as CSSProperties) : undefined}
+    >
       <figcaption className="text-sm font-semibold text-[var(--color-ink)]">{label}</figcaption>
       <div className="relative overflow-hidden rounded-md bg-black">
         <video
@@ -110,7 +113,7 @@ export function PoseOverlayVideo({
           muted
           preload="metadata"
           aria-label={`${label} video with skeleton overlay`}
-          className="block aspect-video w-full object-contain"
+          className="block w-full object-contain"
         />
         <canvas
           ref={canvasRef}
